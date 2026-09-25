@@ -1,0 +1,752 @@
+/* =========================================================
+   PROJECT INQUIRY MODAL — RESPONSIVE FIX
+========================================================= */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Backdrop */
+.project-inquiry-modal-backdrop {
+  position: fixed;
+  inset: 0;
+
+  z-index: 999999;
+
+  width: 100vw;
+  height: 100dvh;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 24px;
+
+  background: rgba(0, 59, 50, 0.72);
+
+  overflow: hidden;
+}
+
+/* Modal */
+.project-inquiry-modal {
+  position: relative;
+
+  width: min(950px, 100%);
+  max-width: 950px;
+
+  max-height: calc(100dvh - 48px);
+
+  margin: 0 auto;
+
+  overflow-x: hidden;
+  overflow-y: auto;
+
+  background: #ffffff;
+
+  border-radius: 22px;
+
+  box-shadow:
+    0 30px 100px rgba(0, 0, 0, 0.25);
+
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Form */
+.project-inquiry-form {
+  width: 100%;
+  max-width: 100%;
+
+  min-width: 0;
+
+  padding: 56px;
+
+  overflow: hidden;
+}
+
+/* Make every child respect modal width */
+.project-inquiry-form *,
+.project-inquiry-form *::before,
+.project-inquiry-form *::after {
+  box-sizing: border-box;
+  max-width: 100%;
+}
+
+/* Intro */
+.project-form-intro {
+  width: 100%;
+  max-width: 100%;
+}
+
+.project-form-intro h2 {
+  max-width: 100%;
+
+  margin: 12px 0 12px;
+
+  overflow-wrap: break-word;
+}
+
+.project-form-intro p {
+  max-width: 700px;
+
+  margin: 0;
+
+  line-height: 1.7;
+}
+
+/* Form Grid */
+.project-form-grid {
+  display: grid;
+
+  grid-template-columns:
+    minmax(0, 1fr)
+    minmax(0, 1fr);
+
+  gap: 24px;
+
+  width: 100%;
+  max-width: 100%;
+
+  margin-top: 42px;
+}
+
+/* Full width field */
+.project-form-field-full {
+  grid-column: 1 / -1;
+}
+
+/* Field */
+.project-form-field {
+  width: 100%;
+  min-width: 0;
+}
+
+/* Labels */
+.project-form-field label {
+  display: block;
+
+  margin-bottom: 10px;
+
+  font-size: 14px;
+  font-weight: 700;
+
+  line-height: 1.4;
+}
+
+/* Inputs */
+.project-form-field input,
+.project-form-field select,
+.project-form-field textarea {
+  display: block;
+
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+
+  padding: 15px 16px;
+
+  font-family: inherit;
+  font-size: 14px;
+
+  color: #17201e;
+
+  background: #ffffff;
+
+  border: 1px solid #dde5e2;
+  border-radius: 8px;
+
+  outline: none;
+
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.project-form-field input:focus,
+.project-form-field select:focus,
+.project-form-field textarea:focus {
+  border-color: #004d40;
+
+  box-shadow:
+    0 0 0 3px rgba(0, 77, 64, 0.08);
+}
+
+.project-form-field textarea {
+  resize: vertical;
+
+  min-height: 140px;
+}
+
+/* Select */
+.project-form-field select {
+  appearance: auto;
+
+  cursor: pointer;
+}
+
+/* Error */
+.project-form-error {
+  width: 100%;
+
+  margin-top: 22px;
+
+  padding: 14px 16px;
+
+  color: #8f2d2d;
+
+  background: #fff4f4;
+
+  border: 1px solid #f0caca;
+
+  border-radius: 8px;
+
+  font-size: 14px;
+
+  line-height: 1.5;
+}
+
+/* Submit */
+.project-form-submit {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 10px;
+
+  width: auto;
+  max-width: 100%;
+
+  min-height: 52px;
+
+  margin-top: 28px;
+
+  padding: 0 24px;
+
+  color: #ffffff;
+
+  background: #004d40;
+
+  border: 1px solid #004d40;
+
+  border-radius: 7px;
+
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition:
+    background 0.25s ease,
+    transform 0.25s ease;
+}
+
+.project-form-submit:hover:not(:disabled) {
+  background: #003b32;
+
+  transform: translateY(-2px);
+}
+
+.project-form-submit:disabled {
+  opacity: 0.65;
+
+  cursor: not-allowed;
+}
+
+/* Note */
+.project-form-note {
+  width: 100%;
+  max-width: 700px;
+
+  margin: 16px 0 0;
+
+  color: #7a8581;
+
+  font-size: 14px;
+
+  line-height: 1.6;
+}
+
+/* Close */
+.project-inquiry-modal-close {
+  position: absolute;
+
+  top: 22px;
+  right: 22px;
+
+  z-index: 10;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 48px;
+  height: 48px;
+
+  padding: 0;
+
+  color: #17201e;
+
+  background: #ffffff;
+
+  border: 1px solid #dde5e2;
+
+  border-radius: 50%;
+
+  font-size: 28px;
+  line-height: 1;
+
+  cursor: pointer;
+
+  transition:
+    background 0.25s ease,
+    border-color 0.25s ease,
+    transform 0.25s ease;
+}
+
+.project-inquiry-modal-close:hover {
+  background: #f7f8f7;
+
+  border-color: #004d40;
+
+  transform: rotate(90deg);
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 800px) {
+  .project-inquiry-modal-backdrop {
+    padding: 16px;
+  }
+
+  .project-inquiry-modal {
+    width: 100%;
+    max-width: 100%;
+
+    max-height: calc(100dvh - 32px);
+
+    border-radius: 18px;
+  }
+
+  .project-inquiry-form {
+    padding: 46px 28px 32px;
+  }
+
+  .project-form-grid {
+    gap: 20px;
+  }
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 600px) {
+  .project-inquiry-modal-backdrop {
+    align-items: flex-end;
+
+    padding: 0;
+  }
+
+  .project-inquiry-modal {
+    width: 100vw;
+    max-width: 100vw;
+
+    height: auto;
+
+    max-height: 94dvh;
+
+    margin: 0;
+
+    border-radius: 20px 20px 0 0;
+
+    overflow-x: hidden;
+    overflow-y: auto;
+  }
+
+  .project-inquiry-form {
+    width: 100%;
+
+    max-width: 100%;
+
+    padding: 46px 18px 30px;
+  }
+
+  /* Single column on mobile */
+  .project-form-grid {
+    display: grid;
+
+    grid-template-columns: minmax(0, 1fr);
+
+    gap: 20px;
+
+    width: 100%;
+  }
+
+  .project-form-field,
+  .project-form-field-full {
+    grid-column: auto;
+
+    width: 100%;
+    min-width: 0;
+  }
+
+  /* Intro */
+  .project-form-intro {
+    padding-right: 44px;
+  }
+
+  .project-form-intro h2 {
+    font-size: 34px;
+
+    line-height: 1.05;
+
+    letter-spacing: -0.04em;
+  }
+
+  .project-form-intro p {
+    font-size: 14px;
+
+    line-height: 1.65;
+  }
+
+  /* Inputs */
+  .project-form-field input,
+  .project-form-field select,
+  .project-form-field textarea {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+
+    padding: 14px;
+
+    font-size: 14px;
+  }
+
+  .project-form-field textarea {
+    min-height: 130px;
+  }
+
+  /* Submit full width */
+  .project-form-submit {
+    width: 100%;
+
+    max-width: 100%;
+  }
+
+  /* Close button */
+  .project-inquiry-modal-close {
+    top: 16px;
+    right: 16px;
+
+    width: 42px;
+    height: 42px;
+
+    font-size: 24px;
+  }
+
+  /* Error */
+  .project-form-error {
+    font-size: 14px;
+  }
+
+  /* Note */
+  .project-form-note {
+    font-size: 14px;
+  }
+}
+
+
+/* =========================================================
+   VERY SMALL PHONES
+========================================================= */
+
+@media (max-width: 380px) {
+  .project-inquiry-form {
+    padding: 42px 14px 26px;
+  }
+
+  .project-form-intro {
+    padding-right: 38px;
+  }
+
+  .project-form-intro h2 {
+    font-size: 30px;
+  }
+
+  .project-form-grid {
+    gap: 18px;
+  }
+
+  .project-form-field input,
+  .project-form-field select,
+  .project-form-field textarea {
+    padding: 13px;
+  }
+
+  .project-inquiry-modal-close {
+    top: 13px;
+    right: 13px;
+
+    width: 40px;
+    height: 40px;
+  }
+}
+/* =========================================================
+   PROJECT INQUIRY POPUP
+========================================================= */
+
+.project-inquiry-modal-backdrop {
+  position: fixed;
+  inset: 0;
+
+  z-index: 999999;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 100%;
+  height: 100dvh;
+
+  padding: 24px;
+
+  background: rgba(0, 59, 50, 0.72);
+
+  overflow: hidden;
+
+  -webkit-backdrop-filter: blur(5px);
+  backdrop-filter: blur(5px);
+}
+
+
+/* =========================================================
+   DESKTOP POPUP
+========================================================= */
+
+.project-inquiry-modal {
+  position: relative;
+
+  width: min(900px, 100%);
+  max-width: 900px;
+
+  max-height: calc(100dvh - 48px);
+
+  margin: auto;
+
+  background: #ffffff;
+
+  border-radius: 20px;
+
+  overflow-x: hidden;
+  overflow-y: auto;
+
+  box-shadow:
+    0 30px 100px rgba(0, 0, 0, 0.25);
+
+  -webkit-overflow-scrolling: touch;
+
+  animation: projectModalIn 0.3s ease both;
+}
+
+
+/* =========================================================
+   POPUP ANIMATION
+========================================================= */
+
+@keyframes projectModalIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px) scale(0.98);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+
+/* =========================================================
+   FORM INSIDE POPUP
+========================================================= */
+
+.project-inquiry-modal .project-inquiry-form {
+  width: 100%;
+  max-width: 100%;
+
+  padding: 54px;
+}
+
+
+/* =========================================================
+   CLOSE BUTTON
+========================================================= */
+
+.project-inquiry-modal-close {
+  position: absolute;
+
+  top: 20px;
+  right: 20px;
+
+  z-index: 20;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 48px;
+  height: 48px;
+
+  padding: 0;
+
+  background: #ffffff;
+
+  color: #17201e;
+
+  border: 1px solid #dde5e2;
+
+  border-radius: 50%;
+
+  font-size: 28px;
+  font-weight: 400;
+
+  line-height: 1;
+
+  cursor: pointer;
+
+  transition:
+    transform 0.25s ease,
+    background 0.25s ease,
+    border-color 0.25s ease;
+}
+
+.project-inquiry-modal-close:hover {
+  background: #f7f8f7;
+
+  border-color: #004d40;
+
+  transform: rotate(90deg);
+}
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 900px) {
+  .project-inquiry-modal-backdrop {
+    padding: 18px;
+  }
+
+  .project-inquiry-modal {
+    width: 100%;
+    max-width: 720px;
+
+    max-height: calc(100dvh - 36px);
+
+    border-radius: 18px;
+  }
+
+  .project-inquiry-modal .project-inquiry-form {
+    padding: 50px 34px 36px;
+  }
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 600px) {
+  .project-inquiry-modal-backdrop {
+    align-items: flex-end;
+    justify-content: center;
+
+    padding: 0;
+
+    background: rgba(0, 59, 50, 0.70);
+  }
+
+  .project-inquiry-modal {
+    width: 100%;
+    max-width: 100%;
+
+    height: auto;
+
+    max-height: 92dvh;
+
+    margin: 0;
+
+    border-radius: 22px 22px 0 0;
+
+    overflow-x: hidden;
+    overflow-y: auto;
+
+    animation: projectModalMobileIn 0.3s ease both;
+  }
+
+  .project-inquiry-modal .project-inquiry-form {
+    width: 100%;
+
+    padding: 48px 20px 30px;
+  }
+
+  .project-inquiry-modal-close {
+    top: 14px;
+    right: 14px;
+
+    width: 42px;
+    height: 42px;
+
+    font-size: 24px;
+  }
+}
+
+
+/* =========================================================
+   MOBILE ANIMATION
+========================================================= */
+
+@keyframes projectModalMobileIn {
+  from {
+    opacity: 0;
+    transform: translateY(100%);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+/* =========================================================
+   SMALL PHONES
+========================================================= */
+
+@media (max-width: 380px) {
+  .project-inquiry-modal {
+    max-height: 94dvh;
+
+    border-radius: 18px 18px 0 0;
+  }
+
+  .project-inquiry-modal .project-inquiry-form {
+    padding: 46px 16px 26px;
+  }
+
+  .project-inquiry-modal-close {
+    top: 12px;
+    right: 12px;
+
+    width: 40px;
+    height: 40px;
+
+    font-size: 22px;
+  }
+}

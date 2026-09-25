@@ -1,26 +1,1068 @@
 @import "tailwindcss";
 
+/* =========================================================
+   GROWQWIQ — GLOBAL DESIGN SYSTEM
+   BUILD. REACH. GROW.
+   ========================================================= */
+
+
+/* =========================================================
+   01. THEME TOKENS
+   ========================================================= */
+
+@theme {
+  /* Brand */
+  --color-primary: #004D40;
+  --color-primary-dark: #003B32;
+  --color-primary-light: #E8F2EF;
+
+  --color-bronze: #B07A24;
+  --color-bronze-dark: #8F611C;
+  --color-bronze-light: #F5EBDD;
+
+  /* Backgrounds */
+  --color-white: #FFFFFF;
+  --color-off-white: #F7F8F7;
+  --color-surface: #F1F5F3;
+  --color-surface-dark: #E8EFEC;
+
+  /* Text */
+  --color-text-primary: #17201E;
+  --color-text-secondary: #66736F;
+  --color-text-muted: #7A8581;
+  --color-text-light: #A0AAA6;
+
+  /* Borders */
+  --color-border: #DDE5E2;
+  --color-border-dark: #C8D3CF;
+
+  /* Typography */
+  --font-sans: var(--font-manrope), sans-serif;
+}
+
+
+/* =========================================================
+   02. ROOT VARIABLES
+   ========================================================= */
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+
+  /* -----------------------------------------
+     Brand
+     ----------------------------------------- */
+
+  --primary: #004D40;
+  --primary-dark: #003B32;
+  --primary-light: #E8F2EF;
+
+  --bronze: #B07A24;
+  --bronze-dark: #8F611C;
+  --bronze-light: #F5EBDD;
+
+
+  /* -----------------------------------------
+     Backgrounds
+     ----------------------------------------- */
+
+  --white: #FFFFFF;
+  --off-white: #F7F8F7;
+  --surface: #F1F5F3;
+  --surface-dark: #E8EFEC;
+
+
+  /* -----------------------------------------
+     Text
+     ----------------------------------------- */
+
+  --text-primary: #17201E;
+  --text-secondary: #66736F;
+  --text-muted: #7A8581;
+  --text-light: #A0AAA6;
+
+
+  /* -----------------------------------------
+     Borders
+     ----------------------------------------- */
+
+  --border: #DDE5E2;
+  --border-dark: #C8D3CF;
+
+
+  /* -----------------------------------------
+     Layout
+     ----------------------------------------- */
+
+  --container-width: 1280px;
+
+  --header-height: 82px;
+
+  --section-padding-y: 96px;
+
+  --section-padding-y-tablet: 72px;
+
+  --section-padding-y-mobile: 52px;
+
+
+  /* -----------------------------------------
+     Radius
+     ----------------------------------------- */
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+  --radius-2xl: 32px;
+
+
+  /* -----------------------------------------
+     Shadows
+     ----------------------------------------- */
+
+  --shadow-sm:
+    0 4px 16px rgba(0, 77, 64, 0.05);
+
+  --shadow-md:
+    0 12px 35px rgba(0, 77, 64, 0.07);
+
+  --shadow-lg:
+    0 24px 60px rgba(0, 77, 64, 0.10);
+
+  --shadow-xl:
+    0 30px 80px rgba(0, 77, 64, 0.13);
+
+
+  /* -----------------------------------------
+     Transitions
+     ----------------------------------------- */
+
+  --transition-fast: 180ms ease;
+
+  --transition-base: 300ms ease;
+
+  --transition-slow: 500ms ease;
+
+  --transition-image:
+    700ms cubic-bezier(0.2, 0.7, 0.2, 1);
+
+
+  /* -----------------------------------------
+     Z-index
+     ----------------------------------------- */
+
+  --z-base: 1;
+  --z-content: 10;
+  --z-header: 100;
+  --z-overlay: 500;
+  --z-modal: 1000;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+
+/* =========================================================
+   03. RESET
+   ========================================================= */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
 }
 
-@media (prefers-color-scheme: dark) {
+
+html {
+  scroll-behavior: smooth;
+}
+
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+
+body {
+  min-height: 100vh;
+  background: var(--white);
+  color: var(--text-primary);
+  font-family: var(--font-manrope), sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+
+img {
+  height: auto;
+}
+
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+
+button {
+  cursor: pointer;
+}
+
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin: 0;
+}
+
+
+ul,
+ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+
+/* =========================================================
+   04. SELECTION
+   ========================================================= */
+
+::selection {
+  color: var(--white);
+  background: var(--primary);
+}
+
+
+/* =========================================================
+   05. SCROLLBAR
+   ========================================================= */
+
+html {
+  scrollbar-width: thin;
+  scrollbar-color: var(--border-dark) var(--off-white);
+}
+
+html::-webkit-scrollbar {
+  width: 8px;
+}
+
+html::-webkit-scrollbar-track {
+  background: var(--off-white);
+}
+
+html::-webkit-scrollbar-thumb {
+  background: var(--border-dark);
+  
+}
+
+html::-webkit-scrollbar-thumb:hover {
+  background: var(--primary);
+}
+
+
+/* =========================================================
+   06. CONTAINER
+   ========================================================= */
+
+.container {
+  width: min(
+    calc(100% - 48px),
+    var(--container-width)
+  );
+
+  margin-inline: auto;
+}
+
+
+/* =========================================================
+   07. SECTION SYSTEM
+   ========================================================= */
+
+.section {
+  position: relative;
+  padding-top: var(--section-padding-y);
+  padding-bottom: var(--section-padding-y);
+}
+
+
+.section-sm {
+  position: relative;
+  padding-top: 64px;
+  padding-bottom: 64px;
+}
+
+
+.section-lg {
+  position: relative;
+  padding-top: 120px;
+  padding-bottom: 120px;
+}
+
+
+/* =========================================================
+   08. SECTION LABEL
+   ========================================================= */
+
+.section-label {
+  display: inline-flex;
+  align-items: center;
+  color: var(--primary);
+  font-size: 12px;
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+
+/* Optional decorative line */
+
+.section-label-line {
+  display: inline-block;
+  width: 28px;
+  height: 1px;
+  margin-right: 11px;
+  background: var(--bronze);
+}
+
+
+/* =========================================================
+   09. GLOBAL HEADINGS
+   ========================================================= */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: var(--text-primary);
+  font-weight: 800;
+}
+
+
+/* H1 */
+
+h1 {
+  font-size: clamp(48px, 6vw, 76px);
+  line-height: 1.04;
+  letter-spacing: -2.8px;
+}
+
+
+/* H2 */
+
+h2 {
+  font-size: clamp(38px, 4.5vw, 60px);
+  line-height: 1.08;
+  letter-spacing: -1.8px;
+}
+
+
+/* H3 */
+
+h3 {
+  font-size: 24px;
+  line-height: 1.3;
+  letter-spacing: -0.4px;
+}
+
+
+/* H4 */
+
+h4 {
+  font-size: 20px;
+  line-height: 1.35;
+}
+
+
+/* =========================================================
+   10. TEXT UTILITIES
+   ========================================================= */
+
+.text-primary {
+  color: var(--text-primary);
+}
+
+.text-secondary {
+  color: var(--text-secondary);
+}
+
+.text-muted {
+  color: var(--text-muted);
+}
+
+.text-green {
+  color: var(--primary);
+}
+
+.text-bronze {
+  color: var(--bronze);
+}
+
+
+/*
+  Use this when headings need to remain
+  completely uniform in color.
+*/
+
+.heading-dark {
+  color: var(--text-primary);
+}
+
+
+/* =========================================================
+   11. TEXT BALANCE
+   ========================================================= */
+
+.text-balance {
+  text-wrap: balance;
+}
+
+
+/* =========================================================
+   12. BUTTON SYSTEM
+   ========================================================= */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  min-height: 48px;
+
+  padding: 0 20px;
+
+  border: 1px solid transparent;
+ 
+
+  font-size: 14px;
+  font-weight: 800;
+  line-height: 1;
+
+  white-space: nowrap;
+
+  transition:
+    color var(--transition-fast),
+    background var(--transition-fast),
+    border-color var(--transition-fast),
+    transform var(--transition-fast),
+    box-shadow var(--transition-base);
+}
+
+
+/* Primary */
+
+.btn-primary {
+  color: var(--white);
+  background: var(--primary);
+  border-color: var(--primary);
+}
+
+.btn-primary:hover {
+  color: var(--white);
+  background: var(--primary-dark);
+  border-color: var(--primary-dark);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+
+/* Secondary */
+
+.btn-secondary {
+  color: var(--primary);
+  background: var(--white);
+  border-color: var(--primary);
+}
+
+.btn-secondary:hover {
+  color: var(--white);
+  background: var(--primary);
+  border-color: var(--primary);
+  transform: translateY(-2px);
+}
+
+
+/* Bronze */
+
+.btn-bronze {
+  color: var(--white);
+  background: var(--bronze);
+  border-color: var(--bronze);
+}
+
+.btn-bronze:hover {
+  background: var(--bronze-dark);
+  border-color: var(--bronze-dark);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+
+/* Ghost */
+
+.btn-ghost {
+  color: var(--primary);
+  background: transparent;
+  border-color: transparent;
+}
+
+.btn-ghost:hover {
+  background: var(--primary-light);
+}
+
+
+/* Large */
+
+.btn-lg {
+  min-height: 54px;
+  padding-inline: 23px;
+
+  font-size: 14px;
+}
+
+
+/* Small */
+
+.btn-sm {
+  min-height: 42px;
+  padding-inline: 16px;
+  
+  font-size: 13px;
+}
+
+
+/* Arrow inside buttons */
+
+.btn-arrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform var(--transition-fast);
+}
+
+.btn:hover .btn-arrow {
+  transform: translateX(3px);
+}
+
+
+/* =========================================================
+   13. LINK SYSTEM
+   ========================================================= */
+
+.text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+
+  color: var(--primary);
+
+  font-size: 14px;
+  font-weight: 800;
+
+  transition:
+    color var(--transition-fast),
+    gap var(--transition-fast);
+}
+
+.text-link:hover {
+  color: var(--primary-dark);
+  gap: 11px;
+}
+
+
+.text-link-bronze {
+  color: var(--bronze);
+}
+
+.text-link-bronze:hover {
+  color: var(--bronze-dark);
+}
+
+
+/* =========================================================
+   14. CARD SYSTEM
+   ========================================================= */
+
+.card {
+  background: var(--white);
+  border: 1px solid var(--border);
+ 
+  box-shadow: var(--shadow-sm);
+}
+
+
+.card-hover {
+  transition:
+    transform var(--transition-base),
+    border-color var(--transition-base),
+    box-shadow var(--transition-base);
+}
+
+.card-hover:hover {
+  transform: translateY(-5px);
+  border-color: var(--border-dark);
+  box-shadow: var(--shadow-md);
+}
+
+
+/* =========================================================
+   15. IMAGE SYSTEM
+   ========================================================= */
+
+.image-wrapper {
+  position: relative;
+  overflow: hidden;
+}
+
+
+.image-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+
+  transition: transform var(--transition-image);
+}
+
+
+.image-wrapper:hover img {
+  transform: scale(1.04);
+}
+
+
+/* =========================================================
+   16. BADGE SYSTEM
+   ========================================================= */
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  min-height: 30px;
+
+  padding: 5px 11px;
+
+  border-radius: 999px;
+
+  font-size: 11px;
+  font-weight: 800;
+  line-height: 1;
+
+  white-space: nowrap;
+}
+
+
+.badge-green {
+  color: var(--primary);
+  background: var(--primary-light);
+  border: 1px solid rgba(0, 77, 64, 0.10);
+}
+
+
+.badge-bronze {
+  color: var(--bronze);
+  background: var(--bronze-light);
+  border: 1px solid rgba(176, 122, 36, 0.12);
+}
+
+
+.badge-dark {
+  color: var(--white);
+  background: var(--primary);
+}
+
+
+/* =========================================================
+   17. DIVIDERS
+   ========================================================= */
+
+.divider {
+  width: 100%;
+  height: 1px;
+  background: var(--border);
+}
+
+
+.divider-dark {
+  background: var(--border-dark);
+}
+
+
+/* =========================================================
+   18. GREEN ACCENT LINE
+   ========================================================= */
+
+.accent-line {
+  width: 42px;
+  height: 2px;
+  background: var(--primary);
+}
+
+
+.accent-line-bronze {
+  background: var(--bronze);
+}
+
+
+/* =========================================================
+   19. GRID UTILITIES
+   ========================================================= */
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+
+.grid-4 {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+
+/* =========================================================
+   20. FOCUS STATES
+   ========================================================= */
+
+:focus-visible {
+  outline: 2px solid var(--bronze);
+  outline-offset: 3px;
+}
+
+
+/* =========================================================
+   21. FORM ELEMENTS
+   ========================================================= */
+
+input,
+textarea,
+select {
+  width: 100%;
+
+  color: var(--text-primary);
+  background: var(--white);
+
+  border: 1px solid var(--border);
+ 
+
+  outline: none;
+
+  transition:
+    border-color var(--transition-fast),
+    box-shadow var(--transition-fast);
+}
+
+
+input,
+select {
+  min-height: 48px;
+  padding: 0 14px;
+}
+
+
+textarea {
+  min-height: 140px;
+  padding: 13px 14px;
+  resize: vertical;
+}
+
+
+input::placeholder,
+textarea::placeholder {
+  color: var(--text-light);
+}
+
+
+input:focus,
+textarea:focus,
+select:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(0, 77, 64, 0.08);
+}
+
+
+/* =========================================================
+   22. HEADER OFFSET
+   ========================================================= */
+
+main {
+  position: relative;
+}
+
+
+/* =========================================================
+   23. RESPONSIVE — TABLET
+   ========================================================= */
+
+@media (max-width: 1024px) {
+
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --section-padding-y: 72px;
+  }
+
+
+  .container {
+    width: min(
+      calc(100% - 40px),
+      var(--container-width)
+    );
+  }
+
+
+  h1 {
+    font-size: clamp(44px, 6vw, 60px);
+    letter-spacing: -2px;
+  }
+
+
+  h2 {
+    font-size: clamp(36px, 5vw, 48px);
+    letter-spacing: -1.3px;
+  }
+
+
+  h3 {
+    font-size: 22px;
+  }
+
+
+  .section {
+    padding-top: 72px;
+    padding-bottom: 72px;
+  }
+
+
+  .section-lg {
+    padding-top: 90px;
+    padding-bottom: 90px;
+  }
+
+
+  .grid-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+
+/* =========================================================
+   24. RESPONSIVE — MOBILE
+   ========================================================= */
+
+@media (max-width: 768px) {
+
+  :root {
+    --header-height: 72px;
+
+    --section-padding-y: 52px;
+  }
+
+
+  .container {
+    width: calc(100% - 28px);
+  }
+
+
+  .section {
+    padding-top: 52px;
+    padding-bottom: 52px;
+  }
+
+
+  .section-sm {
+    padding-top: 42px;
+    padding-bottom: 42px;
+  }
+
+
+  .section-lg {
+    padding-top: 68px;
+    padding-bottom: 68px;
+  }
+
+
+  /* -----------------------------------------
+     Typography
+     ----------------------------------------- */
+
+  h1 {
+    font-size: clamp(36px, 9vw, 48px);
+    line-height: 1.08;
+    letter-spacing: -1.5px;
+  }
+
+
+  h2 {
+    font-size: clamp(30px, 7.5vw, 38px);
+    line-height: 1.12;
+    letter-spacing: -0.8px;
+  }
+
+
+  h3 {
+    font-size: 21px;
+    line-height: 1.3;
+  }
+
+
+  body {
+    font-size: 15px;
+  }
+
+
+  /* -----------------------------------------
+     Section label
+     ----------------------------------------- */
+
+  .section-label {
+    font-size: 10px;
+    letter-spacing: 1.6px;
+  }
+
+
+  .section-label-line {
+    width: 22px;
+    margin-right: 8px;
+  }
+
+
+  /* -----------------------------------------
+     Buttons
+     ----------------------------------------- */
+
+  .btn {
+    min-height: 48px;
+    padding-inline: 18px;
+  }
+
+
+  .btn-lg {
+    min-height: 50px;
+    padding-inline: 19px;
+  }
+
+
+  /* -----------------------------------------
+     Grids
+     ----------------------------------------- */
+
+  .grid-2,
+  .grid-3,
+  .grid-4 {
+    grid-template-columns: 1fr;
+  }
 }
+
+
+/* =========================================================
+   25. RESPONSIVE — SMALL MOBILE
+   ========================================================= */
+
+@media (max-width: 480px) {
+
+  .container {
+    width: calc(100% - 28px);
+  }
+
+
+  .section {
+    padding-top: 42px;
+    padding-bottom: 42px;
+  }
+
+
+  .section-sm {
+    padding-top: 36px;
+    padding-bottom: 36px;
+  }
+
+
+  .section-lg {
+    padding-top: 56px;
+    padding-bottom: 56px;
+  }
+
+
+  h1 {
+    font-size: 34px;
+    line-height: 1.08;
+    letter-spacing: -1px;
+  }
+
+
+  h2 {
+    font-size: 28px;
+    line-height: 1.12;
+    letter-spacing: -0.6px;
+  }
+
+
+  h3 {
+    font-size: 20px;
+  }
+
+
+  .btn {
+    min-height: 48px;
+   
+  }
+
+
+  .btn-lg {
+    min-height: 48px;
+  }
+}
+
+
+/* =========================================================
+   26. REDUCED MOTION
+   ========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  html {
+    scroll-behavior: auto;
+  }
+
+
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
+

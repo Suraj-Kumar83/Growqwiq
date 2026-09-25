@@ -1,0 +1,471 @@
+/* =========================================================
+   GROWQWIQ — WHAT WE BELIEVE
+========================================================= */
+
+.about-beliefs {
+  position: relative;
+
+  padding: 40px 0;
+
+  background: var(--color-off-white);
+
+  border-bottom: 1px solid var(--color-border);
+
+  overflow: hidden;
+}
+
+
+/* =========================================================
+   BACKGROUND DETAIL
+========================================================= */
+
+.about-beliefs::before {
+  content: "";
+
+  position: absolute;
+
+  top: 0;
+  right: 0;
+
+  width: 42%;
+  height: 100%;
+
+  pointer-events: none;
+
+  background:
+    linear-gradient(
+      90deg,
+      transparent,
+      rgba(0, 77, 64, 0.025)
+    );
+}
+
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+.about-beliefs-header {
+  position: relative;
+  z-index: 2;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding-bottom: 18px;
+
+  border-bottom: 1px solid var(--color-border);
+}
+
+.about-beliefs-label {
+  display: flex;
+  align-items: center;
+
+  gap: 10px;
+
+  color: var(--color-primary);
+
+  font-family: var(--font-geist-mono), monospace;
+
+  font-size: 14px;
+  font-weight: 800;
+
+  letter-spacing: 1.6px;
+}
+
+.about-beliefs-dot {
+  width: 7px;
+  height: 7px;
+
+  border-radius: 50%;
+
+  background: var(--color-bronze);
+
+  box-shadow:
+    0 0 0 5px rgba(176, 122, 36, 0.1);
+}
+
+.about-beliefs-index {
+  color: var(--color-text-light);
+
+  font-family: var(--font-geist-mono), monospace;
+
+  font-size: 14px;
+  font-weight: 700;
+
+  letter-spacing: 1px;
+}
+
+
+/* =========================================================
+   INTRO
+========================================================= */
+
+.about-beliefs-intro {
+  position: relative;
+  z-index: 2;
+
+  display: grid;
+
+  grid-template-columns: 0.35fr 1.65fr;
+
+  gap: 60px;
+
+  padding: 75px 0 70px;
+}
+
+.about-beliefs-small-label {
+  color: var(--color-text-muted);
+
+  font-family: var(--font-geist-mono), monospace;
+
+  font-size: 14px;
+  font-weight: 700;
+
+  letter-spacing: 1.3px;
+}
+
+.about-beliefs-intro-right h2 {
+  max-width: 850px;
+
+  margin: 0;
+
+  color: var(--color-text-primary);
+
+  font-family: var(--font-geist-mono), monospace;
+
+  font-size: clamp(42px, 5vw, 72px);
+
+  font-weight: 700;
+
+  line-height: 0.99;
+
+  letter-spacing: -4px;
+}
+
+.about-beliefs-intro-right h2 span {
+  color: var(--color-primary);
+}
+
+.about-beliefs-intro-right p {
+  max-width: 600px;
+
+  margin: 32px 0 0;
+
+  color: var(--color-text-secondary);
+
+  font-family: var(--font-geist-mono), monospace;
+
+  font-size: 15px;
+
+  line-height: 1.75;
+}
+
+
+/* =========================================================
+   BELIEF GRID
+========================================================= */
+
+.about-beliefs-grid {
+  position: relative;
+  z-index: 2;
+
+  display: grid;
+
+  grid-template-columns: repeat(2, 1fr);
+
+  border-top: 1px solid var(--color-border);
+  border-left: 1px solid var(--color-border);
+}
+
+.about-belief-card {
+  position: relative;
+
+  min-height: 300px;
+
+  padding: 28px;
+
+  background: rgba(255, 255, 255, 0.65);
+
+  border-right: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border);
+
+  transition:
+    background 0.3s ease,
+    transform 0.3s ease;
+}
+
+.about-belief-card:hover {
+  background: var(--color-white);
+}
+
+.about-belief-card:nth-child(1),
+.about-belief-card:nth-child(3) {
+  border-right: 1px solid var(--color-border);
+}
+
+
+/* =========================================================
+   CARD TOP
+========================================================= */
+
+.about-belief-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.about-belief-number {
+  color: var(--color-bronze);
+
+  font-family: var(--font-geist-mono), monospace;
+
+  font-size: 14px;
+  font-weight: 800;
+
+  letter-spacing: 1px;
+}
+
+.about-belief-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 38px;
+  height: 38px;
+
+  color: var(--color-primary);
+
+  border: 1px solid var(--color-border);
+
+  background: var(--color-white);
+}
+
+
+/* =========================================================
+   CARD CONTENT
+========================================================= */
+
+.about-belief-content {
+  max-width: 470px;
+
+  margin-top: 65px;
+}
+
+.about-belief-content h3 {
+  margin: 0;
+
+  color: var(--color-text-primary);
+
+  font-family: var(--font-geist-mono), monospace;
+
+  font-size: 20px;
+
+  font-weight: 800;
+
+  line-height: 1.25;
+
+  letter-spacing: -0.3px;
+}
+
+.about-belief-content p {
+  margin: 15px 0 0;
+
+  color: var(--color-text-secondary);
+
+  font-size: 14px;
+
+  line-height: 1.75;
+}
+
+
+/* =========================================================
+   CARD FOOTER
+========================================================= */
+
+.about-belief-bottom {
+  position: absolute;
+
+  left: 28px;
+  right: 28px;
+  bottom: 24px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding-top: 15px;
+
+  border-top: 1px solid var(--color-border);
+}
+
+.about-belief-bottom span {
+  color: var(--color-text-light);
+
+  font-family: var(--font-geist-mono), monospace;
+
+  font-size: 14px;
+
+  font-weight: 700;
+
+  letter-spacing: 1px;
+}
+
+.about-belief-arrow {
+  color: var(--color-primary);
+
+  transition:
+    transform 0.25s ease,
+    color 0.25s ease;
+}
+
+.about-belief-card:hover .about-belief-arrow {
+  transform: translate(3px, -3px);
+
+  color: var(--color-bronze);
+}
+
+
+/* =========================================================
+   FOOTER STATEMENT
+========================================================= */
+
+.about-beliefs-footer {
+  position: relative;
+  z-index: 2;
+
+  display: flex;
+  align-items: flex-start;
+
+  gap: 15px;
+
+  max-width: 850px;
+
+  margin-top: 42px;
+}
+
+.about-beliefs-footer-line {
+  width: 2px;
+  min-height: 45px;
+
+  flex-shrink: 0;
+
+  background: var(--color-bronze);
+}
+
+.about-beliefs-footer p {
+  margin: 0;
+
+  color: var(--color-text-primary);
+
+  font-family: var(--font-geist-mono), monospace;
+
+  font-size: 15px;
+
+  font-weight: 600;
+
+  line-height: 1.7;
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 900px) {
+
+  .about-beliefs-intro {
+    grid-template-columns: 1fr;
+
+    gap: 25px;
+  }
+
+  .about-beliefs-small-label {
+    display: block;
+  }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 768px) {
+
+  .about-beliefs {
+    padding: 30px 0;
+  }
+
+  .about-beliefs-intro {
+    padding: 50px 0 50px;
+  }
+
+  .about-beliefs-intro-right h2 {
+    font-size: 40px;
+
+    letter-spacing: -2px;
+  }
+
+  .about-beliefs-intro-right p {
+    margin-top: 25px;
+
+    font-size: 14px;
+  }
+
+  .about-beliefs-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-belief-card {
+    min-height: 280px;
+
+    padding: 22px;
+  }
+
+  .about-belief-content {
+    margin-top: 50px;
+  }
+
+  .about-belief-bottom {
+    left: 22px;
+    right: 22px;
+  }
+
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 480px) {
+
+  .about-beliefs-header {
+    align-items: flex-start;
+  }
+
+  .about-beliefs-index {
+    display: none;
+  }
+
+  .about-beliefs-intro-right h2 {
+    font-size: 36px;
+
+    letter-spacing: -1.8px;
+  }
+
+  .about-belief-card {
+    min-height: 300px;
+  }
+
+  .about-belief-content h3 {
+    font-size: 19px;
+  }
+
+  .about-belief-content p {
+    font-size: 14px;
+  }
+
+}

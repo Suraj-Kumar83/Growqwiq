@@ -1,0 +1,984 @@
+/* =========================================================
+   WEBSITE DEVELOPMENT HERO
+========================================================= */
+
+.website-development-hero {
+  position: relative;
+  overflow: hidden;
+
+  min-height: 760px;
+
+  display: flex;
+  align-items: center;
+
+  padding: 30px 0;
+
+  background: var(--off-white);
+}
+
+
+/* =========================================================
+   BACKGROUND GRID
+========================================================= */
+
+.website-development-hero-grid {
+  position: absolute;
+  inset: 0;
+
+  pointer-events: none;
+
+  opacity: 0.45;
+
+  background-image:
+    linear-gradient(
+      to right,
+      rgba(0, 77, 64, 0.055) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      to bottom,
+      rgba(0, 77, 64, 0.055) 1px,
+      transparent 1px
+    );
+
+  background-size: 70px 70px;
+
+  mask-image: linear-gradient(
+    to bottom,
+    black 0%,
+    transparent 90%
+  );
+}
+
+
+/* =========================================================
+   MAIN LAYOUT
+========================================================= */
+
+.website-development-hero-layout {
+  position: relative;
+  z-index: 2;
+
+  display: grid;
+
+  grid-template-columns:
+    minmax(0, 1.15fr)
+    minmax(380px, 0.85fr);
+
+  align-items: center;
+
+  gap: 80px;
+}
+
+
+/* =========================================================
+   WORK COLLAGE
+========================================================= */
+
+.website-development-work {
+  position: relative;
+
+  width: 100%;
+
+  min-height: 590px;
+}
+
+
+/* =========================================================
+   MAIN PROJECT
+========================================================= */
+
+.website-development-work-main {
+  position: absolute;
+
+  top: 30px;
+  left: 30px;
+
+  width: 74%;
+  height: 420px;
+
+  overflow: hidden;
+
+ 
+
+  background: var(--white);
+
+  border: 1px solid var(--border);
+
+  box-shadow:
+    0 35px 80px rgba(0, 77, 64, 0.15),
+    0 10px 30px rgba(0, 0, 0, 0.05);
+
+  transform: rotate(-1.5deg);
+
+  transition:
+    transform 0.5s ease,
+    box-shadow 0.5s ease;
+}
+
+.website-development-work-main:hover {
+  transform: rotate(0deg) translateY(-5px);
+
+  box-shadow:
+    0 45px 90px rgba(0, 77, 64, 0.18),
+    0 15px 35px rgba(0, 0, 0, 0.06);
+}
+
+
+/* =========================================================
+   IMAGES
+========================================================= */
+
+.website-development-work-image {
+  object-fit: contain;
+  object-position: center;
+
+  padding: 8px;
+
+  transition: transform 0.7s ease;
+}
+
+.website-development-work-main:hover
+.website-development-work-image {
+  transform: scale(1.015);
+}
+
+
+/* =========================================================
+   MAIN IMAGE OVERLAY
+========================================================= */
+
+.website-development-work-overlay {
+  position: absolute;
+  inset: 0;
+
+  pointer-events: none;
+
+  background:
+    linear-gradient(
+      to top,
+      rgba(0, 59, 50, 0.72),
+      transparent 40%
+    );
+}
+
+
+/* =========================================================
+   MAIN PROJECT LABEL
+========================================================= */
+
+.website-development-work-label {
+  position: absolute;
+
+  left: 20px;
+  bottom: 20px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 10px;
+
+  color: var(--white);
+
+  font-size: 14px;
+  font-weight: 800;
+
+  letter-spacing: 0.08em;
+}
+
+.website-development-work-label span {
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  width: 30px;
+  height: 30px;
+
+
+
+  background: var(--bronze);
+
+  font-size: 14px;
+}
+
+
+/* =========================================================
+   SMALL PROJECT CARDS
+========================================================= */
+
+.website-development-work-card {
+  position: absolute;
+
+  overflow: hidden;
+
+
+
+  background: var(--white);
+
+  border: 1px solid var(--border);
+
+  box-shadow:
+    0 20px 50px rgba(0, 77, 64, 0.12);
+
+  transition:
+    transform 0.45s ease,
+    box-shadow 0.45s ease;
+}
+
+.website-development-work-card:hover {
+  z-index: 10;
+
+  box-shadow:
+    0 30px 65px rgba(0, 77, 64, 0.18);
+}
+
+
+/* Card 02 */
+
+.website-development-work-card-one {
+  top: 0;
+  right: 5px;
+
+  width: 220px;
+  height: 145px;
+
+  transform: rotate(2.5deg);
+}
+
+.website-development-work-card-one:hover {
+  transform: rotate(0deg) translateY(-6px);
+}
+
+
+/* Card 03 */
+
+.website-development-work-card-two {
+  right: 0;
+  bottom: 90px;
+
+  width: 245px;
+  height: 165px;
+
+  transform: rotate(-2deg);
+}
+
+.website-development-work-card-two:hover {
+  transform: rotate(0deg) translateY(-6px);
+}
+
+
+/* Card 04 */
+
+.website-development-work-card-three {
+  left: 0;
+  bottom: 25px;
+
+  width: 205px;
+  height: 140px;
+
+  transform: rotate(2deg);
+}
+
+.website-development-work-card-three:hover {
+  transform: rotate(0deg) translateY(-6px);
+}
+
+
+/* Card 05 */
+
+.website-development-work-card-four {
+  left: 245px;
+  bottom: 0;
+
+  width: 220px;
+  height: 145px;
+
+  transform: rotate(-1deg);
+}
+
+.website-development-work-card-four:hover {
+  transform: rotate(0deg) translateY(-6px);
+}
+
+
+/* =========================================================
+   SMALL CARD OVERLAY
+========================================================= */
+
+.website-development-work-card-overlay {
+  position: absolute;
+  inset: 0;
+
+  background:
+    linear-gradient(
+      135deg,
+      rgba(0, 77, 64, 0.08),
+      transparent 60%
+    );
+
+  pointer-events: none;
+}
+
+
+/* =========================================================
+   PROJECT NUMBER
+========================================================= */
+
+.website-development-work-number {
+  position: absolute;
+
+  top: 10px;
+  left: 10px;
+
+  width: 27px;
+  height: 27px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+
+  background: rgba(255, 255, 255, 0.94);
+
+  color: var(--primary);
+
+  font-size: 14px;
+  font-weight: 800;
+}
+
+
+/* =========================================================
+   PROJECT COUNT BADGE
+========================================================= */
+
+.website-development-work-badge {
+  position: absolute;
+
+  right: 45px;
+  top: 235px;
+
+  z-index: 12;
+
+  display: flex;
+  align-items: center;
+
+  gap: 10px;
+
+  padding: 12px 15px;
+
+ 
+
+  background: var(--primary);
+
+  color: var(--white);
+
+  box-shadow:
+    0 15px 35px rgba(0, 77, 64, 0.2);
+
+  transform: rotate(2deg);
+}
+
+.website-development-work-badge strong {
+  font-size: 25px;
+
+  line-height: 1;
+
+  font-weight: 800;
+}
+
+.website-development-work-badge span {
+  font-size: 14px;
+
+  line-height: 1.2;
+
+  font-weight: 700;
+
+  letter-spacing: 0.06em;
+}
+
+
+/* =========================================================
+   RIGHT CONTENT
+========================================================= */
+
+.website-development-hero-content {
+  max-width: 590px;
+}
+
+
+/* =========================================================
+   EYEBROW
+========================================================= */
+
+.website-development-hero-eyebrow {
+  display: flex;
+  align-items: center;
+
+  gap: 10px;
+
+  margin-bottom: 24px;
+
+  color: var(--primary);
+
+  font-size: 14px;
+  font-weight: 800;
+
+  letter-spacing: 0.12em;
+}
+
+.website-development-hero-eyebrow span {
+  width: 34px;
+  height: 2px;
+
+  background: var(--bronze);
+}
+
+
+/* =========================================================
+   HEADING
+========================================================= */
+
+.website-development-hero-content h1 {
+  margin: 0;
+
+  color: var(--text-primary);
+
+  font-size: clamp(48px, 5vw, 70px);
+
+  line-height: 1.02;
+
+  font-weight: 800;
+
+  letter-spacing: -0.045em;
+}
+
+.website-development-hero-content h1 span {
+  color: var(--primary);
+}
+
+
+/* =========================================================
+   DESCRIPTION
+========================================================= */
+
+.website-development-hero-content > p {
+  max-width: 530px;
+
+  margin-top: 28px;
+
+  color: var(--text-secondary);
+
+  font-size: 17px;
+
+  line-height: 1.7;
+}
+
+
+/* =========================================================
+   ACTIONS
+========================================================= */
+
+.website-development-hero-actions {
+  display: flex;
+  align-items: center;
+
+  gap: 25px;
+
+  margin-top: 34px;
+}
+
+.website-development-hero-actions .btn {
+  min-height: 52px;
+
+  padding-inline: 22px;
+}
+
+
+/* =========================================================
+   WORK LINK
+========================================================= */
+
+.website-development-hero-work-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 18px;
+
+  color: var(--text-primary);
+  font-size: 14px;
+  font-weight: 800;
+  text-decoration: none;
+
+  border: 1px solid var(--primary);
+  
+  background: transparent;
+
+  transition:
+    color 0.25s ease,
+    background 0.25s ease,
+    gap 0.25s ease;
+}
+
+.website-development-hero-work-link:hover {
+  color: var(--white);
+  background: var(--primary);
+  gap: 12px;
+}
+
+/* =========================================================
+   CAPABILITIES
+========================================================= */
+
+.website-development-hero-capabilities {
+  display: flex;
+
+  margin-top: 42px;
+
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.website-development-hero-capabilities > div {
+  flex: 1;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 5px;
+
+  padding: 17px 15px;
+}
+
+.website-development-hero-capabilities > div + div {
+  border-left: 1px solid var(--border);
+}
+
+.website-development-hero-capabilities strong {
+  color: var(--bronze);
+
+  font-size: 14px;
+
+  font-weight: 800;
+}
+
+.website-development-hero-capabilities span {
+  color: var(--text-primary);
+
+  font-size: 14px;
+
+  font-weight: 800;
+
+  letter-spacing: 0.08em;
+}
+
+
+/* =========================================================
+   NOTE
+========================================================= */
+
+.website-development-hero-note {
+  display: flex;
+
+  gap: 12px;
+
+  margin-top: 25px;
+}
+
+.website-development-hero-note-line {
+  flex-shrink: 0;
+
+  width: 2px;
+
+  background: var(--bronze);
+}
+
+.website-development-hero-note p {
+  margin: 0;
+
+  color: var(--text-muted);
+
+  font-size: 14px;
+
+  line-height: 1.6;
+}
+
+/* =========================================================
+   FREE WEBSITE AUDIT CARD
+========================================================= */
+
+.website-development-audit-card {
+  position: relative;
+
+  display: flex;
+  align-items: center;
+
+  gap: 15px;
+
+  width: 100%;
+
+  margin-top: 28px;
+  padding: 16px 18px;
+
+  border: 1px solid var(--border);
+
+  border-left: 3px solid var(--bronze);
+
+ 
+
+  background: var(--white);
+
+  color: inherit;
+
+  text-decoration: none;
+
+  box-shadow:
+    0 10px 30px rgba(0, 77, 64, 0.06);
+
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.website-development-audit-card:hover {
+  transform: translateY(-3px);
+
+  border-color: var(--bronze);
+
+  box-shadow:
+    0 18px 40px rgba(0, 77, 64, 0.1);
+}
+
+
+/* =========================================================
+   AUDIT ICON
+========================================================= */
+
+.website-development-audit-icon {
+  flex-shrink: 0;
+
+  width: 44px;
+  height: 44px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+
+  color: var(--primary);
+
+  background: var(--primary-light);
+}
+
+
+/* =========================================================
+   AUDIT CONTENT
+========================================================= */
+
+.website-development-audit-content {
+  min-width: 0;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 3px;
+}
+
+.website-development-audit-content > span {
+  color: var(--bronze);
+
+  font-size: 14px;
+  font-weight: 800;
+
+  letter-spacing: 0.08em;
+}
+
+.website-development-audit-content > strong {
+  color: var(--text-primary);
+
+  font-size: 16px;
+  font-weight: 800;
+
+  line-height: 1.3;
+}
+
+.website-development-audit-content > p {
+  max-width: 500px;
+
+  margin: 0;
+
+  color: var(--text-muted);
+
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+
+/* =========================================================
+   AUDIT ARROW
+========================================================= */
+
+.website-development-audit-arrow {
+  flex-shrink: 0;
+
+  width: 38px;
+  height: 38px;
+
+  margin-left: auto;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  color: var(--white);
+
+  background: var(--primary);
+
+  transition:
+    transform 0.3s ease,
+    background 0.3s ease;
+}
+
+.website-development-audit-card:hover
+.website-development-audit-arrow {
+  transform: translate(3px, -3px);
+
+  background: var(--bronze);
+}
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 1100px) {
+
+  .website-development-hero-layout {
+    grid-template-columns: 1fr;
+
+    gap: 70px;
+  }
+
+  .website-development-hero-content {
+    max-width: 760px;
+  }
+
+  .website-development-work {
+    max-width: 800px;
+
+    margin-inline: auto;
+
+    width: 100%;
+  }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 640px) {
+
+  .website-development-hero {
+    min-height: auto;
+
+    padding: 20px 0 15px;
+  }
+
+
+  .website-development-hero-layout {
+    gap: 50px;
+  }
+
+
+  /* Content */
+
+  .website-development-hero-eyebrow {
+    font-size: 14px;
+
+    margin-bottom: 8px;
+  }
+
+  .website-development-hero-content h1 {
+    font-size: 43px;
+
+    letter-spacing: -0.04em;
+  }
+
+  .website-development-hero-content > p {
+    margin-top: 20px;
+
+    font-size: 14px;
+
+    line-height: 1.65;
+  }
+
+
+  /* Buttons */
+
+  .website-development-hero-actions {
+    flex-direction: column;
+
+    align-items: stretch;
+
+    gap: 12px;
+
+    margin-top: 27px;
+  }
+
+  .website-development-hero-actions .btn {
+    width: 100%;
+  }
+
+  .website-development-hero-work-link {
+    min-height: 48px;
+
+    justify-content: center;
+
+    border: 1px solid var(--border);
+
+   
+  }
+
+
+  /* Capabilities */
+
+  .website-development-hero-capabilities {
+    margin-top: 32px;
+  }
+
+  .website-development-hero-capabilities > div {
+    padding: 14px 7px;
+
+    text-align: center;
+
+    align-items: center;
+  }
+
+  .website-development-hero-capabilities strong,
+  .website-development-hero-capabilities span {
+    font-size: 14px;
+  }
+
+
+  /* Work */
+
+  .website-development-work {
+    min-height: 430px;
+  }
+
+  .website-development-work-main {
+    top: 20px;
+    left: 10px;
+
+    width: 78%;
+    height: 270px;
+
+  }
+
+
+  .website-development-work-card-one {
+    top: 0;
+    right: 0;
+
+    width: 125px;
+    height: 90px;
+  }
+
+  .website-development-work-card-two {
+    right: 0;
+    bottom: 75px;
+
+    width: 145px;
+    height: 100px;
+  }
+
+  .website-development-work-card-three {
+    left: 0;
+    bottom: 15px;
+
+    width: 125px;
+    height: 90px;
+  }
+
+  .website-development-work-card-four {
+    left: 145px;
+    bottom: 0;
+
+    width: 135px;
+    height: 90px;
+  }
+
+
+  .website-development-work-badge {
+    right: 15px;
+    top: 170px;
+
+    padding: 9px 11px;
+
+    gap: 7px;
+  }
+
+  .website-development-work-badge strong {
+    font-size: 20px;
+  }
+
+  .website-development-work-badge span {
+    font-size: 14px;
+  }
+
+  .website-development-work-label {
+    left: 12px;
+    bottom: 12px;
+
+    font-size: 14px;
+  }
+
+  .website-development-work-label span {
+    width: 26px;
+    height: 26px;
+  }
+
+  .website-development-audit-card {
+  align-items: flex-start;
+
+  gap: 10px;
+
+  margin-top: 22px;
+
+  padding: 14px;
+}
+
+.website-development-audit-icon {
+  width: 40px;
+  height: 40px;
+}
+
+.website-development-audit-content > span {
+  font-size: 14px;
+}
+
+.website-development-audit-content > strong {
+  font-size: 14px;
+}
+
+.website-development-audit-content > p {
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.website-development-audit-arrow {
+  width: 32px;
+  height: 32px;
+}
+
+.website-development-audit-arrow svg {
+  width: 16px;
+  height: 16px;
+}
+
+}
+

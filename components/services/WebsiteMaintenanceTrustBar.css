@@ -1,0 +1,200 @@
+/* =========================================================
+   WEBSITE MAINTENANCE — TRUST BAR
+========================================================= */
+
+.website-maintenance-trust {
+  position: relative;
+
+  background: var(--white);
+
+  border-bottom: 1px solid var(--border);
+}
+
+
+/* =========================================================
+   INNER
+========================================================= */
+
+.website-maintenance-trust-inner {
+  display: grid;
+
+  grid-template-columns: repeat(4, 1fr);
+
+  min-height: 105px;
+
+  border-left: 1px solid var(--border);
+  border-right: 1px solid var(--border);
+}
+
+
+/* =========================================================
+   ITEM
+========================================================= */
+
+.website-maintenance-trust-item {
+  display: flex;
+
+  align-items: center;
+
+  gap: 14px;
+
+  padding: 40px 35px;
+}
+
+.website-maintenance-trust-item + .website-maintenance-trust-item {
+  border-left: 1px solid var(--border);
+}
+
+
+/* =========================================================
+   ICON
+========================================================= */
+
+.website-maintenance-trust-icon {
+  flex-shrink: 0;
+
+  width: 42px;
+  height: 42px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 9px;
+
+  color: var(--primary);
+
+  background: var(--light-green);
+}
+
+
+/* =========================================================
+   CONTENT
+========================================================= */
+
+.website-maintenance-trust-content {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 4px;
+}
+
+.website-maintenance-trust-content strong {
+  color: var(--text-primary);
+
+  font-size: 16px;
+
+  line-height: 1.2;
+
+  font-weight: 800;
+}
+
+.website-maintenance-trust-content span {
+  color: var(--text-muted);
+
+  font-size: 14px;
+
+  line-height: 1.35;
+}
+
+
+/* =========================================================
+   HOVER
+========================================================= */
+
+.website-maintenance-trust-item {
+  transition:
+    background 0.25s ease;
+}
+
+.website-maintenance-trust-item:hover {
+  background: var(--off-white);
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 900px) {
+
+  .website-maintenance-trust-inner {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .website-maintenance-trust-item:nth-child(3) {
+    border-left: 0;
+    border-top: 1px solid var(--border);
+  }
+
+  .website-maintenance-trust-item:nth-child(4) {
+    border-top: 1px solid var(--border);
+  }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 640px) {
+
+  .website-maintenance-trust-inner {
+    display: grid;
+
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+
+    min-height: auto;
+
+    border-left: 0;
+    border-right: 0;
+  }
+
+  .website-maintenance-trust-item {
+    flex-direction: column;
+
+    justify-content: center;
+
+    gap: 7px;
+
+    padding: 15px 5px;
+
+    text-align: center;
+  }
+
+  .website-maintenance-trust-item
+  + .website-maintenance-trust-item {
+    border-left: 1px solid var(--border);
+
+    border-top: 0;
+  }
+
+  .website-maintenance-trust-icon {
+    width: 34px;
+    height: 34px;
+  }
+
+  .website-maintenance-trust-icon svg {
+    width: 16px;
+    height: 16px;
+  }
+
+  .website-maintenance-trust-content {
+    align-items: center;
+
+    gap: 3px;
+  }
+
+  .website-maintenance-trust-content strong {
+    font-size: 14px;
+  }
+
+  .website-maintenance-trust-content span {
+    font-size: 14px;
+
+    line-height: 1.25;
+  }
+
+}

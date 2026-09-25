@@ -1,0 +1,176 @@
+.audit-form {
+  width: 100%;
+}
+
+.audit-form-grid {
+  display: grid;
+
+  grid-template-columns:
+    minmax(0, 1fr)
+    minmax(0, 1fr);
+
+  gap: 22px;
+
+  width: 100%;
+}
+
+.audit-form-field {
+  width: 100%;
+  min-width: 0;
+}
+
+.audit-form-field-full {
+  grid-column: 1 / -1;
+}
+
+.audit-form-field label {
+  display: block;
+
+  margin-bottom: 9px;
+
+  color: #17201e;
+
+  font-size: 14px;
+  font-weight: 700;
+
+  line-height: 1.4;
+}
+
+.audit-form-field label span {
+  color: #b07a24;
+}
+
+.audit-form-field input {
+  display: block;
+
+  width: 100%;
+  min-width: 0;
+
+  padding: 15px 16px;
+
+  color: #17201e;
+  background: #ffffff;
+
+  border: 1px solid #dde5e2;
+  border-radius: 8px;
+
+  outline: none;
+
+  font-family: inherit;
+  font-size: 14px;
+
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.audit-form-field input::placeholder {
+  color: #a0aaa6;
+}
+
+.audit-form-field input:focus {
+  border-color: #004d40;
+
+  box-shadow:
+    0 0 0 3px rgba(0, 77, 64, 0.08);
+}
+
+.audit-form-error {
+  margin-top: 20px;
+
+  padding: 14px 16px;
+
+  color: #8f2d2d;
+
+  background: #fff4f4;
+
+  border: 1px solid #f0caca;
+
+  border-radius: 8px;
+
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.audit-form-submit {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 10px;
+
+  min-height: 52px;
+
+  margin-top: 26px;
+
+  padding: 0 24px;
+
+  color: #ffffff;
+  background: #004d40;
+
+  border: 1px solid #004d40;
+  border-radius: 7px;
+
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition:
+    background 0.25s ease,
+    transform 0.25s ease;
+}
+
+.audit-form-submit:hover:not(:disabled) {
+  background: #003b32;
+
+  transform: translateY(-2px);
+}
+
+.audit-form-submit:disabled {
+  opacity: 0.65;
+
+  cursor: not-allowed;
+}
+
+.audit-form-spinner {
+  animation: auditSpinner 0.9s linear infinite;
+}
+
+@keyframes auditSpinner {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.audit-form-note {
+  margin: 14px 0 0;
+
+  color: #7a8581;
+
+  font-size: 14px;
+
+  line-height: 1.6;
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 650px) {
+  .audit-form-grid {
+    grid-template-columns: minmax(0, 1fr);
+
+    gap: 18px;
+  }
+
+  .audit-form-field-full {
+    grid-column: auto;
+  }
+
+  .audit-form-submit {
+    width: 100%;
+  }
+}

@@ -1,0 +1,537 @@
+/* =========================================================
+   SEO CTA
+========================================================= */
+
+.seo-cta {
+  position: relative;
+
+  padding: 30px 0;
+
+  background: var(--off-white);
+
+  overflow: hidden;
+}
+
+
+/* =========================================================
+   MAIN WRAPPER
+========================================================= */
+
+.seo-cta-wrapper {
+  position: relative;
+
+  display: grid;
+
+  grid-template-columns: 1fr 0.85fr;
+
+  gap: 70px;
+
+  align-items: center;
+
+  padding: 20px;
+
+  border-radius: 20px;
+
+  background: var(--primary);
+
+  overflow: hidden;
+}
+
+
+/* =========================================================
+   DECORATIVE CIRCLES
+========================================================= */
+
+.seo-cta-circle {
+  position: absolute;
+
+  border: 1px solid rgba(255, 255, 255, 0.1);
+
+  border-radius: 50%;
+
+  pointer-events: none;
+}
+
+.seo-cta-circle-one {
+  width: 550px;
+  height: 550px;
+
+  top: -350px;
+  right: -160px;
+}
+
+.seo-cta-circle-two {
+  width: 420px;
+  height: 420px;
+
+  bottom: -300px;
+  left: -170px;
+}
+
+
+/* =========================================================
+   CONTENT
+========================================================= */
+
+.seo-cta-content {
+  position: relative;
+
+  z-index: 2;
+
+  max-width: 680px;
+}
+
+
+/* =========================================================
+   EYEBROW
+========================================================= */
+
+.seo-cta-eyebrow {
+  display: flex;
+
+  align-items: center;
+
+  gap: 10px;
+
+  margin-bottom: 22px;
+
+  color: var(--bronze);
+
+  font-size: 14px;
+
+  font-weight: 800;
+
+  letter-spacing: 0.12em;
+}
+
+.seo-cta-eyebrow span {
+  width: 32px;
+  height: 2px;
+
+  background: var(--bronze);
+}
+
+
+/* =========================================================
+   HEADING
+========================================================= */
+
+.seo-cta-content h2 {
+  margin: 0;
+
+  color: var(--white);
+
+  font-size: clamp(42px, 4.5vw, 64px);
+
+  line-height: 1.03;
+
+  font-weight: 800;
+
+  letter-spacing: -0.045em;
+}
+
+.seo-cta-content h2 span {
+  color: var(--bronze);
+}
+
+
+/* =========================================================
+   DESCRIPTION
+========================================================= */
+
+.seo-cta-content > p {
+  max-width: 600px;
+
+  margin: 24px 0 0;
+
+  color: rgba(255, 255, 255, 0.72);
+
+  font-size: 16px;
+
+  line-height: 1.7;
+}
+
+.seo-cta-content > p + p {
+  margin-top: 12px;
+}
+
+
+/* =========================================================
+   ACTIONS
+========================================================= */
+
+.seo-cta-actions {
+  display: flex;
+
+  align-items: center;
+
+  gap: 14px;
+
+  margin-top: 32px;
+}
+
+
+/* Primary */
+
+.seo-cta-primary {
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 9px;
+
+  min-height: 52px;
+
+  padding: 14px 20px;
+
+  color: var(--primary);
+
+  background: var(--white);
+
+  border: 1px solid var(--white);
+
+  border-radius: 8px;
+
+  font-size: 14px;
+
+  font-weight: 800;
+
+  text-decoration: none;
+
+  transition:
+    background 0.25s ease,
+    color 0.25s ease,
+    transform 0.25s ease;
+}
+
+.seo-cta-primary:hover {
+  color: var(--white);
+
+  background: transparent;
+
+  transform: translateY(-2px);
+}
+
+
+/* Secondary */
+
+.seo-cta-secondary {
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 9px;
+
+  min-height: 52px;
+
+  padding: 14px 20px;
+
+  color: var(--white);
+
+  border: 1px solid rgba(255, 255, 255, 0.45);
+
+  border-radius: 8px;
+
+  font-size: 14px;
+
+  font-weight: 800;
+
+  text-decoration: none;
+
+  transition:
+    background 0.25s ease,
+    border-color 0.25s ease,
+    gap 0.25s ease;
+}
+
+.seo-cta-secondary:hover {
+  border-color: var(--bronze);
+
+  background: rgba(255, 255, 255, 0.06);
+
+  gap: 13px;
+}
+
+
+/* =========================================================
+   RIGHT VISUAL
+========================================================= */
+
+.seo-cta-visual {
+  position: relative;
+
+  z-index: 2;
+
+  padding: 28px;
+
+  border: 1px solid rgba(255, 255, 255, 0.14);
+
+  border-radius: 14px;
+
+  background: rgba(0, 59, 50, 0.55);
+}
+
+
+/* =========================================================
+   VISUAL HEADING
+========================================================= */
+
+.seo-cta-visual-heading {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 8px;
+
+  padding-bottom: 23px;
+
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.seo-cta-visual-heading span {
+  color: var(--bronze);
+
+  font-size: 14px;
+
+  font-weight: 800;
+
+  letter-spacing: 0.1em;
+}
+
+.seo-cta-visual-heading strong {
+  color: var(--white);
+
+  font-size: 20px;
+
+  line-height: 1.35;
+
+  font-weight: 800;
+}
+
+
+/* =========================================================
+   AREA LIST
+========================================================= */
+
+.seo-cta-area-list {
+  padding: 8px 0;
+}
+
+.seo-cta-area {
+  display: grid;
+
+  grid-template-columns: 30px 38px minmax(0, 1fr) 20px;
+
+  align-items: center;
+
+  gap: 12px;
+
+  padding: 13px 0;
+
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.seo-cta-area:last-child {
+  border-bottom: 0;
+}
+
+.seo-cta-area-number {
+  color: rgba(255, 255, 255, 0.45);
+
+  font-size: 14px;
+
+  font-weight: 800;
+}
+
+.seo-cta-area-icon {
+  width: 34px;
+  height: 34px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 7px;
+
+  color: var(--primary);
+
+  background: var(--white);
+}
+
+.seo-cta-area > span {
+  color: var(--white);
+
+  font-size: 14px;
+
+  font-weight: 800;
+}
+
+.seo-cta-area-arrow {
+  color: var(--bronze);
+
+  opacity: 0;
+
+  transform: translateX(-5px);
+
+  transition:
+    opacity 0.25s ease,
+    transform 0.25s ease;
+}
+
+.seo-cta-area:hover .seo-cta-area-arrow {
+  opacity: 1;
+
+  transform: translateX(0);
+}
+
+
+/* =========================================================
+   NOTE
+========================================================= */
+
+.seo-cta-note {
+  display: flex;
+
+  align-items: flex-start;
+
+  gap: 10px;
+
+  margin-top: 20px;
+
+  padding-top: 20px;
+
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.seo-cta-note > span {
+  width: 2px;
+  min-height: 30px;
+
+  flex-shrink: 0;
+
+  background: var(--bronze);
+}
+
+.seo-cta-note p {
+  margin: 0;
+
+  color: rgba(255, 255, 255, 0.6);
+
+  font-size: 14px;
+
+  line-height: 1.55;
+}
+
+.seo-cta-note strong {
+  color: var(--white);
+
+  font-weight: 800;
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 950px) {
+
+  .seo-cta {
+    padding: 90px 0;
+  }
+
+  .seo-cta-wrapper {
+    grid-template-columns: 1fr;
+
+    gap: 45px;
+
+    padding: 55px;
+  }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 640px) {
+
+  .seo-cta {
+    padding: 30px 0;
+  }
+
+  .seo-cta-wrapper {
+    gap: 35px;
+
+    padding: 38px 20px;
+
+    border-radius: 14px;
+  }
+
+
+  /* Content */
+
+  .seo-cta-eyebrow {
+    margin-bottom: 18px;
+
+    font-size: 14px;
+  }
+
+  .seo-cta-content h2 {
+    font-size: 40px;
+  }
+
+  .seo-cta-content > p {
+    margin-top: 20px;
+
+    font-size: 14px;
+
+    line-height: 1.65;
+  }
+
+
+  /* Buttons */
+
+  .seo-cta-actions {
+    flex-direction: column;
+
+    align-items: stretch;
+
+    gap: 10px;
+
+    margin-top: 26px;
+  }
+
+  .seo-cta-primary,
+  .seo-cta-secondary {
+    width: 100%;
+  }
+
+
+  /* Visual */
+
+  .seo-cta-visual {
+    padding: 18px;
+  }
+
+  .seo-cta-visual-heading strong {
+    font-size: 18px;
+  }
+
+  .seo-cta-area {
+    grid-template-columns: 27px 34px minmax(0, 1fr) 18px;
+
+    gap: 9px;
+
+    padding: 11px 0;
+  }
+
+  .seo-cta-area-icon {
+    width: 31px;
+    height: 31px;
+  }
+
+}

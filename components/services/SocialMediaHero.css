@@ -1,0 +1,1130 @@
+/* =========================================================
+   SOCIAL MEDIA HERO
+========================================================= */
+
+.social-media-hero {
+  position: relative;
+
+  min-height: 820px;
+
+  display: flex;
+  align-items: center;
+
+  padding: 40px 0 50px;
+
+  background: var(--off-white);
+
+  overflow: hidden;
+}
+
+
+/* =========================================================
+   BACKGROUND GRID
+========================================================= */
+
+.social-media-hero-grid {
+  position: absolute;
+  inset: 0;
+
+  pointer-events: none;
+
+  opacity: 0.4;
+
+  background-image:
+    linear-gradient(
+      to right,
+      rgba(0, 77, 64, 0.05) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      to bottom,
+      rgba(0, 77, 64, 0.05) 1px,
+      transparent 1px
+    );
+
+  background-size: 70px 70px;
+
+  mask-image: linear-gradient(
+    to bottom,
+    black 0%,
+    transparent 95%
+  );
+}
+
+
+/* =========================================================
+   ORBITS
+========================================================= */
+
+.social-media-hero-orbit {
+  position: absolute;
+
+  border: 1px solid rgba(0, 77, 64, 0.08);
+
+  border-radius: 50%;
+
+  pointer-events: none;
+}
+
+.social-media-hero-orbit-one {
+  width: 600px;
+  height: 600px;
+
+  top: -300px;
+  right: -200px;
+}
+
+.social-media-hero-orbit-two {
+  width: 400px;
+  height: 400px;
+
+  bottom: -250px;
+  left: -150px;
+
+  border-color: rgba(176, 122, 36, 0.1);
+}
+
+
+/* =========================================================
+   LAYOUT
+========================================================= */
+
+.social-media-hero-layout {
+  position: relative;
+
+  z-index: 2;
+
+  display: grid;
+
+  grid-template-columns:
+    minmax(0, 0.9fr)
+    minmax(0, 1.1fr);
+
+  align-items: center;
+
+  gap: 75px;
+}
+
+
+/* =========================================================
+   CONTENT
+========================================================= */
+
+.social-media-hero-content {
+  max-width: 650px;
+}
+
+
+/* =========================================================
+   EYEBROW
+========================================================= */
+
+.social-media-hero-eyebrow {
+  display: flex;
+  align-items: center;
+
+  gap: 10px;
+
+  margin-bottom: 24px;
+
+  color: var(--primary);
+
+  font-size: 14px;
+
+  font-weight: 800;
+
+  letter-spacing: 0.12em;
+}
+
+.social-media-hero-eyebrow span {
+  width: 34px;
+  height: 2px;
+
+  background: var(--bronze);
+}
+
+
+/* =========================================================
+   HEADING
+========================================================= */
+
+.social-media-hero-content h1 {
+  margin: 0;
+
+  color: var(--text-primary);
+
+  font-size: clamp(48px, 5vw, 70px);
+
+  line-height: 1.02;
+
+  font-weight: 800;
+
+  letter-spacing: -0.045em;
+}
+
+.social-media-hero-content h1 span {
+  color: var(--primary);
+}
+
+
+/* =========================================================
+   DESCRIPTION
+========================================================= */
+
+.social-media-hero-description {
+  max-width: 610px;
+
+  margin: 28px 0 0;
+
+  color: var(--text-secondary);
+
+  font-size: 17px;
+
+  line-height: 1.7;
+}
+
+
+/* =========================================================
+   ACTIONS
+========================================================= */
+
+.social-media-hero-actions {
+  display: flex;
+  align-items: center;
+
+  gap: 14px;
+
+  margin-top: 34px;
+}
+
+.social-media-hero-actions .btn {
+  min-height: 52px;
+
+  padding-inline: 22px;
+}
+
+
+/* =========================================================
+   SECONDARY BUTTON
+========================================================= */
+
+.social-media-hero-secondary {
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 8px;
+
+  min-height: 52px;
+
+  padding: 14px 20px;
+
+  color: var(--text-primary);
+
+  font-size: 14px;
+
+  font-weight: 800;
+
+  text-decoration: none;
+
+  border: 1px solid var(--primary);
+
+  border-radius: 8px;
+
+  background: transparent;
+
+  transition:
+    color 0.25s ease,
+    background 0.25s ease,
+    gap 0.25s ease;
+}
+
+.social-media-hero-secondary:hover {
+  color: var(--white);
+
+  background: var(--primary);
+
+  gap: 12px;
+}
+
+
+/* =========================================================
+   FOCUS
+========================================================= */
+
+.social-media-hero-focus {
+  display: flex;
+
+  align-items: center;
+
+  gap: 18px;
+
+  margin-top: 32px;
+
+  padding-top: 22px;
+
+  border-top: 1px solid var(--border);
+}
+
+.social-media-hero-focus > span {
+  color: var(--text-muted);
+
+  font-size: 14px;
+
+  font-weight: 800;
+
+  letter-spacing: 0.08em;
+}
+
+.social-media-hero-focus > div {
+  display: flex;
+
+  align-items: center;
+
+  flex-wrap: wrap;
+
+  gap: 9px;
+}
+
+.social-media-hero-focus strong {
+  color: var(--text-primary);
+
+  font-size: 14px;
+
+  font-weight: 800;
+}
+
+.social-media-hero-focus i {
+  width: 4px;
+  height: 4px;
+
+  border-radius: 50%;
+
+  background: var(--bronze);
+}
+
+
+/* =========================================================
+   NOTE
+========================================================= */
+
+.social-media-hero-note {
+  display: flex;
+
+  gap: 12px;
+
+  margin-top: 23px;
+}
+
+.social-media-hero-note > span {
+  width: 2px;
+
+  flex-shrink: 0;
+
+  background: var(--bronze);
+}
+
+.social-media-hero-note p {
+  max-width: 550px;
+
+  margin: 0;
+
+  color: var(--text-muted);
+
+  font-size: 14px;
+
+  line-height: 1.6;
+}
+
+
+/* =========================================================
+   VISUAL
+========================================================= */
+
+.social-media-hero-visual {
+  position: relative;
+
+  min-height: 590px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+}
+
+
+/* =========================================================
+   CONTENT BOARD
+========================================================= */
+
+.social-media-content-board {
+  position: relative;
+
+  width: 100%;
+
+  max-width: 680px;
+
+  min-height: 555px;
+
+  padding: 25px;
+
+  border: 1px solid var(--border);
+
+  border-radius: 20px;
+
+  background: var(--white);
+
+  box-shadow:
+    0 35px 85px rgba(0, 77, 64, 0.13),
+    0 10px 25px rgba(0, 0, 0, 0.04);
+
+  transform: rotate(-1deg);
+
+  transition:
+    transform 0.45s ease,
+    box-shadow 0.45s ease;
+}
+
+.social-media-content-board:hover {
+  transform: rotate(0deg) translateY(-5px);
+
+  box-shadow:
+    0 45px 100px rgba(0, 77, 64, 0.16);
+}
+
+
+/* =========================================================
+   MAIN CARD
+========================================================= */
+
+.social-media-main-card {
+  position: absolute;
+
+  left: 25px;
+  top: 25px;
+
+  width: 57%;
+
+  border: 1px solid var(--border);
+
+  border-radius: 12px;
+
+  background: var(--white);
+
+  overflow: hidden;
+
+  box-shadow:
+    0 15px 35px rgba(0, 77, 64, 0.08);
+}
+
+
+/* Top */
+
+.social-media-main-card-top {
+  display: flex;
+
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 11px 13px;
+
+  border-bottom: 1px solid var(--border);
+
+  background: var(--off-white);
+}
+
+.social-media-profile {
+  display: flex;
+
+  align-items: center;
+
+  gap: 8px;
+}
+
+.social-media-profile-icon {
+  width: 30px;
+  height: 30px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 7px;
+
+  color: var(--white);
+
+  background: var(--primary);
+}
+
+.social-media-profile div:last-child {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 2px;
+}
+
+.social-media-profile strong {
+  color: var(--text-primary);
+
+  font-size: 14px;
+
+  font-weight: 800;
+}
+
+.social-media-profile span {
+  color: var(--text-muted);
+
+  font-size: 14px;
+}
+
+.social-media-post-label {
+  color: var(--bronze);
+
+  font-size: 14px;
+
+  font-weight: 800;
+
+  letter-spacing: 0.06em;
+}
+
+
+/* Main image */
+
+.social-media-main-image {
+  aspect-ratio: 1 / 0.95;
+
+  padding: 20px;
+
+  background:
+    linear-gradient(
+      135deg,
+      var(--light-green),
+      var(--light-bronze)
+    );
+}
+
+.social-media-main-image-content {
+  width: 100%;
+  height: 100%;
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid rgba(0, 77, 64, 0.12);
+
+  border-radius: 8px;
+
+  background: rgba(255, 255, 255, 0.65);
+
+  text-align: center;
+}
+
+.social-media-main-image-content span {
+  color: var(--bronze);
+
+  font-size: 14px;
+
+  font-weight: 900;
+
+  letter-spacing: 0.12em;
+}
+
+.social-media-main-image-content strong {
+  margin-top: 5px;
+
+  color: var(--primary);
+
+  font-size: 34px;
+
+  line-height: 1;
+
+  font-weight: 900;
+
+  letter-spacing: -0.05em;
+}
+
+.social-media-main-image-content small {
+  margin-top: 8px;
+
+  color: var(--text-secondary);
+
+  font-size: 14px;
+}
+
+
+/* Footer */
+
+.social-media-main-footer {
+  display: flex;
+
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 11px 13px;
+}
+
+.social-media-main-footer > span {
+  color: var(--text-muted);
+
+  font-size: 14px;
+
+  font-weight: 800;
+
+  letter-spacing: 0.06em;
+}
+
+.social-media-main-footer > div {
+  display: flex;
+
+  gap: 4px;
+}
+
+.social-media-main-footer > div span {
+  width: 6px;
+  height: 6px;
+
+  border-radius: 50%;
+
+  background: var(--border-dark);
+}
+
+.social-media-main-footer > div span:first-child {
+  background: var(--bronze);
+}
+
+
+/* =========================================================
+   REEL CARD
+========================================================= */
+
+.social-media-reel-card {
+  position: absolute;
+
+  right: 25px;
+  top: 70px;
+
+  width: 31%;
+
+  border: 1px solid var(--border);
+
+  border-radius: 11px;
+
+  background: var(--white);
+
+  overflow: hidden;
+
+  box-shadow:
+    0 15px 35px rgba(0, 77, 64, 0.08);
+}
+
+.social-media-reel-image {
+  position: relative;
+
+  aspect-ratio: 0.8 / 1;
+
+  display: flex;
+
+  align-items: flex-end;
+
+  justify-content: space-between;
+
+  padding: 10px;
+
+  background:
+    linear-gradient(
+      160deg,
+      var(--light-bronze),
+      var(--light-green)
+    );
+}
+
+.social-media-reel-image > span {
+  color: var(--primary);
+
+  font-size: 14px;
+
+  font-weight: 900;
+
+  letter-spacing: 0.08em;
+}
+
+.social-media-reel-play {
+  position: absolute;
+
+  top: 50%;
+  left: 50%;
+
+  width: 42px;
+  height: 42px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  transform: translate(-50%, -50%);
+
+  border-radius: 50%;
+
+  color: var(--white);
+
+  background: var(--primary);
+}
+
+.social-media-reel-info {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 3px;
+
+  padding: 11px;
+}
+
+.social-media-reel-info strong {
+  color: var(--text-primary);
+
+  font-size: 14px;
+
+  font-weight: 800;
+}
+
+.social-media-reel-info span {
+  color: var(--text-muted);
+
+  font-size: 14px;
+}
+
+
+/* =========================================================
+   CALENDAR CARD
+========================================================= */
+
+.social-media-calendar-card {
+  position: absolute;
+
+  left: 45px;
+  bottom: 50px;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 10px;
+
+  padding: 12px 14px;
+
+  border: 1px solid var(--border);
+
+  border-radius: 9px;
+
+  background: var(--white);
+
+  box-shadow:
+    0 18px 40px rgba(0, 77, 64, 0.1);
+}
+
+.social-media-calendar-icon {
+  width: 34px;
+  height: 34px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 7px;
+
+  color: var(--primary);
+
+  background: var(--light-green);
+}
+
+.social-media-calendar-card div:last-child {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 2px;
+}
+
+.social-media-calendar-card span {
+  color: var(--bronze);
+
+  font-size: 14px;
+
+  font-weight: 800;
+
+  letter-spacing: 0.06em;
+}
+
+.social-media-calendar-card strong {
+  color: var(--text-primary);
+
+  font-size: 14px;
+
+  font-weight: 800;
+}
+
+
+/* =========================================================
+   ANALYTICS CARD
+========================================================= */
+
+.social-media-analytics-card {
+  position: absolute;
+
+  right: 25px;
+  bottom: 30px;
+
+  width: 48%;
+
+  padding: 16px;
+
+  border-radius: 11px;
+
+  color: var(--white);
+
+  background: var(--primary);
+
+  box-shadow:
+    0 20px 45px rgba(0, 77, 64, 0.2);
+}
+
+.social-media-analytics-header {
+  display: flex;
+
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 10px;
+}
+
+.social-media-analytics-header div {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 3px;
+}
+
+.social-media-analytics-header span {
+  color: rgba(255, 255, 255, 0.6);
+
+  font-size: 14px;
+
+  font-weight: 800;
+
+  letter-spacing: 0.06em;
+}
+
+.social-media-analytics-header strong {
+  color: var(--white);
+
+  font-size: 14px;
+
+  font-weight: 800;
+}
+
+.social-media-analytics-header > svg {
+  color: var(--bronze);
+}
+
+
+/* Chart */
+
+.social-media-chart {
+  height: 90px;
+
+  display: flex;
+
+  align-items: flex-end;
+
+  gap: 8px;
+
+  margin-top: 15px;
+
+  padding-top: 10px;
+
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.social-media-chart span {
+  flex: 1;
+
+  min-height: 12px;
+
+  border-radius: 3px 3px 0 0;
+
+  background: rgba(255, 255, 255, 0.75);
+}
+
+
+/* =========================================================
+   CREATIVE TAG
+========================================================= */
+
+.social-media-creative-tag {
+  position: absolute;
+
+  right: 45px;
+  top: 25px;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 7px;
+
+  padding: 7px 10px;
+
+  border: 1px solid var(--border);
+
+  border-radius: 6px;
+
+  color: var(--primary);
+
+  background: var(--white);
+
+  font-size: 14px;
+
+  font-weight: 800;
+
+  box-shadow:
+    0 10px 25px rgba(0, 77, 64, 0.07);
+}
+
+
+
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 1050px) {
+
+  .social-media-hero {
+    padding: 30px 0 40px;
+  }
+
+  .social-media-hero-layout {
+    grid-template-columns: 1fr;
+
+    gap: 65px;
+  }
+
+  .social-media-hero-content {
+    max-width: 800px;
+  }
+
+  .social-media-hero-visual {
+    min-height: 590px;
+  }
+
+  .social-media-content-board {
+    max-width: 750px;
+  }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 640px) {
+
+  .social-media-hero {
+    min-height: auto;
+
+    padding: 30px 0 35px;
+  }
+
+  .social-media-hero-layout {
+    gap: 45px;
+  }
+
+
+  /* Content */
+
+  .social-media-hero-eyebrow {
+    margin-bottom: 18px;
+
+    font-size: 14px;
+  }
+
+  .social-media-hero-content h1 {
+    font-size: 42px;
+
+    letter-spacing: -0.04em;
+  }
+
+  .social-media-hero-description {
+    margin-top: 20px;
+
+    font-size: 14px;
+
+    line-height: 1.65;
+  }
+
+
+  /* Buttons */
+
+  .social-media-hero-actions {
+    flex-direction: column;
+
+    align-items: stretch;
+
+    gap: 10px;
+
+    margin-top: 27px;
+  }
+
+  .social-media-hero-actions .btn,
+  .social-media-hero-secondary {
+    width: 100%;
+  }
+
+
+  /* Focus */
+
+  .social-media-hero-focus {
+    flex-direction: column;
+
+    align-items: flex-start;
+
+    gap: 9px;
+
+    margin-top: 25px;
+
+    padding-top: 18px;
+  }
+
+  .social-media-hero-focus > div {
+    flex-wrap: wrap;
+  }
+
+
+  /* Visual */
+
+  .social-media-hero-visual {
+    min-height: 430px;
+  }
+
+  .social-media-content-board {
+    min-height: 405px;
+
+    padding: 10px;
+
+    border-radius: 14px;
+
+    transform: none;
+  }
+
+  .social-media-main-card {
+    left: 10px;
+    top: 10px;
+
+    width: 56%;
+  }
+
+  .social-media-main-image {
+    padding: 10px;
+  }
+
+  .social-media-main-image-content strong {
+    font-size: 25px;
+  }
+
+  .social-media-reel-card {
+    right: 10px;
+    top: 35px;
+
+    width: 30%;
+  }
+
+  .social-media-reel-info {
+    padding: 7px;
+  }
+
+  .social-media-reel-info strong,
+  .social-media-reel-info span {
+    font-size: 14px;
+  }
+
+  .social-media-calendar-card {
+    left: 15px;
+    bottom: 40px;
+
+    padding: 8px 9px;
+  }
+
+  .social-media-calendar-icon {
+    width: 29px;
+    height: 29px;
+  }
+
+  .social-media-calendar-card span,
+  .social-media-calendar-card strong {
+    font-size: 14px;
+  }
+
+  .social-media-analytics-card {
+    right: 10px;
+    bottom: 10px;
+
+    width: 47%;
+
+    padding: 10px;
+  }
+
+  .social-media-chart {
+    height: 55px;
+
+    gap: 4px;
+  }
+
+  .social-media-creative-tag {
+    right: 15px;
+    top: 10px;
+
+    padding: 6px 8px;
+  }
+
+  .social-media-creative-tag span {
+    font-size: 14px;
+  }
+
+
+
+  .social-media-hero-service {
+    flex-direction: column;
+
+    justify-content: center;
+
+    gap: 5px;
+
+    padding: 12px 4px;
+
+    text-align: center;
+  }
+
+  .social-media-hero-service + .social-media-hero-service {
+    border-left: 1px solid var(--border);
+  }
+
+  .social-media-hero-service > span,
+  .social-media-hero-service strong,
+  .social-media-hero-service small {
+    font-size: 14px;
+  }
+
+}

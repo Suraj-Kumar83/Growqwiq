@@ -1,0 +1,1054 @@
+/* =========================================================
+   SEO HERO
+========================================================= */
+
+.seo-hero {
+  position: relative;
+
+  min-height: 820px;
+
+  display: flex;
+  align-items: center;
+
+  padding: 60px 0 70px;
+
+  background: var(--off-white);
+
+  overflow: hidden;
+}
+
+
+/* =========================================================
+   BACKGROUND GRID
+========================================================= */
+
+.seo-hero-grid {
+  position: absolute;
+  inset: 0;
+
+  pointer-events: none;
+
+  opacity: 0.45;
+
+  background-image:
+    linear-gradient(
+      to right,
+      rgba(0, 77, 64, 0.05) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      to bottom,
+      rgba(0, 77, 64, 0.05) 1px,
+      transparent 1px
+    );
+
+  background-size: 70px 70px;
+
+  mask-image: linear-gradient(
+    to bottom,
+    black 0%,
+    transparent 95%
+  );
+}
+
+
+/* =========================================================
+   BACKGROUND GLOWS
+========================================================= */
+
+.seo-hero-glow {
+  position: absolute;
+
+  border-radius: 50%;
+
+  pointer-events: none;
+
+  filter: blur(2px);
+}
+
+.seo-hero-glow-one {
+  width: 450px;
+  height: 450px;
+
+  top: -220px;
+  right: -120px;
+
+  background: rgba(176, 122, 36, 0.06);
+}
+
+.seo-hero-glow-two {
+  width: 400px;
+  height: 400px;
+
+  bottom: -250px;
+  left: -150px;
+
+  background: rgba(0, 77, 64, 0.06);
+}
+
+
+/* =========================================================
+   LAYOUT
+========================================================= */
+
+.seo-hero-layout {
+  position: relative;
+
+  z-index: 2;
+
+  display: grid;
+
+  grid-template-columns:
+    minmax(0, 0.9fr)
+    minmax(0, 1.1fr);
+
+  align-items: center;
+
+  gap: 75px;
+}
+
+
+/* =========================================================
+   EYEBROW
+========================================================= */
+
+.seo-hero-eyebrow {
+  display: flex;
+  align-items: center;
+
+  gap: 10px;
+
+  margin-bottom: 24px;
+
+  color: var(--primary);
+
+  font-size: 14px;
+
+  font-weight: 800;
+
+  letter-spacing: 0.12em;
+}
+
+.seo-hero-eyebrow span {
+  width: 34px;
+  height: 2px;
+
+  background: var(--bronze);
+}
+
+
+/* =========================================================
+   HEADING
+========================================================= */
+
+.seo-hero-content h1 {
+  margin: 0;
+
+  color: var(--text-primary);
+
+  font-size: clamp(48px, 5vw, 70px);
+
+  line-height: 1.02;
+
+  font-weight: 800;
+
+  letter-spacing: -0.045em;
+}
+
+.seo-hero-content h1 span {
+  color: var(--primary);
+}
+
+
+/* =========================================================
+   DESCRIPTION
+========================================================= */
+
+.seo-hero-description {
+  max-width: 620px;
+
+  margin: 28px 0 0;
+
+  color: var(--text-secondary);
+
+  font-size: 17px;
+
+  line-height: 1.7;
+}
+
+
+/* =========================================================
+   ACTIONS
+========================================================= */
+
+.seo-hero-actions {
+  display: flex;
+  align-items: center;
+
+  gap: 18px;
+
+  margin-top: 34px;
+}
+
+.seo-hero-actions .btn {
+  min-height: 52px;
+
+  padding-inline: 22px;
+}
+
+
+/* =========================================================
+   SECONDARY BUTTON
+========================================================= */
+
+.seo-hero-secondary {
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 8px;
+
+  min-height: 52px;
+
+  padding: 14px 20px;
+
+  color: var(--text-primary);
+
+  font-size: 14px;
+
+  font-weight: 800;
+
+  text-decoration: none;
+
+  border: 1px solid var(--primary);
+
+  border-radius: 8px;
+
+  background: transparent;
+
+  transition:
+    color 0.25s ease,
+    background 0.25s ease,
+    gap 0.25s ease;
+}
+
+.seo-hero-secondary:hover {
+  color: var(--white);
+
+  background: var(--primary);
+
+  gap: 12px;
+}
+
+
+/* =========================================================
+   CAPABILITY LINE
+========================================================= */
+
+.seo-hero-capability-line {
+  display: flex;
+  align-items: center;
+
+  gap: 18px;
+
+  margin-top: 32px;
+
+  padding-top: 22px;
+
+  border-top: 1px solid var(--border);
+}
+
+.seo-hero-capability-line > span {
+  color: var(--text-muted);
+
+  font-size: 14px;
+
+  font-weight: 800;
+
+  letter-spacing: 0.08em;
+}
+
+.seo-hero-capability-line > div {
+  display: flex;
+  align-items: center;
+
+  gap: 10px;
+}
+
+.seo-hero-capability-line strong {
+  color: var(--text-primary);
+
+  font-size: 14px;
+
+  font-weight: 800;
+}
+
+.seo-hero-capability-line i {
+  width: 4px;
+  height: 4px;
+
+  border-radius: 50%;
+
+  background: var(--bronze);
+}
+
+
+/* =========================================================
+   CHECKLIST
+========================================================= */
+
+.seo-hero-checklist {
+  display: flex;
+
+  flex-wrap: wrap;
+
+  gap: 9px;
+
+  margin-top: 20px;
+}
+
+.seo-hero-check-item {
+  display: inline-flex;
+
+  align-items: center;
+
+  gap: 6px;
+
+  color: var(--text-muted);
+
+  font-size: 14px;
+}
+
+.seo-hero-check-item svg {
+  color: var(--primary);
+}
+
+
+/* =========================================================
+   RIGHT VISUAL
+========================================================= */
+
+.seo-hero-visual {
+  position: relative;
+
+  min-height: 590px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+}
+
+
+/* =========================================================
+   SEARCH PANEL
+========================================================= */
+
+.seo-search-panel {
+  position: relative;
+
+  width: 100%;
+
+  max-width: 650px;
+
+  border: 1px solid var(--border);
+
+  border-radius: 18px;
+
+  background: var(--white);
+
+  box-shadow:
+    0 35px 80px rgba(0, 77, 64, 0.13),
+    0 10px 25px rgba(0, 0, 0, 0.04);
+
+  overflow: hidden;
+
+  transform: rotate(-1deg);
+
+  transition:
+    transform 0.4s ease,
+    box-shadow 0.4s ease;
+}
+
+.seo-search-panel:hover {
+  transform: rotate(0deg) translateY(-5px);
+
+  box-shadow:
+    0 45px 95px rgba(0, 77, 64, 0.16);
+}
+
+
+/* =========================================================
+   SEARCH PANEL HEADER
+========================================================= */
+
+.seo-search-panel-header {
+  height: 48px;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 15px;
+
+  padding: 0 16px;
+
+  border-bottom: 1px solid var(--border);
+
+  background: var(--off-white);
+}
+
+.seo-search-dots {
+  display: flex;
+
+  gap: 5px;
+}
+
+.seo-search-dots span {
+  width: 7px;
+  height: 7px;
+
+  border-radius: 50%;
+
+  background: var(--border-dark);
+}
+
+.seo-search-address {
+  flex: 1;
+
+  height: 28px;
+
+  display: flex;
+
+  align-items: center;
+
+  padding-left: 12px;
+
+  border: 1px solid var(--border);
+
+  border-radius: 5px;
+
+  color: var(--text-muted);
+
+  background: var(--white);
+
+  font-size: 14px;
+}
+
+
+/* =========================================================
+   PANEL BODY
+========================================================= */
+
+.seo-search-panel-body {
+  padding: 28px;
+}
+
+
+/* =========================================================
+   PANEL TOP
+========================================================= */
+
+.seo-search-panel-top {
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  gap: 25px;
+
+  padding-bottom: 25px;
+
+  border-bottom: 1px solid var(--border);
+}
+
+.seo-panel-label {
+  display: block;
+
+  margin-bottom: 8px;
+
+  color: var(--bronze);
+
+  font-size: 14px;
+
+  font-weight: 800;
+
+  letter-spacing: 0.1em;
+}
+
+.seo-search-panel-top h3 {
+  margin: 0;
+
+  color: var(--text-primary);
+
+  font-size: 34px;
+
+  line-height: 1.05;
+
+  font-weight: 800;
+
+  letter-spacing: -0.03em;
+}
+
+
+/* =========================================================
+   SCORE
+========================================================= */
+
+.seo-score {
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  gap: 6px;
+}
+
+.seo-score-ring {
+  width: 76px;
+  height: 76px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  border: 6px solid var(--light-green);
+
+  border-right-color: var(--bronze);
+
+  border-radius: 50%;
+}
+
+.seo-score-ring strong {
+  color: var(--primary);
+
+  font-size: 14px;
+
+  font-weight: 900;
+}
+
+.seo-score > span {
+  color: var(--text-muted);
+
+  font-size: 14px;
+
+  font-weight: 800;
+
+  letter-spacing: 0.06em;
+}
+
+
+/* =========================================================
+   SEO STRUCTURE
+========================================================= */
+
+.seo-structure {
+  padding: 20px 0;
+
+  border-bottom: 1px solid var(--border);
+}
+
+.seo-structure-item {
+  display: grid;
+
+  grid-template-columns: 38px minmax(0, 1fr) 20px;
+
+  align-items: center;
+
+  gap: 12px;
+
+  padding: 11px 0;
+}
+
+.seo-structure-icon {
+  width: 36px;
+  height: 36px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 8px;
+
+  color: var(--primary);
+
+  background: var(--light-green);
+}
+
+.seo-structure-item div:nth-child(2) {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 3px;
+}
+
+.seo-structure-item strong {
+  color: var(--text-primary);
+
+  font-size: 14px;
+
+  font-weight: 800;
+}
+
+.seo-structure-item span {
+  color: var(--text-muted);
+
+  font-size: 14px;
+
+  line-height: 1.35;
+}
+
+.seo-structure-item b {
+  color: var(--primary);
+
+  font-size: 16px;
+}
+
+
+/* =========================================================
+   SEARCH RESULT PREVIEW
+========================================================= */
+
+.seo-result-preview {
+  padding-top: 20px;
+}
+
+.seo-result-preview > span {
+  display: block;
+
+  margin-bottom: 7px;
+
+  color: var(--text-muted);
+
+  font-size: 14px;
+
+  font-weight: 800;
+
+  letter-spacing: 0.08em;
+}
+
+.seo-result-preview strong {
+  display: block;
+
+  color: var(--primary);
+
+  font-size: 16px;
+
+  line-height: 1.3;
+
+  font-weight: 800;
+}
+
+.seo-result-preview p {
+  margin: 6px 0 0;
+
+  color: var(--text-muted);
+
+  font-size: 14px;
+
+  line-height: 1.5;
+}
+
+
+/* =========================================================
+   FLOATING CARDS
+========================================================= */
+
+.seo-floating-card {
+  position: absolute;
+
+  z-index: 4;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 10px;
+
+  padding: 12px 14px;
+
+  border: 1px solid var(--border);
+
+  border-radius: 9px;
+
+  background: rgba(255, 255, 255, 0.97);
+
+  box-shadow:
+    0 18px 45px rgba(0, 77, 64, 0.12);
+}
+
+.seo-floating-card-top {
+  top: 40px;
+  left: -25px;
+}
+
+.seo-floating-card-bottom {
+  right: -25px;
+  bottom: 45px;
+}
+
+.seo-floating-icon {
+  width: 35px;
+  height: 35px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 7px;
+
+  color: var(--primary);
+
+  background: var(--light-green);
+}
+
+.seo-floating-card div:last-child {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 2px;
+}
+
+.seo-floating-card span {
+  color: var(--bronze);
+
+  font-size: 14px;
+
+  font-weight: 800;
+
+  letter-spacing: 0.06em;
+}
+
+.seo-floating-card strong {
+  color: var(--text-primary);
+
+  font-size: 14px;
+
+  font-weight: 800;
+}
+
+
+/* =========================================================
+   BOTTOM CAPABILITY CARDS
+========================================================= */
+
+.seo-hero-capabilities {
+  position: relative;
+
+  z-index: 3;
+
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+
+  margin-top: 60px;
+
+  border: 1px solid var(--border);
+
+  border-radius: 13px;
+
+  background: var(--white);
+
+  overflow: hidden;
+
+  box-shadow:
+    0 15px 40px rgba(0, 77, 64, 0.06);
+}
+
+.seo-hero-capability {
+  display: flex;
+
+  align-items: center;
+
+  gap: 13px;
+
+  padding: 18px 20px;
+}
+
+.seo-hero-capability + .seo-hero-capability {
+  border-left: 1px solid var(--border);
+}
+
+.seo-hero-capability-icon {
+  width: 39px;
+  height: 39px;
+
+  flex-shrink: 0;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 8px;
+
+  color: var(--primary);
+
+  background: var(--light-green);
+}
+
+.seo-hero-capability div:last-child {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 3px;
+}
+
+.seo-hero-capability strong {
+  color: var(--text-primary);
+
+  font-size: 14px;
+
+  font-weight: 800;
+}
+
+.seo-hero-capability span {
+  color: var(--text-muted);
+
+  font-size: 14px;
+
+  line-height: 1.35;
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 1050px) {
+
+  .seo-hero {
+    padding: 80px 0 100px;
+  }
+
+  .seo-hero-layout {
+    grid-template-columns: 1fr;
+
+    gap: 65px;
+  }
+
+  .seo-hero-content {
+    max-width: 800px;
+  }
+
+  .seo-hero-visual {
+    min-height: 590px;
+  }
+
+  .seo-search-panel {
+    max-width: 750px;
+  }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 640px) {
+
+  .seo-hero {
+    min-height: auto;
+
+    padding: 60px 0 80px;
+  }
+
+  .seo-hero-layout {
+    gap: 50px;
+  }
+
+
+  /* Content */
+
+  .seo-hero-eyebrow {
+    margin-bottom: 18px;
+
+    font-size: 14px;
+  }
+
+  .seo-hero-content h1 {
+    font-size: 42px;
+
+    letter-spacing: -0.04em;
+  }
+
+  .seo-hero-description {
+    margin-top: 20px;
+
+    font-size: 14px;
+
+    line-height: 1.65;
+  }
+
+
+  /* Actions */
+
+  .seo-hero-actions {
+    flex-direction: column;
+
+    align-items: stretch;
+
+    gap: 10px;
+
+    margin-top: 27px;
+  }
+
+  .seo-hero-actions .btn,
+  .seo-hero-secondary {
+    width: 100%;
+  }
+
+
+  /* Capability line */
+
+  .seo-hero-capability-line {
+    flex-direction: column;
+
+    align-items: flex-start;
+
+    gap: 9px;
+
+    margin-top: 25px;
+
+    padding-top: 18px;
+  }
+
+  .seo-hero-capability-line > div {
+    flex-wrap: wrap;
+  }
+
+
+  /* Checklist */
+
+  .seo-hero-checklist {
+    gap: 7px 12px;
+
+    margin-top: 17px;
+  }
+
+
+  /* Visual */
+
+  .seo-hero-visual {
+    min-height: 450px;
+  }
+
+  .seo-search-panel {
+    border-radius: 13px;
+
+    transform: none;
+  }
+
+  .seo-search-panel-body {
+    padding: 18px;
+  }
+
+  .seo-search-panel-top {
+    gap: 15px;
+
+    padding-bottom: 18px;
+  }
+
+  .seo-search-panel-top h3 {
+    font-size: 27px;
+  }
+
+  .seo-score-ring {
+    width: 58px;
+    height: 58px;
+
+    border-width: 5px;
+  }
+
+  .seo-structure {
+    padding: 12px 0;
+  }
+
+  .seo-structure-item {
+    grid-template-columns: 34px minmax(0, 1fr) 16px;
+
+    gap: 8px;
+  }
+
+  .seo-structure-icon {
+    width: 32px;
+    height: 32px;
+  }
+
+  .seo-structure-item span {
+    font-size: 14px;
+  }
+
+
+  /* Floating cards */
+
+  .seo-floating-card-top {
+    top: 15px;
+    left: 5px;
+  }
+
+  .seo-floating-card-bottom {
+    right: 5px;
+    bottom: 20px;
+  }
+
+  .seo-floating-card {
+    padding: 8px 10px;
+  }
+
+  .seo-floating-icon {
+    width: 30px;
+    height: 30px;
+  }
+
+  .seo-floating-card span,
+  .seo-floating-card strong {
+    font-size: 14px;
+  }
+
+
+  /* Bottom cards */
+
+  .seo-hero-capabilities {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    margin-top: 45px;
+  }
+
+  .seo-hero-capability {
+    flex-direction: column;
+
+    justify-content: center;
+
+    gap: 6px;
+
+    padding: 13px 5px;
+
+    text-align: center;
+  }
+
+  .seo-hero-capability + .seo-hero-capability {
+    border-left: 1px solid var(--border);
+  }
+
+  .seo-hero-capability-icon {
+    width: 32px;
+    height: 32px;
+  }
+
+  .seo-hero-capability strong,
+  .seo-hero-capability span {
+    font-size: 14px;
+  }
+
+}

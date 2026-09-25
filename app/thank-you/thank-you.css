@@ -1,0 +1,540 @@
+.thank-you-page {
+  min-height: calc(100vh - 80px);
+  background: var(--off-white, #f7f8f7);
+}
+
+/* =========================
+   SECTION
+========================= */
+
+.thank-you-section {
+  position: relative;
+  overflow: hidden;
+
+  padding: 110px 24px 90px;
+}
+
+/* =========================
+   CONTAINER
+========================= */
+
+.thank-you-container {
+  position: relative;
+  z-index: 2;
+
+  width: min(100%, 900px);
+
+  margin: 0 auto;
+
+  text-align: center;
+}
+
+/* =========================
+   LABEL
+========================= */
+
+.thank-you-label {
+  display: inline-flex;
+  align-items: center;
+
+  gap: 10px;
+
+  margin-bottom: 32px;
+
+  color: var(--primary-green, #004d40);
+
+  font-size: 14px;
+  font-weight: 700;
+
+  letter-spacing: 0.12em;
+}
+
+.thank-you-label-dot {
+  width: 8px;
+  height: 8px;
+
+  flex-shrink: 0;
+
+  border-radius: 50%;
+
+  background: var(--bronze, #b07a24);
+}
+
+/* =========================
+   SUCCESS ICON
+========================= */
+
+.thank-you-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 86px;
+  height: 86px;
+
+  margin: 0 auto 34px;
+
+  color: var(--bronze, #b07a24);
+
+  background: var(--white, #ffffff);
+
+  border: 1px solid var(--border, #dde5e2);
+
+  border-radius: 50%;
+
+  box-shadow:
+    0 20px 50px rgba(0, 59, 50, 0.08);
+}
+
+/* =========================
+   HEADING
+========================= */
+
+.thank-you-container h1 {
+  margin: 0;
+
+  color: var(--text-primary, #17201e);
+
+  font-size: clamp(48px, 7vw, 82px);
+
+  line-height: 0.98;
+
+  font-weight: 700;
+
+  letter-spacing: -0.055em;
+}
+
+/* =========================
+   INTRO
+========================= */
+
+.thank-you-intro {
+  width: min(100%, 650px);
+
+  margin: 30px auto 0;
+
+  color: var(--text-secondary, #66736f);
+
+  font-size: 18px;
+
+  line-height: 1.7;
+}
+
+/* =========================
+   CARD
+========================= */
+
+.thank-you-card {
+  margin-top: 70px;
+
+  padding: 34px;
+
+  text-align: left;
+
+  background: var(--white, #ffffff);
+
+  border: 1px solid var(--border, #dde5e2);
+
+  border-radius: 18px;
+
+  box-shadow:
+    0 25px 70px rgba(0, 59, 50, 0.07);
+}
+
+/* =========================
+   CARD HEADER
+========================= */
+
+.thank-you-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding-bottom: 22px;
+
+  border-bottom: 1px solid var(--border, #dde5e2);
+
+  color: var(--text-muted, #7a8581);
+
+  font-size: 14px;
+
+  font-weight: 700;
+
+  letter-spacing: 0.1em;
+}
+
+.thank-you-card-header span:last-child {
+  color: var(--bronze, #b07a24);
+}
+
+/* =========================
+   STEPS
+========================= */
+
+.thank-you-steps {
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+
+  margin-top: 10px;
+}
+
+/* =========================
+   STEP
+========================= */
+
+.thank-you-step {
+  display: flex;
+  flex-direction: column;
+
+  gap: 24px;
+
+  min-height: 220px;
+
+  padding: 30px 28px;
+
+  border-right: 1px solid var(--border, #dde5e2);
+}
+
+.thank-you-step:first-child {
+  padding-left: 0;
+}
+
+.thank-you-step:last-child {
+  padding-right: 0;
+
+  border-right: 0;
+}
+
+/* =========================
+   STEP NUMBER
+========================= */
+
+.thank-you-step-number {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 42px;
+  height: 42px;
+
+  border: 1px solid var(--border-dark, #c8d3cf);
+
+  border-radius: 50%;
+
+  color: var(--primary-green, #004d40);
+
+  font-size: 14px;
+
+  font-weight: 700;
+}
+
+/* =========================
+   STEP CONTENT
+========================= */
+
+.thank-you-step h3 {
+  margin: 0 0 10px;
+
+  color: var(--text-primary, #17201e);
+
+  font-size: 18px;
+
+  line-height: 1.3;
+
+  font-weight: 700;
+}
+
+.thank-you-step p {
+  margin: 0;
+
+  color: var(--text-secondary, #66736f);
+
+  font-size: 14px;
+
+  line-height: 1.7;
+}
+
+/* =========================
+   CONTACT NOTE
+========================= */
+
+.thank-you-contact {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 12px;
+
+  margin-top: 28px;
+
+  color: var(--text-muted, #7a8581);
+}
+
+.thank-you-contact svg {
+  flex-shrink: 0;
+
+  color: var(--bronze, #b07a24);
+}
+
+.thank-you-contact p {
+  margin: 0;
+
+  font-size: 14px;
+
+  line-height: 1.6;
+}
+
+/* =========================
+   ACTIONS
+========================= */
+
+.thank-you-actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 14px;
+
+  margin-top: 38px;
+}
+
+.thank-you-primary,
+.thank-you-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  min-height: 52px;
+
+  padding: 0 24px;
+
+  border-radius: 7px;
+
+  font-size: 14px;
+
+  font-weight: 700;
+
+  text-decoration: none;
+
+  transition:
+    transform 0.25s ease,
+    background 0.25s ease,
+    color 0.25s ease,
+    border-color 0.25s ease;
+}
+
+/* Primary */
+
+.thank-you-primary {
+  gap: 10px;
+
+  color: var(--white, #ffffff);
+
+  background: var(--primary-green, #004d40);
+
+  border: 1px solid var(--primary-green, #004d40);
+}
+
+.thank-you-primary:hover {
+  transform: translateY(-2px);
+
+  background: var(--dark-green, #003b32);
+}
+
+/* Secondary */
+
+.thank-you-secondary {
+  color: var(--primary-green, #004d40);
+
+  background: transparent;
+
+  border: 1px solid var(--border-dark, #c8d3cf);
+}
+
+.thank-you-secondary:hover {
+  transform: translateY(-2px);
+
+  background: var(--light-green, #e8f2ef);
+
+  border-color: var(--primary-green, #004d40);
+}
+
+/* =========================
+   BRAND
+========================= */
+
+.thank-you-brand {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 18px;
+
+  margin-top: 70px;
+
+  color: var(--text-light, #a0aaa6);
+
+  font-size: 14px;
+
+  font-weight: 700;
+
+  letter-spacing: 0.12em;
+}
+
+.thank-you-brand span:first-child {
+  color: var(--primary-green, #004d40);
+}
+
+/* =========================
+   DECORATION
+========================= */
+
+.thank-you-index {
+  position: absolute;
+
+  top: 100px;
+  right: 5%;
+
+  color: rgba(0, 77, 64, 0.045);
+
+  font-size: 180px;
+
+  line-height: 1;
+
+  font-weight: 800;
+
+  pointer-events: none;
+}
+
+.thank-you-cross {
+  position: absolute;
+
+  bottom: 80px;
+  left: 6%;
+
+  color: rgba(176, 122, 36, 0.2);
+
+  font-size: 60px;
+
+  line-height: 1;
+
+  pointer-events: none;
+}
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 800px) {
+  .thank-you-section {
+    padding: 90px 20px 70px;
+  }
+
+  .thank-you-steps {
+    grid-template-columns: 1fr;
+  }
+
+  .thank-you-step,
+  .thank-you-step:first-child,
+  .thank-you-step:last-child {
+    min-height: auto;
+
+    padding: 26px 0;
+
+    border-right: 0;
+
+    border-bottom: 1px solid var(--border, #dde5e2);
+  }
+
+  .thank-you-step:last-child {
+    border-bottom: 0;
+  }
+
+  .thank-you-step-number {
+    width: 40px;
+    height: 40px;
+  }
+
+  .thank-you-card {
+    padding: 26px;
+  }
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+  .thank-you-section {
+    padding: 70px 16px 55px;
+  }
+
+  .thank-you-label {
+    margin-bottom: 25px;
+
+    font-size: 14px;
+  }
+
+  .thank-you-icon {
+    width: 72px;
+    height: 72px;
+
+    margin-bottom: 28px;
+  }
+
+  .thank-you-container h1 {
+    font-size: clamp(44px, 14vw, 62px);
+  }
+
+  .thank-you-intro {
+    margin-top: 24px;
+
+    font-size: 16px;
+  }
+
+  .thank-you-card {
+    margin-top: 50px;
+
+    padding: 22px;
+
+    border-radius: 14px;
+  }
+
+  .thank-you-card-header {
+    font-size: 14px;
+  }
+
+  .thank-you-step {
+    gap: 18px;
+  }
+
+  .thank-you-actions {
+    flex-direction: column;
+
+    width: 100%;
+  }
+
+  .thank-you-primary,
+  .thank-you-secondary {
+    width: 100%;
+  }
+
+  .thank-you-brand {
+    flex-direction: column;
+
+    gap: 8px;
+
+    margin-top: 50px;
+  }
+
+  .thank-you-index {
+    display: none;
+  }
+
+  .thank-you-cross {
+    bottom: 30px;
+
+    left: 20px;
+  }
+}

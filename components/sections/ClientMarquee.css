@@ -1,0 +1,438 @@
+/* =========================================================
+   CLIENT MARQUEE
+========================================================= */
+
+.client-marquee-section {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+
+  background: var(--color-off-white);
+
+  padding: 40px 0 0;
+}
+
+
+/* =========================================================
+   CONTAINER
+========================================================= */
+
+.client-marquee-container {
+  width: min(calc(100% - 48px), var(--container-width));
+  margin: 0 auto;
+}
+
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+.client-marquee-header {
+  display: grid;
+
+  grid-template-columns: 1fr 0.75fr;
+
+  column-gap: 80px;
+
+  align-items: end;
+
+  margin-bottom: 70px;
+}
+
+.client-marquee-label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  grid-column: 1 / -1;
+
+  margin-bottom: 24px;
+
+  font-family: var(--font-geist-mono), monospace;
+
+  font-size: 14px;
+  font-weight: 700;
+
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+
+  color: var(--color-primary);
+}
+
+.client-marquee-label::before {
+  content: "";
+
+  width: 32px;
+  height: 2px;
+
+  background: var(--color-bronze);
+}
+
+.client-marquee-header h2 {
+  margin: 0;
+
+  font-family: var(--font-geist-mono), monospace;
+
+  font-size: clamp(44px, 5vw, 70px);
+
+  line-height: 1.02;
+
+  letter-spacing: -0.055em;
+
+  font-weight: 800;
+
+  color: var(--color-text-primary);
+}
+
+.client-marquee-header p {
+  max-width: 430px;
+
+  margin: 0 0 5px;
+
+  font-family: var(--font-geist-mono), monospace;
+
+  font-size: 16px;
+
+  line-height: 1.7;
+
+  font-weight: 400;
+
+  color: var(--color-text-secondary);
+}
+
+
+/* =========================================================
+   MARQUEE WRAPPER
+========================================================= */
+
+.marquee-wrapper {
+  position: relative;
+
+  width: 100%;
+
+  overflow: hidden;
+
+  padding: 10px 0;
+
+  border-top: 1px solid var(--color-border);
+
+  border-bottom: 1px solid var(--color-border);
+}
+
+
+/* =========================================================
+   MARQUEE TRACK
+========================================================= */
+
+.marquee-track {
+  display: flex;
+
+  width: max-content;
+
+  will-change: transform;
+}
+
+
+/* =========================================================
+   LEFT → RIGHT
+========================================================= */
+
+.marquee-left-to-right {
+  animation: marqueeLeftToRight 32s linear infinite;
+}
+
+
+/*
+   We start the track at -50%.
+   Because the content is duplicated,
+   the second copy takes over seamlessly.
+*/
+
+@keyframes marqueeLeftToRight {
+
+  0% {
+    transform: translateX(-50%);
+  }
+
+  100% {
+    transform: translateX(0);
+  }
+
+}
+
+
+/* =========================================================
+   RIGHT → LEFT
+========================================================= */
+
+.marquee-right-to-left {
+  animation: marqueeRightToLeft 32s linear infinite;
+}
+
+@keyframes marqueeRightToLeft {
+
+  0% {
+    transform: translateX(0);
+  }
+
+  100% {
+    transform: translateX(-50%);
+  }
+
+}
+
+
+/* =========================================================
+   CLIENT CARD
+========================================================= */
+
+.client-marquee-card {
+  position: relative;
+
+  flex: 0 0 auto;
+
+  width: 250px;
+
+  height: 125px;
+
+  margin-right: 16px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  background: var(--color-white);
+
+  border: 1px solid var(--color-border);
+
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.client-marquee-card:hover {
+  transform: translateY(-4px);
+
+  border-color: var(--color-border-dark);
+
+  box-shadow:
+    0 12px 30px rgba(0, 59, 50, 0.08);
+}
+
+.client-marquee-card img {
+  display: block;
+
+  width: 70%;
+
+  height: 65%;
+
+  object-fit: contain;
+
+  filter: grayscale(100%);
+
+  opacity: 0.72;
+
+  transition:
+    filter 0.3s ease,
+    opacity 0.3s ease,
+    transform 0.3s ease;
+}
+
+.client-marquee-card:hover img {
+  filter: grayscale(0%);
+
+  opacity: 1;
+
+  transform: scale(1.04);
+}
+
+
+/* =========================================================
+   CENTER DIVIDER
+========================================================= */
+
+.client-marquee-divider {
+  width: min(calc(100% - 48px), var(--container-width));
+
+  margin: 34px auto;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 28px;
+}
+
+.client-marquee-divider span {
+  flex: 1;
+
+  height: 1px;
+
+  background: var(--color-border);
+}
+
+.client-marquee-divider p {
+  flex: 0 0 auto;
+
+  margin: 0;
+
+  font-family: var(--font-geist-mono), monospace;
+
+  font-size: 14px;
+
+  font-weight: 700;
+
+  letter-spacing: 0.13em;
+
+  color: var(--color-text-muted);
+
+  white-space: nowrap;
+}
+
+.client-marquee-divider b {
+  margin: 0 12px;
+
+  font-weight: 700;
+
+  color: var(--color-bronze);
+}
+
+
+
+
+/* =========================================================
+   HOVER PAUSE
+========================================================= */
+
+.marquee-wrapper:hover .marquee-track {
+  animation-play-state: paused;
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 1100px) {
+
+  .client-marquee-section {
+    padding-top: 100px;
+  }
+
+  .client-marquee-header {
+    column-gap: 50px;
+  }
+
+  .client-marquee-card {
+    width: 220px;
+    height: 115px;
+  }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 768px) {
+
+  .client-marquee-section {
+    padding-top: 35px;
+  }
+
+  .client-marquee-container {
+    width: min(calc(100% - 32px), var(--container-width));
+  }
+
+  .client-marquee-header {
+    display: block;
+
+    margin-bottom: 48px;
+  }
+
+  .client-marquee-header h2 {
+    font-size: clamp(40px, 10vw, 54px);
+  }
+
+  .client-marquee-header p {
+    margin-top: 26px;
+
+    font-size: 15px;
+  }
+
+  .marquee-wrapper {
+    padding: 8px 0;
+  }
+
+  .client-marquee-card {
+    width: 190px;
+    height: 105px;
+
+    margin-right: 12px;
+  }
+
+  .client-marquee-divider {
+    width: min(calc(100% - 32px), var(--container-width));
+
+    gap: 15px;
+
+    margin: 26px auto;
+  }
+
+  .client-marquee-divider span {
+    display: none;
+  }
+
+  .client-marquee-divider p {
+    width: 100%;
+
+    text-align: center;
+
+    font-size: 14px;
+
+    line-height: 1.7;
+
+    white-space: normal;
+  }
+
+  .client-marquee-bottom {
+    margin-top: 55px;
+
+    padding: 24px;
+
+    min-height: 80px;
+
+    flex-wrap: wrap;
+
+    gap: 12px;
+
+    font-size: 14px;
+  }
+
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 480px) {
+
+  .client-marquee-section {
+    padding-top: 30px;
+  }
+
+  .client-marquee-card {
+    width: 165px;
+    height: 95px;
+  }
+
+  .client-marquee-card img {
+    width: 72%;
+  }
+
+}

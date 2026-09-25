@@ -1,0 +1,475 @@
+/* =========================================================
+   SOCIAL MEDIA OFFERINGS
+========================================================= */
+
+.social-offerings {
+  position: relative;
+
+  padding: 45px 0;
+
+  background: var(--white);
+
+  overflow: hidden;
+}
+
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+.social-offerings-header {
+  max-width: 760px;
+
+  margin-bottom: 55px;
+}
+
+
+/* =========================================================
+   EYEBROW
+========================================================= */
+
+.social-offerings-eyebrow {
+  display: flex;
+
+  align-items: center;
+
+  gap: 10px;
+
+  margin-bottom: 18px;
+
+  color: var(--primary);
+
+  font-size: 14px;
+
+  font-weight: 800;
+
+  letter-spacing: 0.12em;
+}
+
+.social-offerings-eyebrow span {
+  width: 34px;
+  height: 2px;
+
+  background: var(--bronze);
+}
+
+
+/* =========================================================
+   HEADING
+========================================================= */
+
+.social-offerings-header h2 {
+  margin: 0;
+
+  color: var(--text-primary);
+
+  font-size: clamp(38px, 4.2vw, 58px);
+
+  line-height: 1.05;
+
+  font-weight: 800;
+
+  letter-spacing: -0.04em;
+}
+
+.social-offerings-header h2 span {
+  color: var(--primary);
+}
+
+
+/* =========================================================
+   DESCRIPTION
+========================================================= */
+
+.social-offerings-header p {
+  max-width: 680px;
+
+  margin: 22px 0 0;
+
+  color: var(--text-secondary);
+
+  font-size: 16px;
+
+  line-height: 1.7;
+}
+
+
+/* =========================================================
+   GRID
+========================================================= */
+
+.social-offerings-grid {
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 16px;
+}
+
+
+/* =========================================================
+   CARD
+========================================================= */
+
+.social-offering-card {
+  position: relative;
+
+  min-height: 310px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  padding: 30px;
+
+  border: 1px solid transparent;
+
+  border-radius: 2px;
+
+  background: var(--light-green);
+
+  overflow: hidden;
+
+  transition:
+    transform 0.3s ease,
+    background 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.social-offering-card:hover {
+  transform: translateY(-5px);
+
+  background: var(--white);
+
+  border-color: var(--border);
+
+  box-shadow:
+    0 18px 45px rgba(0, 77, 64, 0.09);
+}
+
+
+/* =========================================================
+   CARD TOP
+========================================================= */
+
+.social-offering-card-top {
+  display: flex;
+
+  align-items: flex-start;
+
+  justify-content: space-between;
+}
+
+.social-offering-number {
+  color: var(--bronze);
+
+  font-size: 14px;
+
+  font-weight: 800;
+
+  letter-spacing: 0.08em;
+}
+
+
+/* =========================================================
+   ICON
+========================================================= */
+
+.social-offering-icon {
+  width: 62px;
+  height: 62px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  color: var(--primary);
+
+  border: 1px solid rgba(0, 77, 64, 0.12);
+
+  border-radius: 50%;
+
+  background: rgba(255, 255, 255, 0.55);
+
+  transition:
+    color 0.3s ease,
+    background 0.3s ease,
+    transform 0.3s ease;
+}
+
+.social-offering-card:hover .social-offering-icon {
+  color: var(--white);
+
+  background: var(--primary);
+
+  transform: rotate(-5deg);
+}
+
+
+/* =========================================================
+   CONTENT
+========================================================= */
+
+.social-offering-content {
+  margin-top: auto;
+
+  padding-top: 40px;
+
+  padding-right: 25px;
+}
+
+.social-offering-content h3 {
+  max-width: 330px;
+
+  margin: 0;
+
+  color: var(--text-primary);
+
+  font-size: 21px;
+
+  line-height: 1.18;
+
+  font-weight: 800;
+
+  letter-spacing: -0.02em;
+}
+
+.social-offering-content p {
+  max-width: 360px;
+
+  margin: 17px 0 0;
+
+  color: var(--text-secondary);
+
+  font-size: 14px;
+
+  line-height: 1.65;
+}
+
+
+/* =========================================================
+   CARD ARROW
+========================================================= */
+
+.social-offering-arrow {
+  position: absolute;
+
+  right: 22px;
+  bottom: 22px;
+
+  width: 34px;
+  height: 34px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  color: var(--primary);
+
+  border: 1px solid var(--border);
+
+  border-radius: 50%;
+
+  background: var(--white);
+
+  opacity: 0;
+
+  transform: translateY(6px);
+
+  transition:
+    opacity 0.3s ease,
+    transform 0.3s ease;
+}
+
+.social-offering-card:hover .social-offering-arrow {
+  opacity: 1;
+
+  transform: translateY(0);
+}
+
+
+/* =========================================================
+   ACTIONS
+========================================================= */
+
+.social-offerings-actions {
+  display: flex;
+
+  align-items: center;
+
+  gap: 12px;
+
+  margin-top: 24px;
+}
+
+
+/* Primary */
+
+.social-offerings-primary,
+.social-offerings-secondary {
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 8px;
+
+  min-height: 48px;
+
+  padding: 13px 19px;
+
+  text-decoration: none;
+
+  font-size: 14px;
+
+  font-weight: 800;
+
+  transition:
+    background 0.25s ease,
+    color 0.25s ease,
+    border-color 0.25s ease,
+    gap 0.25s ease;
+}
+
+.social-offerings-primary {
+  color: var(--white);
+
+  background: var(--primary);
+
+  border: 1px solid var(--primary);
+}
+
+.social-offerings-primary:hover {
+  background: var(--dark-green);
+
+  border-color: var(--dark-green);
+  color: var(--dark-green);
+  gap: 12px;
+}
+
+
+/* Secondary */
+
+.social-offerings-secondary {
+  color: var(--text-primary);
+
+  background: transparent;
+
+  border: 1px solid var(--border-dark);
+}
+
+.social-offerings-secondary:hover {
+  color: var(--white);
+
+  background: var(--primary);
+
+  border-color: var(--primary);
+
+  gap: 12px;
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 1000px) {
+
+  .social-offerings {
+    padding: 35px 0;
+  }
+
+  .social-offerings-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 640px) {
+
+  .social-offerings {
+    padding: 30px 0;
+  }
+
+  .social-offerings-header {
+    margin-bottom: 35px;
+  }
+
+  .social-offerings-header h2 {
+    font-size: 38px;
+  }
+
+  .social-offerings-header p {
+    margin-top: 17px;
+
+    font-size: 14px;
+  }
+
+
+  .social-offerings-grid {
+    grid-template-columns: 1fr;
+
+    gap: 12px;
+  }
+
+
+  .social-offering-card {
+    min-height: 275px;
+
+    padding: 24px;
+  }
+
+
+  .social-offering-icon {
+    width: 54px;
+    height: 54px;
+  }
+
+
+  .social-offering-content {
+    padding-top: 35px;
+
+    padding-right: 20px;
+  }
+
+
+  .social-offering-content h3 {
+    font-size: 20px;
+  }
+
+
+  .social-offering-content p {
+    font-size: 14px;
+  }
+
+
+  .social-offering-arrow {
+    opacity: 1;
+
+    transform: none;
+  }
+
+
+  .social-offerings-actions {
+    flex-direction: column;
+
+    align-items: stretch;
+
+    margin-top: 16px;
+  }
+
+
+  .social-offerings-primary,
+  .social-offerings-secondary {
+    width: 100%;
+  }
+
+}
