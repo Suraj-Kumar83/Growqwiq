@@ -227,7 +227,7 @@ export default function CaseStudiesWork() {
                   href={project.href}
                   className="case-study-project-link"
                 >
-                  View Case Study
+                  View Full Case Study
                   <ArrowUpRight size={16} />
                 </Link>
 

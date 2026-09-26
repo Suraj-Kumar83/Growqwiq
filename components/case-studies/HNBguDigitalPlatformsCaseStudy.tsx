@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
-
+import StartProjectButton from "../contact/StartProjectButton";
 import {
   ArrowRight,
   Check,
@@ -190,14 +190,10 @@ export default function HNBguDigitalPlatformsCaseStudy() {
               </div>
 
               <div className="hnbgu-hero-actions">
-
-                <Link
-                  href="/contact"
-                  className="hnbgu-btn hnbgu-btn-primary"
-                >
+                <StartProjectButton className="hnbgu-btn hnbgu-btn-primary">
                   Start a Project
-                  <ArrowRight size={17} />
-                </Link>
+                </StartProjectButton>
+
 
                 <Link
                   href="/case-studies"

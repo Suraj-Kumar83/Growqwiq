@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
-
+import StartProjectButton from "../contact/StartProjectButton";
 import {
   ArrowRight,
   Check,
@@ -187,14 +187,11 @@ export default function HandmadeWorldCaseStudy() {
               </div>
 
               <div className="hwm-hero-actions">
+                <StartProjectButton className="hwm-btn hwm-btn-primary">
+                Start a Project
+              </StartProjectButton>
 
-                <Link
-                  href="/contact"
-                  className="hwm-btn hwm-btn-primary"
-                >
-                  Start a Project
-                  <ArrowRight size={17} />
-                </Link>
+              
 
                 <Link
                   href="/case-studies"

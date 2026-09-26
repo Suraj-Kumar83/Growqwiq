@@ -6,6 +6,7 @@ import {
   ArrowRight,
   ArrowUpRight,
 } from "lucide-react";
+import StartProjectButton from "../contact/StartProjectButton";
 
 import "./CaseStudiesHero.css";
 
@@ -18,7 +19,7 @@ const featuredProjects = [
       "Building a stronger social presence through structured content, creative direction and platform management.",
     image: "/hero1.png",
   },
- 
+
   {
     number: "02",
     category: "WEB DEVELOPMENT",
@@ -46,7 +47,7 @@ export default function CaseStudiesHero() {
             TOP BAR
         ========================================= */}
 
-    
+
 
 
         {/* =========================================
@@ -59,7 +60,7 @@ export default function CaseStudiesHero() {
           <div className="case-studies-hero-content">
 
             <div className="case-studies-hero-kicker">
-              SELECTED PROJECTS 
+              SELECTED PROJECTS
             </div>
 
             <h1 className="case-studies-hero-title">
@@ -82,20 +83,16 @@ export default function CaseStudiesHero() {
             <div className="case-studies-hero-actions">
 
               <Link
-                href="#case-studies"
+                href="/audit"
                 className="case-studies-hero-primary"
               >
-                Explore Our Work
+                Get Free Audit Website
                 <ArrowRight size={17} />
               </Link>
-
-              <Link
-                href="/contact"
-                className="case-studies-hero-secondary"
-              >
+              <StartProjectButton className="case-studies-hero-secondary">
                 Start a Project
                 <ArrowUpRight size={17} />
-              </Link>
+              </StartProjectButton>
 
             </div>
 
@@ -129,7 +126,7 @@ export default function CaseStudiesHero() {
 
             {/* Project counter */}
 
-            
+
 
             {/* Main image */}
 

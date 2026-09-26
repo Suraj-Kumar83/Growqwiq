@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import StartProjectButton from "../contact/StartProjectButton";
 import {
   ArrowRight,
   Check,
@@ -159,14 +160,10 @@ export default function MedicalWebsiteCaseStudy() {
               </div>
 
               <div className="medical-hero-actions">
-                <Link
-                  href="/contact"
-                  className="medical-btn medical-btn-primary"
-                >
-                  Start a Project
-                  <ArrowRight size={17} />
-                </Link>
 
+                <StartProjectButton className="medical-btn -medical-btn-primary">
+                  Start a Project
+                </StartProjectButton>
                 <Link
                   href="/case-studies"
                   className="medical-btn medical-btn-secondary"

@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
+import StartProjectButton from "../contact/StartProjectButton";
 import {
   ArrowRight,
   Check,
@@ -117,13 +118,9 @@ export default function RoshanakSystemCaseStudy() {
               </div>
 
               <div className="rs-hero-actions">
-                <Link
-                  href="/contact"
-                  className="rs-btn rs-btn-primary"
-                >
+                <StartProjectButton className="rs-btn rs-btn-primary">
                   Start a Project
-                  <ArrowRight size={17} />
-                </Link>
+                </StartProjectButton>
 
                 <Link
                   href="/work"
@@ -200,7 +197,7 @@ export default function RoshanakSystemCaseStudy() {
           <div className="rs-section-heading">
 
             <div className="rs-section-number">
-            THE CHALLENGE
+              THE CHALLENGE
             </div>
 
             <h2>
@@ -289,7 +286,7 @@ export default function RoshanakSystemCaseStudy() {
 
             <div>
               <div className="rs-section-number">
-               THE TRANSFORMATION
+                THE TRANSFORMATION
               </div>
 
               <h2>
@@ -354,7 +351,7 @@ export default function RoshanakSystemCaseStudy() {
       </section>
 
 
-      
+
 
 
       {/* =====================================================
@@ -368,7 +365,7 @@ export default function RoshanakSystemCaseStudy() {
           <div className="rs-section-heading">
 
             <div className="rs-section-number">
-            DESIGN SYSTEM
+              DESIGN SYSTEM
             </div>
 
             <h2>
@@ -431,7 +428,7 @@ export default function RoshanakSystemCaseStudy() {
             <div className="rs-development-content">
 
               <div className="rs-section-number">
-               DEVELOPMENT
+                DEVELOPMENT
               </div>
 
               <h2>

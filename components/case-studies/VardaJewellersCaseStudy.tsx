@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
+import StartProjectButton from "../contact/StartProjectButton";
 import {
   ArrowDownRight,
   ArrowRight,
@@ -145,10 +146,11 @@ export default function VardhaJewelsCaseStudy() {
               </div>
 
               <div className="vj-hero-actions">
-                <Link href="/contact" className="vj-btn vj-btn-primary">
+
+                <StartProjectButton className="vj-btn vj-btn-primary">
                   Start a Project
-                  <ArrowRight size={17} />
-                </Link>
+                </StartProjectButton>
+
 
                 <Link href="/case-studies" className="vj-btn vj-btn-secondary">
                   View Our Work
