@@ -1078,51 +1078,6 @@ export default function HandmadeWorldCaseStudy() {
         </div>
 
       </section>
-
-
-      {/* =====================================================
-          FINAL CTA
-      ===================================================== */}
-
-      <section className="hwm-final">
-
-        <div className="hwm-container">
-
-          <div className="hwm-final-content">
-
-            <div className="hwm-final-mark">
-              <Sparkles size={24} />
-            </div>
-
-            <div className="hwm-section-number">
-              GROWQWIQ / CASE STUDY
-            </div>
-
-            <h2>
-              Have a product.
-              <br />
-              <span>Let's build its experience.</span>
-            </h2>
-
-            <p>
-              We design and develop premium e-commerce experiences that
-              help products, brands and businesses stand out online.
-            </p>
-
-            <Link
-              href="/contact"
-              className="hwm-btn hwm-btn-light"
-            >
-              Start Your Project
-              <ArrowRight size={17} />
-            </Link>
-
-          </div>
-
-        </div>
-
-      </section>
-
     </div>
   );
 }

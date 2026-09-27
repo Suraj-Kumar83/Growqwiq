@@ -553,51 +553,6 @@ export default function RoshanakSystemCaseStudy() {
 
       </section>
 
-
-      {/* =====================================================
-          FINAL CTA
-      ===================================================== */}
-
-      <section className="rs-final">
-
-        <div className="rs-container">
-
-          <div className="rs-final-content">
-
-            <div className="rs-final-mark">
-              <Sparkles size={24} />
-            </div>
-
-            <div className="rs-section-number">
-              GROWQWIQ / CASE STUDY
-            </div>
-
-            <h2>
-              Your existing website
-              <br />
-              <span>can become better.</span>
-            </h2>
-
-            <p>
-              Have an existing website that doesn't represent your brand the
-              way it should? Let's transform it into a stronger digital
-              experience.
-            </p>
-
-            <Link
-              href="/contact"
-              className="rs-btn rs-btn-light"
-            >
-              Start Your Project
-              <ArrowRight size={17} />
-            </Link>
-
-          </div>
-
-        </div>
-
-      </section>
-
     </div>
   );
 }

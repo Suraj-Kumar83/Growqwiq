@@ -989,51 +989,6 @@ export default function HNBguDigitalPlatformsCaseStudy() {
 
       </section>
 
-
-      {/* =====================================================
-          FINAL CTA
-      ===================================================== */}
-
-      <section className="hnbgu-final">
-
-        <div className="hnbgu-container">
-
-          <div className="hnbgu-final-content">
-
-            <div className="hnbgu-final-mark">
-              <Sparkles size={24} />
-            </div>
-
-            <div className="hnbgu-section-number">
-              GROWQWIQ / CASE STUDY
-            </div>
-
-            <h2>
-              Build a digital platform
-              <br />
-              <span>around your organisation.</span>
-            </h2>
-
-            <p>
-              From institutional websites to modern business platforms,
-              we design and develop digital experiences around real
-              requirements.
-            </p>
-
-            <Link
-              href="/contact"
-              className="hnbgu-btn hnbgu-btn-light"
-            >
-              Start Your Project
-              <ArrowRight size={17} />
-            </Link>
-
-          </div>
-
-        </div>
-
-      </section>
-
     </div>
   );
 }

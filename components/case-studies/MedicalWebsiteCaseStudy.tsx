@@ -632,45 +632,6 @@ export default function MedicalWebsiteCaseStudy() {
       </section>
 
 
-      {/* FINAL CTA */}
-
-      <section className="medical-final">
-        <div className="medical-container">
-
-          <div className="medical-final-content">
-
-            <div className="medical-final-mark">
-              <Sparkles size={24} />
-            </div>
-
-            <div className="medical-section-number">
-              GROWQWIQ / CASE STUDY
-            </div>
-
-            <h2>
-              Your industry deserves
-              <br />
-              <span>a better digital experience.</span>
-            </h2>
-
-            <p>
-              We design and develop professional digital experiences for
-              businesses that need clarity, credibility and a stronger
-              online presence.
-            </p>
-
-            <Link
-              href="/contact"
-              className="medical-btn medical-btn-light"
-            >
-              Start Your Project
-              <ArrowRight size={17} />
-            </Link>
-
-          </div>
-
-        </div>
-      </section>
 
     </main>
   );

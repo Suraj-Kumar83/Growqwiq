@@ -955,71 +955,6 @@
   line-height: 1.4;
 }
 
-/* =========================================================
-   FINAL CTA
-========================================================= */
-
-.vj-final {
-  position: relative;
-  padding: clamp(72px, 9vw, 110px) 0;
-  color: var(--vj-white);
-  background: var(--vj-green-dark);
-  text-align: center;
-}
-
-.vj-final::before {
-  position: absolute;
-  inset: 0;
-  background:
-    radial-gradient(
-      circle at 50% 20%,
-      rgba(176, 122, 36, 0.13),
-      transparent 35%
-    );
-  content: "";
-  pointer-events: none;
-}
-
-.vj-final-content {
-  position: relative;
-  z-index: 1;
-  max-width: 820px;
-  margin-inline: auto;
-}
-
-.vj-final-mark {
-  display: grid;
-  width: 52px;
-  height: 52px;
-  margin: 0 auto 24px;
-  place-items: center;
-  color: var(--vj-gold);
-  border: 1px solid rgba(255, 255, 255, 0.15);
-  border-radius: 50%;
-}
-
-.vj-final .vj-section-number {
-  color: #d2a154;
-}
-
-.vj-final h2 {
-  margin: 18px 0;
-  font-size: clamp(42px, 6vw, 74px);
-  line-height: 0.96;
-  letter-spacing: -0.055em;
-}
-
-.vj-final h2 span {
-  color: #d2a154;
-}
-
-.vj-final p {
-  max-width: 600px;
-  margin: 0 auto 28px;
-  color: rgba(255, 255, 255, 0.65);
-  font-size: 15px;
-  line-height: 1.75;
-}
 
 /* =========================================================
    LARGE TABLET
@@ -1320,13 +1255,6 @@
     padding: 28px 24px;
   }
 
-  .vj-final {
-    padding: 68px 0;
-  }
-
-  .vj-final h2 {
-    font-size: clamp(38px, 11vw, 56px);
-  }
 }
 
 /* =========================================================
@@ -1412,9 +1340,6 @@
     padding: 24px 20px;
   }
 
-  .vj-final {
-    padding: 60px 0;
-  }
 }
 
 /* =========================================================
@@ -1468,9 +1393,7 @@
     padding: 0 12px;
   }
 
-  .vj-final {
-    padding: 56px 0;
-  }
+  
 }
 
 /* =========================================================

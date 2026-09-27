@@ -1261,83 +1261,6 @@
    FINAL CTA
 ========================================================= */
 
-.hwm-final {
-  position: relative;
-
-  padding: clamp(76px, 9vw, 112px) 0;
-
-  color: var(--hwm-white);
-  background: var(--hwm-green-dark);
-
-  text-align: center;
-}
-
-.hwm-final::before {
-  position: absolute;
-  inset: 0;
-
-  background:
-    radial-gradient(
-      circle at 50% 20%,
-      rgba(176, 122, 36, 0.13),
-      transparent 35%
-    );
-
-  content: "";
-  pointer-events: none;
-}
-
-.hwm-final-content {
-  position: relative;
-  z-index: 1;
-
-  max-width: 820px;
-  margin-inline: auto;
-}
-
-.hwm-final-mark {
-  display: grid;
-
-  width: 50px;
-  height: 50px;
-
-  margin: 0 auto 24px;
-
-  place-items: center;
-
-  color: #d2a154;
-
-  border: 1px solid rgba(255, 255, 255, 0.15);
-  border-radius: 50%;
-}
-
-.hwm-final .hwm-section-number {
-  color: #d2a154;
-}
-
-.hwm-final h2 {
-  margin: 16px 0;
-
-  color: var(--hwm-white);
-
-  font-size: clamp(42px, 6vw, 74px);
-  line-height: 0.97;
-  letter-spacing: -0.055em;
-}
-
-.hwm-final h2 span {
-  color: #d2a154;
-}
-
-.hwm-final p {
-  max-width: 620px;
-  margin: 0 auto 28px;
-
-  color: rgba(255, 255, 255, 0.65);
-
-  font-size: 15px;
-  line-height: 1.8;
-}
 
 
 /* =========================================================
@@ -1852,14 +1775,6 @@
      FINAL CTA
   ----------------------------------------- */
 
-  .hwm-final {
-    padding: 76px 0;
-  }
-
-  .hwm-final h2 {
-    font-size: clamp(38px, 10vw, 56px);
-  }
-
 }
 
 
@@ -1930,9 +1845,7 @@
     font-size: 15px;
   }
 
-  .hwm-final {
-    padding: 66px 0;
-  }
+ 
 
 }
 

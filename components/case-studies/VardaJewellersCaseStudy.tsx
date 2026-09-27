@@ -162,7 +162,7 @@ export default function VardhaJewelsCaseStudy() {
             <div className="vj-hero-visual">
               <ProjectImage
                 src="/works/verda.png"
-                alt="Vardha Jewels Shopify website"
+                alt="Verda Jewels Shopify website"
               />
 
               <div className="vj-floating-card">
@@ -207,7 +207,7 @@ export default function VardhaJewelsCaseStudy() {
             </h2>
 
             <p>
-              Vardha Jewels is an ongoing Shopify e-commerce project focused
+              Verda Jewels is an ongoing Shopify e-commerce project focused
               on creating a premium online destination for jewellery discovery
               and shopping.
             </p>
@@ -216,7 +216,7 @@ export default function VardhaJewelsCaseStudy() {
           <div className="vj-intro-grid">
             <ProjectImage
               src="/works/verda.png"
-              alt="Vardha Jewels homepage"
+              alt="Verda Jewels homepage"
             />
 
             <div className="vj-intro-copy">
@@ -305,13 +305,13 @@ export default function VardhaJewelsCaseStudy() {
           <div className="vj-gallery">
             <ProjectImage
               src="/case-study-banner/verda-colection.png"
-              alt="Vardha Jewels collection page"
+              alt="Verda Jewels collection page"
               className="vj-gallery-large"
             />
 
             <ProjectImage
               src="/case-study-banner/verda-product-grid.png"
-              alt="Vardha Jewels product grid"
+              alt="Verda Jewels product grid"
             />
           </div>
         </div>
@@ -348,7 +348,7 @@ export default function VardhaJewelsCaseStudy() {
 
             <ProjectImage
               src="/case-study-banner/verda-product.png"
-              alt="Vardha Jewels product page"
+              alt="Verda Jewels product page"
             />
           </div>
         </div>
@@ -360,7 +360,7 @@ export default function VardhaJewelsCaseStudy() {
           <div className="vj-bespoke-grid">
             <ProjectImage
               src="/case-study-banner/verda-bespok.png"
-              alt="Vardha Jewels bespoke jewellery experience"
+              alt="Verda Jewels bespoke jewellery experience"
             />
 
             <div className="vj-bespoke-content">
@@ -488,7 +488,7 @@ export default function VardhaJewelsCaseStudy() {
 
             <ProjectImage
               src="/case-study-banner/verda-responsive.png"
-              alt="Vardha Jewels mobile experience"
+              alt="Verda Jewels mobile experience"
             />
           </div>
         </div>
@@ -511,7 +511,7 @@ export default function VardhaJewelsCaseStudy() {
               </h2>
 
               <p>
-                Vardha Jewels is an ongoing project. As the business and its
+                Verda Jewels is an ongoing project. As the business and its
                 digital requirements evolve, the Shopify experience continues
                 to be improved and developed.
               </p>
@@ -533,35 +533,6 @@ export default function VardhaJewelsCaseStudy() {
                 <span>Design & Development</span>
               </div>
             </div>
-          </div>
-        </div>
-      </section>
-
-      {/* FINAL */}
-      <section className="vj-final">
-        <div className="vj-container">
-          <div className="vj-final-content">
-            <div className="vj-final-mark">
-              <Gem size={25} />
-            </div>
-
-            <div className="vj-section-number">GROWQWIQ / CASE STUDY</div>
-
-            <h2>
-              Digital experiences
-              <br />
-              <span>designed to grow.</span>
-            </h2>
-
-            <p>
-              Have a Shopify project that needs more than a standard theme?
-              Let's build something around your brand and your business.
-            </p>
-
-            <Link href="/contact" className="vj-btn vj-btn-light">
-              Start Your Project
-              <ArrowRight size={17} />
-            </Link>
           </div>
         </div>
       </section>
