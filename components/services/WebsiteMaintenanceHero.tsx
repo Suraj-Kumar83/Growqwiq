@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import StartProjectButton from "../contact/StartProjectButton";
 import {
   ArrowUpRight,
   CheckCircle2,
@@ -86,13 +87,10 @@ export default function WebsiteMaintenanceHero() {
               </Link>
 
 
-              <Link
-                href="/contact?type=maintenance"
-                className="website-maintenance-hero-secondary"
-              >
-                Request Maintenance Proposal
-                <ArrowUpRight />
-              </Link>
+             <StartProjectButton className="website-maintenance-hero-secondary">
+  Request Maintenance Proposal
+
+</StartProjectButton>
 
             </div>
 

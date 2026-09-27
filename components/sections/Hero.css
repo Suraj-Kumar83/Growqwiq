@@ -1,5 +1,5 @@
 /* =========================================================
-   GROWQWIQ — HERO SECTION
+   HERO SECTION
 ========================================================= */
 
 .hero-section {
@@ -126,7 +126,8 @@
   background: var(--color-bronze);
 
   box-shadow:
-    0 0 0 5px rgba(176, 122, 36, 0.1);
+    0 0 0 5px rgba(176, 122, 36, 0.1),
+    0 0 14px rgba(176, 122, 36, 0.4);
 }
 
 .hero-scroll-label {
@@ -146,8 +147,10 @@
 /* =========================================================
    MAIN HERO GRID
 ========================================================= */
+
 .hero-main {
   display: grid;
+
   grid-template-columns:
     minmax(0, 1.05fr)
     minmax(420px, 0.95fr);
@@ -158,9 +161,12 @@
 
   min-height: 0;
 
-  padding: clamp(44px, 5vw, 58px) 0
-           clamp(40px, 4vw, 52px);
+  padding:
+    clamp(44px, 5vw, 58px)
+    0
+    clamp(40px, 4vw, 52px);
 }
+
 /* =========================================================
    LEFT CONTENT
 ========================================================= */
@@ -168,6 +174,7 @@
 .hero-content {
   position: relative;
   z-index: 5;
+
   min-width: 0;
 }
 
@@ -250,10 +257,12 @@
 ========================================================= */
 
 .hero-trust {
-  display: flex;
-  align-items: stretch;
+  display: grid;
 
-  width: fit-content;
+  grid-template-columns:
+    repeat(3, minmax(0, 1fr));
+
+  width: min(100%, 540px);
   max-width: 100%;
 
   margin-top: 36px;
@@ -261,7 +270,7 @@
   border: 1px solid var(--border);
   border-radius: 16px;
 
-  background: rgba(255, 255, 255, 0.85);
+  background: rgba(255, 255, 255, 0.9);
 
   box-shadow:
     0 12px 35px rgba(0, 77, 64, 0.08);
@@ -270,17 +279,24 @@
 }
 
 .hero-trust-item {
-  display: flex;
+  display: grid;
+
+  grid-template-columns:
+    52px
+    minmax(0, 1fr);
+
   align-items: center;
 
-  gap: 14px;
+  min-width: 0;
 
-  min-width: 150px;
+  padding: 18px 16px;
 
-  padding: 20px 24px;
+  gap: 8px;
 }
 
 .hero-trust-item strong {
+  display: block;
+
   color: var(--primary);
 
   font-size: 28px;
@@ -289,16 +305,23 @@
   font-weight: 800;
 
   letter-spacing: -0.04em;
+
+  white-space: nowrap;
 }
 
 .hero-trust-item div {
   display: flex;
+
   flex-direction: column;
+
+  min-width: 0;
 
   gap: 3px;
 }
 
 .hero-trust-item span {
+  display: block;
+
   color: var(--text-primary);
 
   font-size: 14px;
@@ -306,47 +329,61 @@
 
   font-weight: 800;
 
-  letter-spacing: 0.08em;
+  letter-spacing: 0.06em;
+
+  white-space: nowrap;
 }
 
 .hero-trust-item small {
+  display: block;
+
   color: var(--text-muted);
 
   font-size: 14px;
   line-height: 1.3;
 
   font-weight: 500;
+
+  white-space: nowrap;
 }
 
 .hero-trust-divider {
-  width: 1px;
+  display: none;
+}
 
-  margin: 14px 0;
-
-  background: var(--border);
-
-  flex-shrink: 0;
+.hero-trust-item:not(:last-child) {
+  border-right: 1px solid var(--border);
 }
 
 /* =========================================================
    RIGHT VISUAL
 ========================================================= */
+
 .hero-visual {
   position: relative;
+
   width: 100%;
   min-height: 470px;
+
   min-width: 0;
 }
 
 .hero-visual-frame {
   position: absolute;
   inset: 0;
+
   min-height: 470px;
 
   overflow: hidden;
 
   border: 1px solid var(--color-border);
-  background: rgba(247, 248, 247, 0.62);
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(247, 248, 247, 0.95),
+      rgba(232, 242, 239, 0.58)
+    );
 
   backdrop-filter: blur(4px);
   -webkit-backdrop-filter: blur(4px);
@@ -430,27 +467,65 @@
   border: 1px solid rgba(0, 77, 64, 0.14);
 
   transform: translate(-50%, -50%);
+
+  pointer-events: none;
 }
+
+/* ---------------------------------------------------------
+   LARGE ORBIT
+--------------------------------------------------------- */
 
 .hero-orbit-large {
   width: 330px;
   height: 330px;
 
-  animation: heroOrbitOne 22s linear infinite;
+  border-color: rgba(0, 77, 64, 0.16);
+
+  animation:
+    heroOrbitLarge 22s linear infinite;
 }
+
+/* ---------------------------------------------------------
+   SMALL ORBIT
+--------------------------------------------------------- */
 
 .hero-orbit-small {
   width: 220px;
   height: 220px;
 
-  border-color: rgba(176, 122, 36, 0.22);
+  border-color: rgba(176, 122, 36, 0.24);
 
-  animation: heroOrbitTwo 16s linear infinite;
+  animation:
+    heroOrbitSmall 15s linear infinite;
 }
 
 /* =========================================================
-   ORBIT DOTS
+   ORBIT GLOW
 ========================================================= */
+
+.hero-orbit-large {
+  box-shadow:
+    inset 0 0 24px rgba(0, 77, 64, 0.025),
+    0 0 24px rgba(0, 77, 64, 0.025);
+}
+
+.hero-orbit-small {
+  box-shadow:
+    inset 0 0 20px rgba(176, 122, 36, 0.03),
+    0 0 22px rgba(176, 122, 36, 0.035);
+}
+
+/* =========================================================
+   MOVING GLOWING ORBIT DOTS
+========================================================= */
+
+/*
+   Each orbit gets two animated dots.
+
+   The pseudo-elements are positioned on the circumference
+   and the whole orbit rotates, making the dots travel
+   around the circle.
+*/
 
 .hero-orbit-large::before,
 .hero-orbit-large::after,
@@ -460,38 +535,97 @@
 
   position: absolute;
 
+  width: 8px;
+  height: 8px;
+
+  border-radius: 50%;
+
+  pointer-events: none;
+}
+
+/* ---------------------------------------------------------
+   LARGE ORBIT DOT 01
+--------------------------------------------------------- */
+
+.hero-orbit-large::before {
+  top: 12%;
+  left: 50%;
+
+  background: var(--color-primary);
+
+  box-shadow:
+    0 0 0 3px rgba(0, 77, 64, 0.08),
+    0 0 8px rgba(0, 77, 64, 0.55),
+    0 0 18px rgba(0, 77, 64, 0.38),
+    0 0 32px rgba(0, 77, 64, 0.18);
+
+  transform: translate(-50%, -50%);
+}
+
+/* ---------------------------------------------------------
+   LARGE ORBIT DOT 02
+--------------------------------------------------------- */
+
+.hero-orbit-large::after {
+  right: 8%;
+  bottom: 22%;
+
   width: 7px;
   height: 7px;
 
-  border-radius: 50%;
-}
-
-.hero-orbit-large::before {
-  top: 15%;
-  left: 8%;
-
-  background: var(--color-primary);
-}
-
-.hero-orbit-large::after {
-  right: 12%;
-  bottom: 10%;
-
   background: var(--color-bronze);
+
+  box-shadow:
+    0 0 0 3px rgba(176, 122, 36, 0.08),
+    0 0 8px rgba(176, 122, 36, 0.58),
+    0 0 18px rgba(176, 122, 36, 0.4),
+    0 0 30px rgba(176, 122, 36, 0.2);
+
+  transform: translate(50%, 50%);
 }
+
+/* ---------------------------------------------------------
+   SMALL ORBIT DOT 01
+--------------------------------------------------------- */
 
 .hero-orbit-small::before {
-  top: 10%;
-  right: 15%;
+  top: 50%;
+  right: -4px;
+
+  width: 7px;
+  height: 7px;
 
   background: var(--color-bronze);
+
+  box-shadow:
+    0 0 0 3px rgba(176, 122, 36, 0.08),
+    0 0 8px rgba(176, 122, 36, 0.6),
+    0 0 18px rgba(176, 122, 36, 0.42),
+    0 0 28px rgba(176, 122, 36, 0.18);
+
+  transform: translate(50%, -50%);
 }
 
+/* ---------------------------------------------------------
+   SMALL ORBIT DOT 02
+--------------------------------------------------------- */
+
 .hero-orbit-small::after {
-  bottom: 18%;
-  left: 8%;
+  bottom: 8%;
+  left: 28%;
+
+  width: 6px;
+  height: 6px;
 
   background: var(--color-primary);
+
+  box-shadow:
+    0 0 0 3px rgba(0, 77, 64, 0.08),
+    0 0 8px rgba(0, 77, 64, 0.58),
+    0 0 18px rgba(0, 77, 64, 0.38),
+    0 0 28px rgba(0, 77, 64, 0.18);
+
+  transform: translate(-50%, 50%);
 }
 
 /* =========================================================
@@ -542,7 +676,10 @@
   background: var(--color-primary);
 
   box-shadow:
-    0 0 0 4px rgba(0, 77, 64, 0.08);
+    0 0 0 4px rgba(0, 77, 64, 0.08),
+    0 0 12px rgba(0, 77, 64, 0.45);
+
+  animation: heroStatusPulse 2s ease-in-out infinite;
 }
 
 /* =========================================================
@@ -564,6 +701,8 @@
   letter-spacing: 1.5px;
 
   white-space: nowrap;
+
+  pointer-events: none;
 }
 
 .hero-orbit-label-top {
@@ -613,7 +752,10 @@
 
   box-shadow:
     0 0 0 12px rgba(0, 77, 64, 0.035),
+    0 0 40px rgba(0, 77, 64, 0.08),
     0 20px 60px rgba(0, 77, 64, 0.12);
+
+  animation: heroCoreGlow 4s ease-in-out infinite;
 }
 
 .hero-core-inner {
@@ -692,27 +834,32 @@
 .hero-floating-card:hover {
   box-shadow:
     0 18px 45px rgba(23, 32, 30, 0.12);
+
+  transform: translateY(-3px);
 }
 
 .hero-card-top {
   top: 105px;
   left: 22px;
 
-  animation: floatingCardOne 4s ease-in-out infinite;
+  animation:
+    floatingCardOne 4s ease-in-out infinite;
 }
 
 .hero-card-bottom {
   right: 20px;
   bottom: 92px;
 
-  animation: floatingCardTwo 4.5s ease-in-out infinite;
+  animation:
+    floatingCardTwo 4.5s ease-in-out infinite;
 }
 
 .hero-card-grow {
   left: 42px;
   bottom: 68px;
 
-  animation: floatingCardThree 5s ease-in-out infinite;
+  animation:
+    floatingCardThree 5s ease-in-out infinite;
 }
 
 /* =========================================================
@@ -776,6 +923,7 @@
   z-index: 14;
 
   display: flex;
+
   flex-direction: column;
 
   gap: 4px;
@@ -887,7 +1035,8 @@
 .hero-capabilities {
   display: grid;
 
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns:
+    repeat(3, minmax(0, 1fr));
 
   border-top: 1px solid var(--color-border);
 }
@@ -896,6 +1045,7 @@
   position: relative;
 
   display: flex;
+
   align-items: center;
 
   gap: 14px;
@@ -999,11 +1149,121 @@
 }
 
 /* =========================================================
+   ORBIT KEYFRAMES
+========================================================= */
+
+/*
+   Important:
+   The translate keeps the orbit centered while the rotate
+   makes the complete circular system rotate.
+*/
+
+@keyframes heroOrbitLarge {
+  from {
+    transform: translate(-50%, -50%) rotate(0deg);
+  }
+
+  to {
+    transform: translate(-50%, -50%) rotate(360deg);
+  }
+}
+
+@keyframes heroOrbitSmall {
+  from {
+    transform: translate(-50%, -50%) rotate(360deg);
+  }
+
+  to {
+    transform: translate(-50%, -50%) rotate(0deg);
+  }
+}
+
+/* =========================================================
+   CORE GLOW
+========================================================= */
+
+@keyframes heroCoreGlow {
+  0%,
+  100% {
+    box-shadow:
+      0 0 0 12px rgba(0, 77, 64, 0.035),
+      0 0 30px rgba(0, 77, 64, 0.06),
+      0 20px 60px rgba(0, 77, 64, 0.12);
+  }
+
+  50% {
+    box-shadow:
+      0 0 0 16px rgba(0, 77, 64, 0.045),
+      0 0 48px rgba(0, 77, 64, 0.12),
+      0 20px 70px rgba(0, 77, 64, 0.15);
+  }
+}
+
+/* =========================================================
+   STATUS PULSE
+========================================================= */
+
+@keyframes heroStatusPulse {
+  0%,
+  100% {
+    opacity: 1;
+
+    box-shadow:
+      0 0 0 4px rgba(0, 77, 64, 0.08),
+      0 0 12px rgba(0, 77, 64, 0.45);
+  }
+
+  50% {
+    opacity: 0.65;
+
+    box-shadow:
+      0 0 0 6px rgba(0, 77, 64, 0.045),
+      0 0 20px rgba(0, 77, 64, 0.6);
+  }
+}
+
+/* =========================================================
+   FLOATING CARD ANIMATIONS
+========================================================= */
+
+@keyframes floatingCardOne {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+
+  50% {
+    transform: translate3d(0, -8px, 0);
+  }
+}
+
+@keyframes floatingCardTwo {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+
+  50% {
+    transform: translate3d(0, 7px, 0);
+  }
+}
+
+@keyframes floatingCardThree {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+
+  50% {
+    transform: translate3d(0, -6px, 0);
+  }
+}
+
+/* =========================================================
    LARGE TABLET / SMALL DESKTOP
 ========================================================= */
 
 @media (max-width: 1200px) {
-
   .hero-main {
     grid-template-columns:
       minmax(0, 1fr)
@@ -1049,7 +1309,6 @@
 ========================================================= */
 
 @media (max-width: 1024px) {
-
   .hero-container {
     padding-top: 24px;
   }
@@ -1085,19 +1344,28 @@
   }
 
   .hero-trust {
+    width: min(100%, 500px);
+
     margin-top: 30px;
   }
 
   .hero-trust-item {
-    min-width: 135px;
+    grid-template-columns:
+      44px
+      minmax(0, 1fr);
 
-    padding: 17px 18px;
+    padding: 16px 12px;
 
-    gap: 10px;
+    gap: 7px;
   }
 
   .hero-trust-item strong {
     font-size: 24px;
+  }
+
+  .hero-trust-item span,
+  .hero-trust-item small {
+    font-size: 14px;
   }
 
   .hero-visual,
@@ -1163,7 +1431,6 @@
 ========================================================= */
 
 @media (max-width: 900px) {
-
   .hero-main {
     grid-template-columns: 1fr;
 
@@ -1202,7 +1469,8 @@
   }
 
   .hero-capabilities {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns:
+      repeat(3, minmax(0, 1fr));
   }
 }
 
@@ -1211,7 +1479,6 @@
 ========================================================= */
 
 @media (max-width: 768px) {
-
   .hero-section {
     min-height: auto;
   }
@@ -1338,6 +1605,11 @@
   ------------------------------------------------------- */
 
   .hero-trust {
+    display: grid;
+
+    grid-template-columns:
+      repeat(3, minmax(0, 1fr));
+
     width: 100%;
     max-width: 100%;
 
@@ -1347,32 +1619,39 @@
   }
 
   .hero-trust-item {
-    flex: 1;
-
-    min-width: 0;
-
-    padding: 17px 8px;
+    display: flex;
 
     flex-direction: column;
 
     align-items: center;
     justify-content: center;
 
-    text-align: center;
+    min-width: 0;
 
-    gap: 6px;
+    padding: 15px 6px;
+
+    gap: 5px;
+
+    text-align: center;
   }
 
   .hero-trust-item strong {
     font-size: 22px;
+
+    line-height: 1;
   }
 
   .hero-trust-item div {
-    align-items: center;
+    display: flex;
 
-    gap: 3px;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
 
     min-width: 0;
+
+    gap: 3px;
   }
 
   .hero-trust-item span {
@@ -1380,21 +1659,21 @@
 
     line-height: 1.2;
 
-    letter-spacing: 0.03em;
+    letter-spacing: 0.02em;
+
+    white-space: normal;
   }
 
   .hero-trust-item small {
     font-size: 14px;
 
     line-height: 1.3;
+
+    white-space: normal;
   }
 
-  .hero-trust-divider {
-    width: 1px;
-
-    height: auto;
-
-    margin: 12px 0;
+  .hero-trust-item:not(:last-child) {
+    border-right: 1px solid var(--border);
   }
 
   /* -------------------------------------------------------
@@ -1404,11 +1683,13 @@
   .hero-visual {
     width: 100%;
 
-    min-height: clamp(350px, 72vw, 480px);
+    min-height:
+      clamp(350px, 72vw, 480px);
   }
 
   .hero-visual-frame {
-    min-height: clamp(350px, 72vw, 480px);
+    min-height:
+      clamp(350px, 72vw, 480px);
   }
 
   .hero-visual-frame::before {
@@ -1448,6 +1729,22 @@
     font-size: 14px;
 
     letter-spacing: 1.2px;
+  }
+
+  /* -------------------------------------------------------
+     ORBIT DOTS
+  ------------------------------------------------------- */
+
+  .hero-orbit-large::before,
+  .hero-orbit-large::after {
+    width: 7px;
+    height: 7px;
+  }
+
+  .hero-orbit-small::before,
+  .hero-orbit-small::after {
+    width: 6px;
+    height: 6px;
   }
 
   /* -------------------------------------------------------
@@ -1593,7 +1890,8 @@
   .hero-capabilities {
     width: 100%;
 
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns:
+      repeat(3, minmax(0, 1fr));
   }
 
   .hero-capability {
@@ -1669,7 +1967,6 @@
 ========================================================= */
 
 @media (max-width: 480px) {
-
   .hero-container {
     padding-top: 18px;
   }
@@ -1730,19 +2027,16 @@
   }
 
   .hero-trust-item {
-    padding: 15px 5px;
+    padding: 14px 4px;
+
+    gap: 5px;
   }
 
   .hero-trust-item strong {
     font-size: 20px;
   }
 
-  .hero-trust-item span {
-    font-size: 14px;
-
-    letter-spacing: 0;
-  }
-
+  .hero-trust-item span,
   .hero-trust-item small {
     font-size: 14px;
   }
@@ -1832,6 +2126,22 @@
 
   .hero-orbit-label-right {
     right: 4%;
+  }
+
+  /* -------------------------------------------------------
+     ORBIT DOTS
+  ------------------------------------------------------- */
+
+  .hero-orbit-large::before,
+  .hero-orbit-large::after {
+    width: 6px;
+    height: 6px;
+  }
+
+  .hero-orbit-small::before,
+  .hero-orbit-small::after {
+    width: 5px;
+    height: 5px;
   }
 
   /* -------------------------------------------------------
@@ -1947,7 +2257,6 @@
 ========================================================= */
 
 @media (max-width: 380px) {
-
   .hero-main {
     padding-top: 34px;
   }
@@ -2053,13 +2362,24 @@
 }
 
 /* =========================================================
+   FOCUS ACCESSIBILITY
+========================================================= */
+
+.hero-actions .btn:focus-visible,
+.hero-capability:focus-visible {
+  outline: 2px solid var(--color-bronze);
+  outline-offset: 3px;
+}
+
+/* =========================================================
    REDUCED MOTION
 ========================================================= */
 
 @media (prefers-reduced-motion: reduce) {
-
   .hero-orbit-large,
   .hero-orbit-small,
+  .hero-status-dot,
+  .hero-core,
   .hero-card-top,
   .hero-card-bottom,
   .hero-card-grow {
@@ -2070,5 +2390,28 @@
   .hero-capability,
   .hero-capability-arrow {
     transition: none;
+  }
+}
+
+/* =========================================================
+   TOUCH DEVICES
+========================================================= */
+
+@media (hover: none) {
+  .hero-floating-card:hover {
+    transform: none;
+
+    box-shadow:
+      0 14px 40px rgba(23, 32, 30, 0.08);
+  }
+
+  .hero-capability:hover {
+    background: transparent;
+  }
+
+  .hero-capability:hover .hero-capability-arrow {
+    color: var(--color-text-light);
+
+    transform: none;
   }
 }

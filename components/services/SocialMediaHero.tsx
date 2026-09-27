@@ -8,6 +8,7 @@ import {
   Sparkles,
 } from "lucide-react";
 import "./SocialMediaHero.css";
+import StartProjectButton from "../contact/StartProjectButton";
 
 export default function SocialMediaHero() {
   return (
@@ -70,18 +71,7 @@ export default function SocialMediaHero() {
             ================================================= */}
 
             <div className="social-media-hero-actions">
-
-              <Link
-                href="/contact?type=social-media"
-                className="btn btn-primary"
-              >
-                <span>Start a Project</span>
-                <ArrowUpRight />
-              </Link>
-
-
-             
-
+              <StartProjectButton className="btn btn-primary">Start a Project</StartProjectButton>
             </div>
 
 

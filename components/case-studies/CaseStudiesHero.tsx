@@ -91,7 +91,6 @@ export default function CaseStudiesHero() {
               </Link>
               <StartProjectButton className="case-studies-hero-secondary">
                 Start a Project
-                <ArrowUpRight size={17} />
               </StartProjectButton>
 
             </div>

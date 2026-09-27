@@ -130,7 +130,6 @@ export default function ContactServices() {
               <div className="contact-service-detail-icon">
                 <ActiveIcon size={25} />
               </div>
-
               <span>
                 SERVICE / {active.number}
               </span>
@@ -171,21 +170,7 @@ export default function ContactServices() {
           </div>
         </div>
 
-        {/* Bottom Statement */}
-        <div className="contact-services-bottom">
-          <span>NOT SURE WHAT YOU NEED?</span>
-
-          <p>
-            That's completely fine. Tell us about your business and what
-            you're trying to achieve. We'll help you identify the right
-            starting point.
-          </p>
-
-          <Link href="#project-enquiry">
-            Tell Us About Your Project
-            <ArrowRight size={16} />
-          </Link>
-        </div>
+     
       </div>
     </section>
   );

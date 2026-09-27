@@ -8,7 +8,7 @@ import {
 } from "lucide-react";
 
 import "./SEOHero.css";
-
+import StartProjectButton from "../contact/StartProjectButton";
 const seoCapabilities = [
   {
     icon: Search,
@@ -106,14 +106,10 @@ export default function SEOHero() {
                 <ArrowUpRight />
               </Link>
 
-
-              <Link
-                href="/contact?type=seo"
-                className="seo-hero-secondary"
-              >
+              <StartProjectButton className="seo-hero-secondary">
                 Talk About Your SEO
-                <ArrowUpRight />
-              </Link>
+
+              </StartProjectButton>
 
             </div>
 

@@ -12,6 +12,7 @@ import {
 } from "lucide-react";
 
 import "./AboutHero.css";
+import StartProjectButton from "../contact/StartProjectButton";
 
 const principles = [
   {
@@ -115,14 +116,8 @@ export default function AboutHero() {
             {/* CTA */}
 
             <div className="about-hero-actions">
-
-              <Link
-                href="/contact"
-                className="about-hero-primary"
-              >
-                Start a Project
-                <ArrowRight size={17} />
-              </Link>
+             <StartProjectButton className="about-hero-primary">Start a Project</StartProjectButton>
+              
 
               <Link
                 href="/services/social-media-management"

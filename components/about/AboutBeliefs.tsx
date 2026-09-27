@@ -125,18 +125,7 @@ export default function AboutBeliefs() {
                 </div>
 
 
-                <div className="about-belief-bottom">
-
-                  <span>
-                    GROWQWIQ / {belief.number}
-                  </span>
-
-                  <ArrowUpRight
-                    size={17}
-                    className="about-belief-arrow"
-                  />
-
-                </div>
+              
 
               </article>
             );

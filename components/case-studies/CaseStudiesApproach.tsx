@@ -6,7 +6,6 @@ import {
   PenTool,
   Code2,
   TrendingUp,
-  ArrowRight,
 } from "lucide-react";
 
 import "./CaseStudiesApproach.css";
@@ -15,40 +14,35 @@ const steps = [
   {
     number: "01",
     title: "DISCOVER",
-    description:
-      "We understand the business, audience, goals and the problem that needs to be solved.",
+    subtitle: "Understand the business, audience, goals and the problem.",
     icon: Search,
     accent: "green",
   },
   {
     number: "02",
     title: "UNDERSTAND",
-    description:
-      "We identify what needs to change, what already works and where the biggest opportunities are.",
+    subtitle: "Identify what needs to change and where the opportunity is.",
     icon: Lightbulb,
     accent: "bronze",
   },
   {
     number: "03",
     title: "DESIGN",
-    description:
-      "We create the structure, visual direction and experience around the actual business requirement.",
+    subtitle: "Create the structure, visual direction and experience.",
     icon: PenTool,
     accent: "green",
   },
   {
     number: "04",
     title: "BUILD",
-    description:
-      "We develop, integrate, test and refine the solution before it goes live.",
+    subtitle: "Develop, integrate, test and refine the solution.",
     icon: Code2,
     accent: "bronze",
   },
   {
     number: "05",
     title: "IMPROVE",
-    description:
-      "We maintain, optimize and improve the digital experience as the business continues to evolve.",
+    subtitle: "Maintain, optimize and evolve the digital experience.",
     icon: TrendingUp,
     accent: "green",
   },
@@ -57,7 +51,6 @@ const steps = [
 export default function CaseStudiesApproach() {
   return (
     <section className="case-studies-approach">
-
       <div className="container case-studies-approach-container">
 
         {/* =========================================
@@ -83,9 +76,7 @@ export default function CaseStudiesApproach() {
 
           <div className="case-studies-approach-intro">
 
-            <span>
-              03 / 05
-            </span>
+            <span>03 / 05</span>
 
             <p>
               We don't jump straight into building. We first understand
@@ -98,12 +89,15 @@ export default function CaseStudiesApproach() {
 
 
         {/* =========================================
-            PROCESS LINE
+            VISUAL PROCESS
         ========================================= */}
 
         <div className="case-studies-process">
 
-          <div className="case-studies-process-line" />
+          <div
+            className="case-studies-process-line"
+            aria-hidden="true"
+          />
 
           {steps.map((step, index) => {
 
@@ -115,6 +109,8 @@ export default function CaseStudiesApproach() {
                 className={`case-studies-process-step process-${step.accent}`}
               >
 
+                {/* Number + Icon */}
+
                 <div className="case-studies-process-top">
 
                   <span className="case-studies-process-number">
@@ -122,19 +118,32 @@ export default function CaseStudiesApproach() {
                   </span>
 
                   <div className="case-studies-process-icon">
-                    <Icon size={18} />
+                    <Icon size={25} strokeWidth={1.6} />
                   </div>
 
                 </div>
 
-                <strong>
+
+                {/* Heading */}
+
+                <h3>
                   {step.title}
-                </strong>
+                </h3>
+
+
+                {/* Subheading */}
+
+                <p>
+                  {step.subtitle}
+                </p>
+
+
+                {/* Connector */}
 
                 {index < steps.length - 1 && (
-                  <ArrowRight
-                    className="case-studies-process-arrow"
-                    size={17}
+                  <span
+                    className="case-studies-process-connector"
+                    aria-hidden="true"
                   />
                 )}
 
@@ -145,79 +154,7 @@ export default function CaseStudiesApproach() {
 
         </div>
 
-
-        {/* =========================================
-            DETAILS
-        ========================================= */}
-
-        <div className="case-studies-approach-details">
-
-          {steps.map((step) => {
-
-            const Icon = step.icon;
-
-            return (
-              <article
-                key={step.number}
-                className="case-studies-approach-detail"
-              >
-
-                <div className="case-studies-detail-top">
-
-                  <span>
-                    {step.number}
-                  </span>
-
-                  <div>
-                    <Icon size={17} />
-                  </div>
-
-                </div>
-
-                <h3>
-                  {step.title}
-                </h3>
-
-                <p>
-                  {step.description}
-                </p>
-
-              </article>
-            );
-
-          })}
-
-        </div>
-
-
-        {/* =========================================
-            BOTTOM STATEMENT
-        ========================================= */}
-
-        <div className="case-studies-approach-footer">
-
-          <div className="case-studies-approach-footer-line" />
-
-          <div>
-
-            <span>
-              THE PRINCIPLE
-            </span>
-
-            <p>
-              The technology changes from project to project.
-              <strong>
-                {" "}
-                The way we think about the problem stays consistent.
-              </strong>
-            </p>
-
-          </div>
-
-        </div>
-
       </div>
-
     </section>
   );
 }

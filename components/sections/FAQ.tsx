@@ -95,10 +95,6 @@ export default function FAQ() {
               starting a project with Growqwiq.
             </p>
 
-            <div className="faq-meta">
-              <span>COMMON QUESTIONS</span>
-              <span>08 ITEMS</span>
-            </div>
 
           </div>
 

@@ -139,9 +139,7 @@ export default function Hero() {
               <div className="hero-orbit hero-orbit-small" />
 
             
-              <div className="hero-orbit-label hero-orbit-label-right">
-                STRATEGY
-              </div>
+          
 
               <div className="hero-orbit-label hero-orbit-label-bottom">
                 GROWTH
@@ -163,15 +161,6 @@ export default function Hero() {
 
                 </div>
               </div>
-
-              {/* Floating Cards */}
-
-         
-
-              
-
-           
-
 
 
               {/* Decorative Lines */}

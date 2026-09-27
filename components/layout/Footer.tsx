@@ -61,63 +61,53 @@ export default function Footer() {
                 business needs next.
               </p>
 
-              <Link
-                href="/contact"
-                className="footer-cta-button"
-              >
-                <span>Start a Project</span>
-
-                <span className="footer-arrow-circle">
-                  <svg
-                    viewBox="0 0 24 24"
-                    aria-hidden="true"
-                  >
-                    <path
-                      d="M5 19L19 5"
-                      fill="none"
-                      stroke="currentColor"
-                      strokeWidth="1.8"
-                      strokeLinecap="round"
-                    />
-
-                    <path
-                      d="M8 5h11v11"
-                      fill="none"
-                      stroke="currentColor"
-                      strokeWidth="1.8"
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                    />
-                  </svg>
-                </span>
-              </Link>
+         
 
             </div>
 
 
-            {/* RIGHT VISUAL */}
             <div className="footer-visual">
 
+              {/* Background grid */}
               <div className="footer-grid-pattern"></div>
 
-              <div className="footer-circle footer-circle-1"></div>
-              <div className="footer-circle footer-circle-2"></div>
-              <div className="footer-circle footer-circle-3"></div>
+              {/* Ambient glow */}
+              <div className="footer-planet-glow footer-planet-glow-1"></div>
+              <div className="footer-planet-glow footer-planet-glow-2"></div>
 
-              <div className="footer-center">
+              {/* Orbit system */}
+              <div className="footer-orbit footer-orbit-1">
+                <span className="footer-orbit-dot footer-orbit-dot-1"></span>
+              </div>
 
-                <Image
-                  src="/circular-logo.png"
-                  alt="Growqwiq"
-                  width={120}
-                  height={120}
-                  className="footer-center-logo"
-                />
+              <div className="footer-orbit footer-orbit-2">
+                <span className="footer-orbit-dot footer-orbit-dot-2"></span>
+              </div>
 
+              <div className="footer-orbit footer-orbit-3">
+                <span className="footer-orbit-dot footer-orbit-dot-3"></span>
+              </div>
 
+              {/* Planet */}
+              <div className="footer-planet">
+
+                <div className="footer-planet-surface"></div>
+
+                <div className="footer-planet-highlight"></div>
+
+                <div className="footer-planet-logo">
+                  <Image
+                    src="/circular-logo.png"
+                    alt="Growqwiq"
+                    width={120}
+                    height={120}
+                    className="footer-center-logo"
+                  />
+                </div>
 
               </div>
 
+              {/* Floating brand labels */}
               <div className="footer-floating-label footer-label-build">
                 BUILD
               </div>
@@ -369,48 +359,6 @@ export default function Footer() {
             </div>
 
           </div>
-
-
-          {/* =================================================
-              CONTACT STRIP
-          ================================================= */}
-
-          <div className="footer-contact-strip">
-
-            <div className="footer-contact-box">
-
-              <span>EMAIL</span>
-
-              <a href="mailto:growqwiq10926@gmail.com">
-                growqwiq10926@gmail.com
-              </a>
-
-            </div>
-
-
-            <div className="footer-contact-box">
-
-              <span>WHAT WE DO</span>
-
-              <p>
-                Websites · SEO · Social Media
-              </p>
-
-            </div>
-
-
-            <div className="footer-contact-box">
-
-              <span>APPROACH</span>
-
-              <p>
-                BUILD · REACH · GROW
-              </p>
-
-            </div>
-
-          </div>
-
 
           {/* =================================================
               BOTTOM BAR

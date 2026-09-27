@@ -1,13 +1,15 @@
 /* =========================================================
    GROWQWIQ FOOTER
-   RESPONSIVE + COMPACT
+   Premium Glowing Planet / Orbit System
 ========================================================= */
 
 .site-footer {
   position: relative;
   width: 100%;
   overflow: hidden;
+  background: var(--color-white);
 }
+
 
 /* =========================================================
    COMMON CONTAINER
@@ -18,6 +20,7 @@
   margin-inline: auto;
 }
 
+
 /* =========================================================
    FOOTER CTA
 ========================================================= */
@@ -26,23 +29,29 @@
   position: relative;
   width: 100%;
   overflow: hidden;
+  isolation: isolate;
 
-  background: var(--color-primary-dark);
+  background:
+    radial-gradient(
+      circle at 75% 50%,
+      rgba(0, 77, 64, 0.42),
+      transparent 34%
+    ),
+    var(--color-primary-dark);
 
-  padding: 72px 0;
+  padding: clamp(10px, 6vw, 5px) 0;
 }
 
 .footer-cta-grid {
   display: grid;
-
   grid-template-columns:
     minmax(0, 1.05fr)
     minmax(320px, 0.95fr);
 
-  gap: clamp(40px, 6vw, 72px);
-
+  gap: clamp(40px, 6vw, 80px);
   align-items: center;
 }
+
 
 /* =========================================================
    CTA CONTENT
@@ -50,23 +59,21 @@
 
 .footer-cta-content {
   position: relative;
-  z-index: 5;
-
+  z-index: 10;
   max-width: 720px;
 }
 
 .footer-section-label {
   display: flex;
   align-items: center;
-
   gap: 12px;
 
   margin-bottom: 22px;
 
-  font-family: var(--font-geist-mono), monospace;
+  font-family: var(--font-manrope), sans-serif;
   font-size: 14px;
-  font-weight: 700;
-
+  font-weight: 800;
+  line-height: 1.4;
   letter-spacing: 0.12em;
 
   color: var(--color-bronze);
@@ -86,13 +93,10 @@
 .footer-cta-content h2 {
   margin: 0;
 
-  font-family: var(--font-geist-mono), monospace;
-
-  font-size: clamp(48px, 6vw, 78px);
+  font-family: var(--font-manrope), sans-serif;
+  font-size: clamp(46px, 6vw, 78px);
   line-height: 0.98;
-
   letter-spacing: -0.055em;
-
   font-weight: 800;
 
   color: var(--color-white);
@@ -108,13 +112,13 @@
 
   margin: 24px 0 28px;
 
-  font-family: var(--font-geist-mono), monospace;
-
+  font-family: var(--font-manrope), sans-serif;
   font-size: 16px;
   line-height: 1.7;
 
   color: rgba(255, 255, 255, 0.68);
 }
+
 
 /* =========================================================
    CTA BUTTON
@@ -123,19 +127,20 @@
 .footer-cta-button {
   display: inline-flex;
   align-items: center;
-
   gap: 13px;
 
   color: var(--color-white);
 
   text-decoration: none;
 
-  font-family: var(--font-geist-mono), monospace;
-
+  font-family: var(--font-manrope), sans-serif;
   font-size: 14px;
-  font-weight: 700;
+  font-weight: 800;
+  line-height: 1.4;
 
-  transition: gap 0.3s ease;
+  transition:
+    gap 0.3s ease,
+    color 0.3s ease;
 }
 
 .footer-cta-button:hover {
@@ -166,32 +171,44 @@
 .footer-arrow-circle svg {
   width: 19px;
   height: 19px;
+
+  display: block;
 }
 
 .footer-cta-button:hover .footer-arrow-circle {
   background: var(--color-white);
   color: var(--color-primary);
-
   transform: rotate(45deg);
 }
 
+
 /* =========================================================
-   FOOTER VISUAL
+   FOOTER PLANET VISUAL
 ========================================================= */
 
 .footer-visual {
   position: relative;
 
-  min-height: 430px;
+  min-height: 400px;
 
   display: flex;
   align-items: center;
   justify-content: center;
+
+  overflow: hidden;
+  isolation: isolate;
 }
+
+
+/* =========================================================
+   GRID BACKGROUND
+========================================================= */
 
 .footer-grid-pattern {
   position: absolute;
   inset: 0;
+
+  z-index: -10;
 
   opacity: 0.13;
 
@@ -206,117 +223,447 @@
       transparent 1px
     );
 
-  background-size: 45px 45px;
+  background-size: 42px 42px;
+
+  -webkit-mask-image:
+    radial-gradient(
+      circle at center,
+      black 8%,
+      rgba(0, 0, 0, 0.72) 42%,
+      transparent 76%
+    );
 
   mask-image:
     radial-gradient(
-      circle,
-      black 20%,
-      transparent 72%
+      circle at center,
+      black 8%,
+      rgba(0, 0, 0, 0.72) 42%,
+      transparent 76%
     );
 }
 
+
 /* =========================================================
-   FOOTER CIRCLES
+   AMBIENT GLOW
 ========================================================= */
 
-.footer-circle {
+.footer-planet-glow {
   position: absolute;
+
+  left: 50%;
+  top: 50%;
 
   border-radius: 50%;
 
-  border: 1px solid rgba(255, 255, 255, 0.12);
-
   pointer-events: none;
+
+  transform: translate(-50%, -50%);
 }
 
-.footer-circle-1 {
-  width: 430px;
-  height: 430px;
+.footer-planet-glow-1 {
+  width: 350px;
+  height: 350px;
 
-  animation: footerRotate 25s linear infinite;
+  background:
+    radial-gradient(
+      circle,
+      rgba(176, 122, 36, 0.24) 0%,
+      rgba(176, 122, 36, 0.13) 32%,
+      rgba(176, 122, 36, 0.05) 55%,
+      transparent 74%
+    );
+
+  filter: blur(20px);
+
+  animation:
+    footerPlanetPulse 5s ease-in-out infinite;
 }
 
-.footer-circle-2 {
-  width: 320px;
-  height: 320px;
+.footer-planet-glow-2 {
+  width: 245px;
+  height: 245px;
 
-  border-color: rgba(176, 122, 36, 0.42);
+  background:
+    radial-gradient(
+      circle,
+      rgba(0, 77, 64, 0.72) 0%,
+      rgba(0, 77, 64, 0.34) 42%,
+      transparent 74%
+    );
 
-  transform: rotate(35deg);
+  filter: blur(24px);
+
+  animation:
+    footerPlanetPulseReverse 4s ease-in-out infinite;
 }
 
-.footer-circle-3 {
-  width: 215px;
-  height: 215px;
-
-  border-color: rgba(255, 255, 255, 0.2);
-
-  transform: rotate(-25deg);
-}
-
-@keyframes footerRotate {
-  from {
-    transform: rotate(0deg);
-  }
-
-  to {
-    transform: rotate(360deg);
-  }
-}
 
 /* =========================================================
-   CENTER
+   PLANET
 ========================================================= */
 
-.footer-center {
+.footer-planet {
   position: relative;
-  z-index: 5;
 
-  width: 145px;
-  height: 145px;
+  z-index: 10;
+
+  width: 170px;
+  height: 170px;
 
   display: flex;
-  flex-direction: column;
-
   align-items: center;
   justify-content: center;
 
   border-radius: 50%;
 
-  background: var(--color-white);
-  color: var(--color-primary);
+  background:
+    radial-gradient(
+      circle at 28% 23%,
+      rgba(255, 255, 255, 0.34) 0%,
+      rgba(255, 255, 255, 0.08) 17%,
+      transparent 38%
+    ),
+    radial-gradient(
+      circle at 52% 58%,
+      #00665a 0%,
+      #004d40 43%,
+      #002a24 77%,
+      #001b17 100%
+    );
+
+  border: 1px solid rgba(255, 255, 255, 0.24);
 
   box-shadow:
-    0 0 0 14px rgba(176, 122, 36, 0.08),
-    0 0 70px rgba(176, 122, 36, 0.18);
+    inset -26px -22px 42px rgba(0, 0, 0, 0.4),
+    inset 18px 15px 30px rgba(255, 255, 255, 0.08),
+    0 0 0 1px rgba(176, 122, 36, 0.22),
+    0 0 35px rgba(176, 122, 36, 0.3),
+    0 0 85px rgba(0, 77, 64, 0.68);
+
+  overflow: hidden;
+
+  animation:
+    footerPlanetFloat 6s ease-in-out infinite;
+}
+
+
+/* =========================================================
+   PLANET SURFACE
+========================================================= */
+
+.footer-planet-surface {
+  position: absolute;
+
+  inset: -5%;
+
+  border-radius: 50%;
+
+  background:
+    radial-gradient(
+      ellipse at 28% 34%,
+      rgba(176, 122, 36, 0.22),
+      transparent 32%
+    ),
+    radial-gradient(
+      ellipse at 70% 65%,
+      rgba(255, 255, 255, 0.08),
+      transparent 30%
+    ),
+    radial-gradient(
+      ellipse at 45% 75%,
+      rgba(0, 0, 0, 0.2),
+      transparent 40%
+    );
+
+  opacity: 0.82;
+
+  animation:
+    footerPlanetSurface 14s linear infinite;
+}
+
+
+/* =========================================================
+   PLANET HIGHLIGHT
+========================================================= */
+
+.footer-planet-highlight {
+  position: absolute;
+
+  width: 72px;
+  height: 72px;
+
+  top: 15px;
+  left: 23px;
+
+  border-radius: 50%;
+
+  background:
+    radial-gradient(
+      circle,
+      rgba(255, 255, 255, 0.3),
+      rgba(255, 255, 255, 0.06) 45%,
+      transparent 72%
+    );
+
+  filter: blur(3px);
+
+  pointer-events: none;
+}
+
+
+/* =========================================================
+   LOGO INSIDE PLANET
+========================================================= */
+
+.footer-planet-logo {
+  position: relative;
+
+  z-index: 5;
+
+  width: 108px;
+  height: 108px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background: rgba(255, 255, 255, 0.96);
+
+  box-shadow:
+    0 0 0 7px rgba(255, 255, 255, 0.06),
+    0 0 35px rgba(176, 122, 36, 0.24);
 }
 
 .footer-center-logo {
-  font-family: var(--font-geist-mono), monospace;
+  display: block;
 
-  font-size: 42px;
-  line-height: 1;
+  width: 82px;
+  height: 82px;
 
-  font-weight: 800;
-
-  letter-spacing: -0.08em;
+  object-fit: contain;
 }
 
-.footer-center-text {
-  margin-top: 8px;
 
-  text-align: center;
+/* =========================================================
+   ORBIT SYSTEM
+========================================================= */
 
-  font-family: var(--font-geist-mono), monospace;
+.footer-orbit {
+  position: absolute;
 
-  font-size: 14px;
-  line-height: 1.35;
+  left: 50%;
+  top: 50%;
 
-  font-weight: 700;
+  border-radius: 50%;
 
-  letter-spacing: 0.08em;
+  pointer-events: none;
+
+  transform-style: preserve-3d;
+
+  transform-origin: center center;
 }
+
+
+/* =========================================================
+   INNER ORBIT
+========================================================= */
+
+.footer-orbit-1 {
+  width: 230px;
+  height: 105px;
+
+  border: 1px solid rgba(176, 122, 36, 0.58);
+
+  transform:
+    translate(-50%, -50%)
+    rotate(-18deg);
+
+  animation:
+    footerOrbitOne 9s linear infinite;
+}
+
+
+/* =========================================================
+   MIDDLE ORBIT
+========================================================= */
+
+.footer-orbit-2 {
+  width: 310px;
+  height: 145px;
+
+  border: 1px solid rgba(255, 255, 255, 0.18);
+
+  transform:
+    translate(-50%, -50%)
+    rotate(30deg);
+
+  animation:
+    footerOrbitTwo 13s linear infinite;
+}
+
+
+/* =========================================================
+   OUTER ORBIT
+========================================================= */
+
+.footer-orbit-3 {
+  width: 395px;
+  height: 190px;
+
+  border: 1px solid rgba(176, 122, 36, 0.26);
+
+  transform:
+    translate(-50%, -50%)
+    rotate(-35deg);
+
+  animation:
+    footerOrbitThree 18s linear infinite;
+}
+
+
+/* =========================================================
+   ORBIT DOTS
+========================================================= */
+
+.footer-orbit-dot {
+  position: absolute;
+
+  top: 50%;
+  right: -5px;
+
+  width: 9px;
+  height: 9px;
+
+  border-radius: 50%;
+
+  transform: translateY(-50%);
+
+  background: var(--color-bronze);
+
+  box-shadow:
+    0 0 8px rgba(176, 122, 36, 0.95),
+    0 0 18px rgba(176, 122, 36, 0.68),
+    0 0 30px rgba(176, 122, 36, 0.38);
+}
+
+.footer-orbit-dot-2 {
+  width: 7px;
+  height: 7px;
+
+  background: var(--color-white);
+
+  box-shadow:
+    0 0 8px rgba(255, 255, 255, 0.9),
+    0 0 18px rgba(255, 255, 255, 0.5);
+}
+
+.footer-orbit-dot-3 {
+  width: 6px;
+  height: 6px;
+
+  background: var(--color-bronze);
+
+  box-shadow:
+    0 0 8px rgba(176, 122, 36, 0.95),
+    0 0 20px rgba(176, 122, 36, 0.5);
+}
+
+
+/* =========================================================
+   PLANET ANIMATIONS
+========================================================= */
+
+@keyframes footerPlanetFloat {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@keyframes footerPlanetPulse {
+  0%,
+  100% {
+    opacity: 0.62;
+    transform: translate(-50%, -50%) scale(0.96);
+  }
+
+  50% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1.06);
+  }
+}
+
+@keyframes footerPlanetPulseReverse {
+  0%,
+  100% {
+    opacity: 0.55;
+    transform: translate(-50%, -50%) scale(1.04);
+  }
+
+  50% {
+    opacity: 0.95;
+    transform: translate(-50%, -50%) scale(0.94);
+  }
+}
+
+@keyframes footerPlanetSurface {
+  from {
+    transform: rotate(0deg) scale(1.06);
+  }
+
+  to {
+    transform: rotate(360deg) scale(1.06);
+  }
+}
+
+@keyframes footerOrbitOne {
+  from {
+    transform:
+      translate(-50%, -50%)
+      rotate(-18deg);
+  }
+
+  to {
+    transform:
+      translate(-50%, -50%)
+      rotate(342deg);
+  }
+}
+
+@keyframes footerOrbitTwo {
+  from {
+    transform:
+      translate(-50%, -50%)
+      rotate(30deg);
+  }
+
+  to {
+    transform:
+      translate(-50%, -50%)
+      rotate(390deg);
+  }
+}
+
+@keyframes footerOrbitThree {
+  from {
+    transform:
+      translate(-50%, -50%)
+      rotate(-35deg);
+  }
+
+  to {
+    transform:
+      translate(-50%, -50%)
+      rotate(325deg);
+  }
+}
+
 
 /* =========================================================
    FLOATING LABELS
@@ -324,42 +671,56 @@
 
 .footer-floating-label {
   position: absolute;
-  z-index: 7;
+
+  z-index: 20;
 
   padding: 10px 14px;
 
   border: 1px solid rgba(255, 255, 255, 0.18);
 
-  background: rgba(0, 77, 64, 0.75);
+  background:
+    linear-gradient(
+      135deg,
+      rgba(0, 77, 64, 0.9),
+      rgba(0, 42, 36, 0.74)
+    );
 
-  backdrop-filter: blur(8px);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
 
-  font-family: var(--font-geist-mono), monospace;
-
+  font-family: var(--font-manrope), sans-serif;
   font-size: 14px;
-  font-weight: 700;
+  font-weight: 800;
+  line-height: 1.2;
 
   letter-spacing: 0.08em;
 
   color: var(--color-white);
+
+  box-shadow:
+    0 8px 30px rgba(0, 0, 0, 0.18),
+    0 0 20px rgba(176, 122, 36, 0.08);
 }
 
 .footer-label-build {
-  top: 45px;
-  left: 15px;
+  top: 38px;
+  left: 10px;
 }
 
 .footer-label-reach {
-  top: 115px;
+  top: 90px;
   right: 0;
 
   color: var(--color-bronze);
+
+  border-color: rgba(176, 122, 36, 0.35);
 }
 
 .footer-label-grow {
-  right: 40px;
-  bottom: 45px;
+  right: 28px;
+  bottom: 35px;
 }
+
 
 /* =========================================================
    MAIN FOOTER
@@ -371,13 +732,13 @@
   padding: 64px 0 20px;
 }
 
+
 /* =========================================================
    BRAND ROW
 ========================================================= */
 
 .footer-brand-row {
   display: flex;
-
   align-items: flex-end;
   justify-content: space-between;
 
@@ -395,6 +756,8 @@
 .footer-logo {
   display: inline-flex;
   align-items: center;
+
+  margin-bottom: 8px;
 }
 
 .footer-logo img {
@@ -409,8 +772,7 @@
 .footer-brand p {
   margin: 0;
 
-  font-family: var(--font-geist-mono), monospace;
-
+  font-family: var(--font-manrope), sans-serif;
   font-size: 15px;
   line-height: 1.65;
 
@@ -418,13 +780,12 @@
 }
 
 .footer-brand-tagline {
-  font-family: var(--font-geist-mono), monospace;
+  font-family: var(--font-manrope), sans-serif;
 
   font-size: 30px;
   line-height: 1;
 
   font-weight: 800;
-
   letter-spacing: -0.04em;
 
   color: var(--color-primary);
@@ -433,6 +794,7 @@
 .footer-brand-tagline span {
   color: var(--color-bronze);
 }
+
 
 /* =========================================================
    LINKS GRID
@@ -449,13 +811,17 @@
   padding: 48px 0;
 }
 
+.footer-column {
+  min-width: 0;
+}
+
 .footer-column-heading {
   margin: 0 0 18px;
 
-  font-family: var(--font-geist-mono), monospace;
-
+  font-family: var(--font-manrope), sans-serif;
   font-size: 14px;
-  font-weight: 700;
+  font-weight: 800;
+  line-height: 1.4;
 
   letter-spacing: 0.1em;
 
@@ -469,13 +835,13 @@
   gap: 11px;
 }
 
+
 /* =========================================================
    FOOTER LINKS
 ========================================================= */
 
 .footer-link {
   display: flex;
-
   align-items: center;
   justify-content: space-between;
 
@@ -486,8 +852,7 @@
 
   padding-bottom: 3px;
 
-  font-family: var(--font-geist-mono), monospace;
-
+  font-family: var(--font-manrope), sans-serif;
   font-size: 14px;
   line-height: 1.5;
 
@@ -517,15 +882,14 @@
 
 .footer-link:hover {
   padding-left: 5px;
-
   color: var(--color-primary);
 }
 
 .footer-link:hover svg {
   opacity: 1;
-
   transform: translate(0, 0);
 }
+
 
 /* =========================================================
    CONTACT
@@ -534,20 +898,21 @@
 .footer-email {
   display: inline-block;
 
+  max-width: 100%;
+
   margin-bottom: 16px;
 
-  font-family: var(--font-geist-mono), monospace;
-
+  font-family: var(--font-manrope), sans-serif;
   font-size: 15px;
   line-height: 1.5;
-
-  font-weight: 600;
+  font-weight: 700;
 
   color: var(--color-text-primary);
 
   text-decoration: none;
 
   word-break: break-word;
+  overflow-wrap: anywhere;
 
   transition: color 0.3s ease;
 }
@@ -558,19 +923,19 @@
 
 .footer-contact-link {
   display: flex;
-
   align-items: center;
 
   gap: 8px;
 
-  font-family: var(--font-geist-mono), monospace;
-
+  font-family: var(--font-manrope), sans-serif;
   font-size: 14px;
   line-height: 1.5;
 
   color: var(--color-primary);
 
   text-decoration: none;
+
+  transition: color 0.3s ease;
 }
 
 .footer-contact-link:hover {
@@ -584,8 +949,10 @@
   flex: 0 0 auto;
 }
 
+
 /* =========================================================
    CONTACT STRIP
+   Kept for compatibility if used elsewhere
 ========================================================= */
 
 .footer-contact-strip {
@@ -605,7 +972,6 @@
 
   display: flex;
   flex-direction: column;
-
   justify-content: center;
 
   gap: 7px;
@@ -618,10 +984,11 @@
 }
 
 .footer-contact-box > span {
-  font-family: var(--font-geist-mono), monospace;
+  font-family: var(--font-manrope), sans-serif;
 
   font-size: 14px;
-  font-weight: 700;
+  font-weight: 800;
+  line-height: 1.4;
 
   letter-spacing: 0.08em;
 
@@ -632,11 +999,10 @@
 .footer-contact-box p {
   margin: 0;
 
-  font-family: var(--font-geist-mono), monospace;
+  font-family: var(--font-manrope), sans-serif;
 
   font-size: 14px;
   line-height: 1.5;
-
   font-weight: 600;
 
   color: var(--color-text-primary);
@@ -650,8 +1016,9 @@
   color: var(--color-bronze);
 }
 
+
 /* =========================================================
-   BOTTOM
+   BOTTOM BAR
 ========================================================= */
 
 .footer-bottom {
@@ -670,14 +1037,14 @@
 }
 
 .footer-copyright {
-  font-family: var(--font-geist-mono), monospace;
+  font-family: var(--font-manrope), sans-serif;
 
   font-size: 14px;
-
   line-height: 1.5;
 
   color: var(--color-text-muted);
 }
+
 
 /* =========================================================
    SOCIALS
@@ -685,7 +1052,6 @@
 
 .footer-socials {
   display: flex;
-
   align-items: center;
   justify-content: center;
 
@@ -697,14 +1063,12 @@
   height: 40px;
 
   display: flex;
-
   align-items: center;
   justify-content: center;
 
   flex: 0 0 auto;
 
   border: 1px solid var(--color-border);
-
   border-radius: 50%;
 
   color: var(--color-primary);
@@ -727,13 +1091,13 @@
 
 .footer-social:hover {
   background: var(--color-primary);
-
   border-color: var(--color-primary);
 
   color: var(--color-white);
 
   transform: translateY(-3px);
 }
+
 
 /* =========================================================
    LEGAL
@@ -749,10 +1113,9 @@
 }
 
 .footer-legal a {
-  font-family: var(--font-geist-mono), monospace;
+  font-family: var(--font-manrope), sans-serif;
 
   font-size: 14px;
-
   line-height: 1.5;
 
   color: var(--color-text-muted);
@@ -766,47 +1129,137 @@
   color: var(--color-primary);
 }
 
+
 /* =========================================================
-   TABLET
+   FOCUS STATES
+========================================================= */
+
+.footer-cta-button:focus-visible,
+.footer-link:focus-visible,
+.footer-email:focus-visible,
+.footer-contact-link:focus-visible,
+.footer-social:focus-visible,
+.footer-legal a:focus-visible,
+.footer-logo:focus-visible {
+  outline: 2px solid var(--color-bronze);
+  outline-offset: 4px;
+}
+
+
+/* =========================================================
+   LARGE TABLET
 ========================================================= */
 
 @media (max-width: 1100px) {
 
+  .footer-container {
+    width: min(calc(100% - 40px), var(--container-width));
+  }
+
   .footer-cta {
-    padding: 64px 0;
+    padding: 20px 0;
   }
 
   .footer-cta-grid {
     grid-template-columns:
       minmax(0, 1fr)
-      minmax(280px, 0.8fr);
+      minmax(280px, 0.82fr);
 
-    gap: 40px;
+    gap: 42px;
   }
 
   .footer-visual {
-    min-height: 390px;
+    min-height: 410px;
   }
 
-  .footer-circle-1 {
-    width: 370px;
-    height: 370px;
+  .footer-planet {
+    width: 155px;
+    height: 155px;
   }
 
-  .footer-circle-2 {
-    width: 285px;
-    height: 285px;
+  .footer-planet-logo {
+    width: 98px;
+    height: 98px;
   }
 
-  .footer-circle-3 {
-    width: 195px;
-    height: 195px;
+  .footer-center-logo {
+    width: 74px;
+    height: 74px;
+  }
+
+  .footer-orbit-1 {
+    width: 210px;
+    height: 98px;
+  }
+
+  .footer-orbit-2 {
+    width: 280px;
+    height: 132px;
+  }
+
+  .footer-orbit-3 {
+    width: 350px;
+    height: 170px;
   }
 
   .footer-links-grid {
     gap: 28px;
   }
 }
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 900px) {
+
+  .footer-cta-grid {
+    grid-template-columns: 1fr;
+
+    gap: 48px;
+  }
+
+  .footer-cta-content {
+    max-width: 760px;
+  }
+
+  .footer-visual {
+    width: 100%;
+    min-height: 410px;
+  }
+
+  .footer-brand-row {
+    align-items: flex-start;
+  }
+
+  .footer-links-grid {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+
+    column-gap: 28px;
+    row-gap: 34px;
+  }
+
+  .footer-bottom {
+    grid-template-columns:
+      1fr
+      auto;
+  }
+
+  .footer-socials {
+    justify-content: flex-end;
+  }
+
+  .footer-legal {
+    grid-column: 1 / -1;
+
+    justify-content: flex-start;
+
+    padding-bottom: 18px;
+  }
+}
+
 
 /* =========================================================
    TABLET / MOBILE
@@ -818,20 +1271,21 @@
     width: min(calc(100% - 32px), var(--container-width));
   }
 
-  /* CTA */
+
+  /* -----------------------------------------
+     CTA
+  ----------------------------------------- */
 
   .footer-cta {
-    padding: 58px 0;
+    padding: 18px 0;
   }
 
   .footer-cta-grid {
     display: flex;
-
     flex-direction: column;
-
     align-items: flex-start;
 
-    gap: 38px;
+    gap: 34px;
   }
 
   .footer-cta-content {
@@ -840,6 +1294,8 @@
 
   .footer-cta-content h2 {
     font-size: clamp(42px, 10vw, 58px);
+
+    line-height: 1;
 
     letter-spacing: -0.05em;
   }
@@ -853,43 +1309,75 @@
     line-height: 1.65;
   }
 
-  /* Visual */
+
+  /* -----------------------------------------
+     Planet
+  ----------------------------------------- */
 
   .footer-visual {
     width: 100%;
 
-    min-height: 340px;
+    min-height: 350px;
   }
 
-  .footer-circle-1 {
-    width: 310px;
-    height: 310px;
+  .footer-planet {
+    width: 140px;
+    height: 140px;
   }
 
-  .footer-circle-2 {
-    width: 240px;
-    height: 240px;
-  }
-
-  .footer-circle-3 {
-    width: 170px;
-    height: 170px;
-  }
-
-  .footer-center {
-    width: 120px;
-    height: 120px;
+  .footer-planet-logo {
+    width: 88px;
+    height: 88px;
   }
 
   .footer-center-logo {
-    font-size: 34px;
+    width: 68px;
+    height: 68px;
   }
 
-  /* Main footer */
+  .footer-orbit-1 {
+    width: 190px;
+    height: 90px;
+  }
+
+  .footer-orbit-2 {
+    width: 255px;
+    height: 120px;
+  }
+
+  .footer-orbit-3 {
+    width: 315px;
+    height: 150px;
+  }
+
+  .footer-label-build {
+    top: 20px;
+    left: 0;
+  }
+
+  .footer-label-reach {
+    top: 65px;
+    right: 0;
+  }
+
+  .footer-label-grow {
+    right: 8px;
+    bottom: 18px;
+  }
+
+
+  /* -----------------------------------------
+     Main Footer
+  ----------------------------------------- */
 
   .footer-main {
     padding-top: 52px;
   }
+
+
+  /* -----------------------------------------
+     Brand
+  ----------------------------------------- */
 
   .footer-brand-row {
     flex-direction: column;
@@ -910,10 +1398,10 @@
     font-size: 26px;
   }
 
-  /*
-     IMPORTANT:
-     Keep footer links in 2 columns
-  */
+
+  /* -----------------------------------------
+     Links
+  ----------------------------------------- */
 
   .footer-links-grid {
     grid-template-columns:
@@ -937,7 +1425,15 @@
     max-width: 100%;
   }
 
-  /* Contact */
+  .footer-link svg {
+    opacity: 0.55;
+    transform: none;
+  }
+
+
+  /* -----------------------------------------
+     Contact Strip
+  ----------------------------------------- */
 
   .footer-contact-strip {
     grid-template-columns:
@@ -957,7 +1453,10 @@
     border-right: 0;
   }
 
-  /* Bottom */
+
+  /* -----------------------------------------
+     Bottom
+  ----------------------------------------- */
 
   .footer-bottom {
     display: flex;
@@ -976,13 +1475,18 @@
   }
 
   .footer-legal {
+    display: flex;
+
     justify-content: flex-start;
 
     flex-wrap: wrap;
 
     gap: 10px 18px;
+
+    padding-bottom: 0;
   }
 }
+
 
 /* =========================================================
    MOBILE
@@ -991,7 +1495,7 @@
 @media (max-width: 600px) {
 
   .footer-cta {
-    padding: 52px 0;
+    padding: 12px 0;
   }
 
   .footer-section-label {
@@ -1025,36 +1529,58 @@
     height: 46px;
   }
 
+
+  /* -----------------------------------------
+     Planet
+  ----------------------------------------- */
+
   .footer-visual {
-    min-height: 300px;
+    min-height: 315px;
   }
 
-  .footer-circle-1 {
-    width: 275px;
-    height: 275px;
+  .footer-planet {
+    width: 125px;
+    height: 125px;
   }
 
-  .footer-circle-2 {
-    width: 215px;
-    height: 215px;
-  }
-
-  .footer-circle-3 {
-    width: 150px;
-    height: 150px;
-  }
-
-  .footer-center {
-    width: 108px;
-    height: 108px;
+  .footer-planet-logo {
+    width: 78px;
+    height: 78px;
   }
 
   .footer-center-logo {
-    font-size: 30px;
+    width: 60px;
+    height: 60px;
   }
 
-  .footer-center-text {
-    font-size: 14px;
+  .footer-orbit-1 {
+    width: 165px;
+    height: 78px;
+  }
+
+  .footer-orbit-2 {
+    width: 225px;
+    height: 105px;
+  }
+
+  .footer-orbit-3 {
+    width: 280px;
+    height: 135px;
+  }
+
+  .footer-orbit-dot {
+    width: 7px;
+    height: 7px;
+  }
+
+  .footer-orbit-dot-2 {
+    width: 6px;
+    height: 6px;
+  }
+
+  .footer-orbit-dot-3 {
+    width: 5px;
+    height: 5px;
   }
 
   .footer-floating-label {
@@ -1064,27 +1590,33 @@
   }
 
   .footer-label-build {
-    top: 20px;
+    top: 18px;
     left: 0;
   }
 
   .footer-label-reach {
-    top: 72px;
+    top: 65px;
     right: 0;
   }
 
   .footer-label-grow {
-    right: 8px;
-    bottom: 18px;
+    right: 5px;
+    bottom: 15px;
   }
 
-  /* Brand */
+
+  /* -----------------------------------------
+     Brand
+  ----------------------------------------- */
 
   .footer-brand-tagline {
     font-size: 23px;
   }
 
-  /* Keep 2-column links */
+
+  /* -----------------------------------------
+     Links
+  ----------------------------------------- */
 
   .footer-links-grid {
     grid-template-columns:
@@ -1106,8 +1638,11 @@
     line-height: 1.45;
   }
 
-  /* Contact strip becomes 1 column */
-  
+
+  /* -----------------------------------------
+     Contact Strip
+  ----------------------------------------- */
+
   .footer-contact-strip {
     grid-template-columns: 1fr;
   }
@@ -1126,6 +1661,7 @@
   }
 }
 
+
 /* =========================================================
    VERY SMALL PHONES
 ========================================================= */
@@ -1137,43 +1673,50 @@
   }
 
   .footer-cta {
-    padding: 46px 0;
+    padding: 6px 0;
   }
 
   .footer-cta-content h2 {
     font-size: 36px;
   }
 
+
+  /* -----------------------------------------
+     Planet
+  ----------------------------------------- */
+
   .footer-visual {
-    min-height: 270px;
+    min-height: 285px;
   }
 
-  .footer-circle-1 {
-    width: 245px;
-    height: 245px;
+  .footer-planet {
+    width: 112px;
+    height: 112px;
   }
 
-  .footer-circle-2 {
-    width: 190px;
-    height: 190px;
-  }
-
-  .footer-circle-3 {
-    width: 135px;
-    height: 135px;
-  }
-
-  .footer-center {
-    width: 98px;
-    height: 98px;
+  .footer-planet-logo {
+    width: 70px;
+    height: 70px;
   }
 
   .footer-center-logo {
-    font-size: 28px;
+    width: 54px;
+    height: 54px;
   }
 
-  .footer-center-text {
-    font-size: 14px;
+  .footer-orbit-1 {
+    width: 150px;
+    height: 70px;
+  }
+
+  .footer-orbit-2 {
+    width: 200px;
+    height: 94px;
+  }
+
+  .footer-orbit-3 {
+    width: 250px;
+    height: 120px;
   }
 
   .footer-floating-label {
@@ -1182,7 +1725,25 @@
     font-size: 14px;
   }
 
-  /* Still 2 columns */
+  .footer-label-build {
+    top: 12px;
+    left: 0;
+  }
+
+  .footer-label-reach {
+    top: 50px;
+    right: 0;
+  }
+
+  .footer-label-grow {
+    right: 0;
+    bottom: 10px;
+  }
+
+
+  /* -----------------------------------------
+     Links
+  ----------------------------------------- */
 
   .footer-links-grid {
     grid-template-columns:
@@ -1205,13 +1766,17 @@
   }
 }
 
+
 /* =========================================================
    REDUCED MOTION
 ========================================================= */
 
 @media (prefers-reduced-motion: reduce) {
 
-  .footer-circle-1,
+  .footer-planet,
+  .footer-planet-glow,
+  .footer-planet-surface,
+  .footer-orbit,
   .footer-cta-button,
   .footer-arrow-circle,
   .footer-link,

@@ -99,18 +99,6 @@ export default function SEOCTA() {
                 <ArrowUpRight size={18} />
               </Link>
 
-
-              <Link
-                href="/contact?type=seo"
-                className="seo-cta-secondary"
-              >
-                <span>
-                  Start a Project
-                </span>
-
-                <ArrowUpRight size={18} />
-              </Link>
-
             </div>
 
           </div>
@@ -161,10 +149,7 @@ export default function SEOCTA() {
                       {area.label}
                     </span>
 
-                    <ArrowUpRight
-                      className="seo-cta-area-arrow"
-                      size={17}
-                    />
+                    
 
                   </div>
                 );

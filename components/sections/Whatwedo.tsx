@@ -84,9 +84,7 @@ export default function WhatWeDo() {
                 BUILD
               </span>
 
-              <div className="what-we-do-card-arrow">
-                <ArrowUpRight size={20} />
-              </div>
+           
 
             </div>
 
@@ -140,20 +138,6 @@ export default function WhatWeDo() {
 
             </div>
 
-
-            {/* Bottom */}
-            <div className="what-we-do-card-footer">
-
-              <Link
-                href="/services"
-                className="what-we-do-link"
-              >
-                Explore Website Solutions
-                <ArrowUpRight size={15} />
-              </Link>
-
-            </div>
-
           </article>
 
 
@@ -176,9 +160,6 @@ export default function WhatWeDo() {
                 REACH
               </span>
 
-              <div className="what-we-do-card-arrow">
-                <ArrowUpRight size={20} />
-              </div>
 
             </div>
 
@@ -234,18 +215,6 @@ export default function WhatWeDo() {
             </div>
 
 
-            {/* Bottom */}
-            <div className="what-we-do-card-footer">
-
-              <Link
-                href="/services"
-                className="what-we-do-link"
-              >
-                Explore Digital Marketing
-                <ArrowUpRight size={15} />
-              </Link>
-
-            </div>
 
           </article>
 
@@ -260,9 +229,7 @@ export default function WhatWeDo() {
 
           <div className="what-we-do-bottom-left">
 
-            <div className="what-we-do-bottom-icon">
-              <Share2 size={18} />
-            </div>
+          
 
             <div>
               <span>

@@ -110,9 +110,6 @@ export default function SelectedWork() {
                 {projects[0].number}
               </div>
 
-              <div className="selected-work-image-action">
-                <ArrowUpRight size={24} />
-              </div>
 
             </div>
 
@@ -189,9 +186,7 @@ export default function SelectedWork() {
                   {projects[1].number}
                 </div>
 
-                <div className="selected-work-image-action">
-                  <ArrowUpRight size={20} />
-                </div>
+             
 
               </div>
 
@@ -261,9 +256,7 @@ export default function SelectedWork() {
                   {projects[2].number}
                 </div>
 
-                <div className="selected-work-image-action">
-                  <ArrowUpRight size={20} />
-                </div>
+              
 
               </div>
 
@@ -316,39 +309,6 @@ export default function SelectedWork() {
           </div>
 
         </div>
-
-
-        {/* ==================================================
-            BOTTOM STATEMENT
-        ================================================== */}
-
-        <div className="selected-work-bottom">
-
-          <div className="selected-work-bottom-left">
-
-            <div className="selected-work-bottom-icon">
-              <ExternalLink size={19} />
-            </div>
-
-            <div>
-
-              <span>
-                OUR WORK
-              </span>
-
-              <strong>
-                Design. Develop. Deliver.
-              </strong>
-
-            </div>
-
-          </div>
-
-
-          
-
-        </div>
-
       </div>
     </section>
   );

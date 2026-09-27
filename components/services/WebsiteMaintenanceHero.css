@@ -4,16 +4,11 @@
 
 .website-maintenance-hero {
   position: relative;
-
   display: flex;
   align-items: center;
-
   min-height: 680px;
-
   padding: clamp(54px, 6vw, 82px) 0;
-
   background: var(--off-white);
-
   overflow: hidden;
 }
 
@@ -25,59 +20,56 @@
 .website-maintenance-hero-grid {
   position: absolute;
   inset: 0;
-
   pointer-events: none;
-
-  opacity: 0.4;
+  opacity: 0.34;
 
   background-image:
     linear-gradient(
       to right,
-      rgba(0, 77, 64, 0.055) 1px,
+      rgba(0, 77, 64, 0.045) 1px,
       transparent 1px
     ),
     linear-gradient(
       to bottom,
-      rgba(0, 77, 64, 0.055) 1px,
+      rgba(0, 77, 64, 0.045) 1px,
       transparent 1px
     );
 
-  background-size: 70px 70px;
+  background-size: 72px 72px;
 
   -webkit-mask-image:
     linear-gradient(
       to bottom,
       black 0%,
-      transparent 92%
+      transparent 94%
     );
 
   mask-image:
     linear-gradient(
       to bottom,
       black 0%,
-      transparent 92%
+      transparent 94%
     );
 }
 
 
 /* =========================================================
-   LAYOUT
+   MAIN LAYOUT
 ========================================================= */
 
 .website-maintenance-hero-layout {
   position: relative;
-
   z-index: 2;
 
   display: grid;
 
   grid-template-columns:
-    minmax(0, 1.05fr)
-    minmax(360px, 0.95fr);
+    minmax(0, 1.02fr)
+    minmax(420px, 0.98fr);
 
   align-items: center;
 
-  gap: clamp(42px, 6vw, 76px);
+  gap: clamp(38px, 5vw, 70px);
 }
 
 
@@ -87,6 +79,7 @@
 
 .website-maintenance-hero-content {
   max-width: 650px;
+  min-width: 0;
 }
 
 
@@ -96,9 +89,7 @@
 
 .website-maintenance-hero-eyebrow {
   display: flex;
-
   align-items: center;
-
   gap: 10px;
 
   margin-bottom: 20px;
@@ -106,9 +97,7 @@
   color: var(--primary);
 
   font-size: 14px;
-
   font-weight: 800;
-
   line-height: 1.4;
 
   letter-spacing: 0.12em;
@@ -129,16 +118,16 @@
 ========================================================= */
 
 .website-maintenance-hero-content h1 {
+  max-width: 680px;
+
   margin: 0;
 
   color: var(--text-primary);
 
   font-size: clamp(44px, 5vw, 68px);
-
   line-height: 1.02;
 
   font-weight: 800;
-
   letter-spacing: -0.045em;
 }
 
@@ -159,7 +148,6 @@
   color: var(--text-secondary);
 
   font-size: 16px;
-
   line-height: 1.7;
 }
 
@@ -170,17 +158,16 @@
 
 .website-maintenance-hero-actions {
   display: flex;
-
   align-items: center;
+  flex-wrap: wrap;
 
-  gap: 14px;
+  gap: 12px;
 
   margin-top: 30px;
 }
 
 .website-maintenance-hero-actions .btn {
   min-height: 50px;
-
   padding-inline: 21px;
 }
 
@@ -191,7 +178,6 @@
 
 .website-maintenance-hero-secondary {
   display: inline-flex;
-
   align-items: center;
   justify-content: center;
 
@@ -204,15 +190,12 @@
   color: var(--text-primary);
 
   font-size: 14px;
-
   font-weight: 800;
-
   line-height: 1.4;
 
   text-decoration: none;
 
   border: 1px solid var(--primary);
-
   background: transparent;
 
   transition:
@@ -224,17 +207,13 @@
 
 .website-maintenance-hero-secondary:hover {
   color: var(--white);
-
   background: var(--primary);
-
   border-color: var(--primary);
-
   gap: 11px;
 }
 
 .website-maintenance-hero-secondary:focus-visible {
   outline: 2px solid var(--bronze);
-
   outline-offset: 3px;
 }
 
@@ -245,13 +224,12 @@
 
 .website-maintenance-platforms {
   display: flex;
-
   align-items: center;
+  flex-wrap: wrap;
 
   gap: 16px;
 
   margin-top: 30px;
-
   padding-top: 20px;
 
   border-top: 1px solid var(--border);
@@ -261,9 +239,7 @@
   color: var(--text-muted);
 
   font-size: 14px;
-
   font-weight: 800;
-
   line-height: 1.4;
 
   letter-spacing: 0.08em;
@@ -271,9 +247,7 @@
 
 .website-maintenance-platform-list {
   display: flex;
-
   align-items: center;
-
   flex-wrap: wrap;
 
   gap: 9px;
@@ -283,9 +257,7 @@
   color: var(--text-primary);
 
   font-size: 14px;
-
   font-weight: 700;
-
   line-height: 1.4;
 }
 
@@ -296,7 +268,6 @@
   flex-shrink: 0;
 
   border-radius: 50%;
-
   background: var(--bronze);
 }
 
@@ -307,8 +278,9 @@
 
 .website-maintenance-hero-note {
   display: flex;
-
   gap: 11px;
+
+  max-width: 590px;
 
   margin-top: 20px;
 }
@@ -322,31 +294,30 @@
 }
 
 .website-maintenance-hero-note p {
-  max-width: 560px;
-
   margin: 0;
 
   color: var(--text-muted);
 
   font-size: 14px;
-
   line-height: 1.6;
 }
 
 
 /* =========================================================
-   VISUAL
+   VISUAL AREA
 ========================================================= */
 
 .website-maintenance-hero-visual {
   position: relative;
 
-  min-height: 550px;
+  min-width: 0;
 
   display: flex;
-
+  flex-direction: column;
   align-items: center;
   justify-content: center;
+
+  min-height: 540px;
 }
 
 
@@ -357,23 +328,20 @@
 .website-maintenance-visual-frame {
   position: relative;
 
-  width: 100%;
-
-  max-width: 660px;
+  width: min(100%, 620px);
 
   padding: 10px;
 
   border: 1px solid var(--border);
-
   border-radius: 18px;
 
   background: var(--white);
 
   box-shadow:
-    0 30px 80px rgba(0, 77, 64, 0.13),
-    0 10px 28px rgba(0, 0, 0, 0.04);
+    0 28px 70px rgba(0, 77, 64, 0.10),
+    0 8px 24px rgba(0, 0, 0, 0.035);
 
-  transform: rotate(-1deg);
+  transform: rotate(-0.5deg);
 
   transition:
     transform 0.5s ease,
@@ -381,11 +349,11 @@
 }
 
 .website-maintenance-visual-frame:hover {
-  transform: rotate(0deg) translateY(-5px);
+  transform: translateY(-5px) rotate(0deg);
 
   box-shadow:
-    0 40px 90px rgba(0, 77, 64, 0.16),
-    0 14px 34px rgba(0, 0, 0, 0.05);
+    0 36px 82px rgba(0, 77, 64, 0.13),
+    0 12px 30px rgba(0, 0, 0, 0.045);
 }
 
 
@@ -402,7 +370,7 @@
 
   overflow: hidden;
 
-  border-radius: 12px;
+  border-radius: 11px;
 
   background: var(--surface);
 }
@@ -412,7 +380,6 @@
   height: 100%;
 
   object-fit: contain;
-
   object-position: center;
 
   padding: 8px;
@@ -422,7 +389,7 @@
 
 .website-maintenance-visual-frame:hover
 .website-maintenance-image {
-  transform: scale(1.015);
+  transform: scale(1.012);
 }
 
 
@@ -439,38 +406,38 @@
   background:
     linear-gradient(
       135deg,
-      rgba(0, 77, 64, 0.06),
+      rgba(0, 77, 64, 0.045),
       transparent 50%
     );
 }
 
 
 /* =========================================================
-   UPDATE CARD
+   ONGOING IMPROVEMENT CARD
 ========================================================= */
 
 .website-maintenance-update-card {
   position: absolute;
 
-  left: -28px;
-  bottom: 48px;
+  left: -34px;
+  bottom: 42px;
 
   display: flex;
-
   align-items: center;
 
   gap: 11px;
 
+  max-width: 270px;
+
   padding: 12px 14px;
 
   border: 1px solid var(--border);
-
   border-radius: 10px;
 
-  background: rgba(255, 255, 255, 0.97);
+  background: rgba(255, 255, 255, 0.98);
 
   box-shadow:
-    0 16px 40px rgba(0, 77, 64, 0.11);
+    0 16px 38px rgba(0, 77, 64, 0.10);
 }
 
 .website-maintenance-update-icon {
@@ -478,7 +445,6 @@
   height: 37px;
 
   display: flex;
-
   align-items: center;
   justify-content: center;
 
@@ -487,13 +453,13 @@
   border-radius: 8px;
 
   color: var(--white);
-
   background: var(--primary);
 }
 
-.website-maintenance-update-card div:last-child {
-  display: flex;
+.website-maintenance-update-card > div:last-child {
+  min-width: 0;
 
+  display: flex;
   flex-direction: column;
 
   gap: 3px;
@@ -503,10 +469,8 @@
   color: var(--bronze);
 
   font-size: 14px;
-
   font-weight: 800;
-
-  line-height: 1.4;
+  line-height: 1.35;
 
   letter-spacing: 0.07em;
 }
@@ -515,9 +479,7 @@
   color: var(--text-primary);
 
   font-size: 14px;
-
   font-weight: 800;
-
   line-height: 1.3;
 }
 
@@ -529,16 +491,15 @@
 .website-maintenance-stat-card {
   position: absolute;
 
-  top: 35px;
-  right: -24px;
+  top: 30px;
+  right: -26px;
 
   display: flex;
-
   align-items: center;
 
   gap: 9px;
 
-  padding: 12px 14px;
+  padding: 12px 15px;
 
   border-radius: 10px;
 
@@ -547,14 +508,15 @@
   background: var(--primary);
 
   box-shadow:
-    0 16px 36px rgba(0, 77, 64, 0.18);
+    0 16px 36px rgba(0, 77, 64, 0.17);
 
-  transform: rotate(2deg);
+  transform: rotate(1.5deg);
+
+  z-index: 4;
 }
 
 .website-maintenance-stat-card strong {
   font-size: 25px;
-
   line-height: 1;
 
   font-weight: 800;
@@ -562,7 +524,6 @@
 
 .website-maintenance-stat-card span {
   font-size: 14px;
-
   line-height: 1.2;
 
   font-weight: 700;
@@ -573,64 +534,30 @@
 
 /* =========================================================
    PLATFORM CARD
+
+   Hidden on desktop because the platform information
+   already exists in the content column.
 ========================================================= */
 
 .website-maintenance-platform-card {
-  position: absolute;
-
-  right: 22px;
-  bottom: -20px;
-
-  padding: 12px 15px;
-
-  border: 1px solid var(--border);
-
-  border-radius: 9px;
-
-  background: var(--white);
-
-  box-shadow:
-    0 14px 36px rgba(0, 77, 64, 0.09);
-}
-
-.website-maintenance-platform-card span {
-  display: block;
-
-  margin-bottom: 4px;
-
-  color: var(--bronze);
-
-  font-size: 14px;
-
-  font-weight: 800;
-
-  line-height: 1.4;
-
-  letter-spacing: 0.08em;
-}
-
-.website-maintenance-platform-card strong {
-  color: var(--primary);
-
-  font-size: 14px;
-
-  line-height: 1.4;
-
-  font-weight: 800;
+  display: none;
 }
 
 
 /* =========================================================
    CAPABILITY STRIP
+
+   IMPORTANT:
+   On desktop this is now placed BELOW the main image
+   instead of floating over the visual.
 ========================================================= */
 
 .website-maintenance-hero-capabilities {
-  position: absolute;
+  position: relative;
 
-  left: 10px;
-  right: 10px;
+  width: min(100%, 620px);
 
-  bottom: -70px;
+  margin-top: 18px;
 
   display: grid;
 
@@ -638,25 +565,25 @@
     repeat(3, minmax(0, 1fr));
 
   border: 1px solid var(--border);
-
   border-radius: 11px;
 
   background: var(--white);
 
   box-shadow:
-    0 14px 38px rgba(0, 77, 64, 0.075);
+    0 12px 30px rgba(0, 77, 64, 0.055);
 
   overflow: hidden;
 }
 
 .website-maintenance-capability {
-  display: flex;
+  min-width: 0;
 
+  display: flex;
   align-items: center;
 
   gap: 9px;
 
-  padding: 14px;
+  padding: 13px 12px;
 }
 
 .website-maintenance-capability
@@ -665,11 +592,10 @@
 }
 
 .website-maintenance-capability-icon {
-  width: 33px;
-  height: 33px;
+  width: 34px;
+  height: 34px;
 
   display: flex;
-
   align-items: center;
   justify-content: center;
 
@@ -678,15 +604,13 @@
   border-radius: 8px;
 
   color: var(--primary);
-
   background: var(--primary-light);
 }
 
-.website-maintenance-capability div:last-child {
+.website-maintenance-capability > div:last-child {
   min-width: 0;
 
   display: flex;
-
   flex-direction: column;
 
   gap: 2px;
@@ -696,18 +620,49 @@
   color: var(--text-primary);
 
   font-size: 14px;
-
   line-height: 1.25;
 
   font-weight: 800;
+
+  overflow-wrap: anywhere;
 }
 
 .website-maintenance-capability span {
   color: var(--text-muted);
 
   font-size: 14px;
-
   line-height: 1.3;
+
+  overflow-wrap: anywhere;
+}
+
+
+/* =========================================================
+   LARGE DESKTOP
+========================================================= */
+
+@media (min-width: 1200px) {
+  .website-maintenance-hero-layout {
+    grid-template-columns:
+      minmax(0, 1fr)
+      minmax(500px, 0.96fr);
+  }
+
+  .website-maintenance-hero-visual {
+    padding-right: 22px;
+  }
+
+  .website-maintenance-visual-frame {
+    width: min(100%, 610px);
+  }
+
+  .website-maintenance-update-card {
+    left: -38px;
+  }
+
+  .website-maintenance-stat-card {
+    right: -30px;
+  }
 }
 
 
@@ -720,9 +675,9 @@
   .website-maintenance-hero-layout {
     grid-template-columns:
       minmax(0, 1fr)
-      minmax(330px, 0.9fr);
+      minmax(390px, 0.92fr);
 
-    gap: 42px;
+    gap: 38px;
   }
 
   .website-maintenance-hero-content {
@@ -738,13 +693,20 @@
   }
 
   .website-maintenance-update-card {
-    left: -15px;
+    left: -16px;
   }
 
   .website-maintenance-stat-card {
-    right: -12px;
+    right: -10px;
   }
 
+  .website-maintenance-hero-capabilities {
+    width: min(100%, 580px);
+  }
+
+  .website-maintenance-capability {
+    padding-inline: 10px;
+  }
 }
 
 
@@ -757,13 +719,16 @@
   .website-maintenance-hero {
     min-height: auto;
 
-    padding: 52px 0 74px;
+    padding:
+      52px
+      0
+      68px;
   }
 
   .website-maintenance-hero-layout {
     grid-template-columns: 1fr;
 
-    gap: 48px;
+    gap: 46px;
   }
 
   .website-maintenance-hero-content {
@@ -771,15 +736,59 @@
   }
 
   .website-maintenance-hero-visual {
-    min-height: 500px;
-
-    max-width: 780px;
-
     width: 100%;
+    max-width: 760px;
 
     margin-inline: auto;
+
+    min-height: 500px;
   }
 
+  .website-maintenance-visual-frame {
+    width: min(100%, 680px);
+  }
+
+  .website-maintenance-platform-card {
+    display: block;
+
+    position: absolute;
+
+    right: 4px;
+    bottom: -18px;
+
+    padding: 10px 12px;
+
+    border: 1px solid var(--border);
+    border-radius: 9px;
+
+    background: var(--white);
+
+    box-shadow:
+      0 14px 34px rgba(0, 77, 64, 0.08);
+  }
+
+  .website-maintenance-platform-card span {
+    display: block;
+
+    margin-bottom: 4px;
+
+    color: var(--bronze);
+
+    font-size: 14px;
+    font-weight: 800;
+    line-height: 1.4;
+
+    letter-spacing: 0.08em;
+  }
+
+  .website-maintenance-platform-card strong {
+    color: var(--primary);
+
+    font-size: 14px;
+    line-height: 1.4;
+
+    font-weight: 800;
+  }
 }
 
 
@@ -790,11 +799,14 @@
 @media (max-width: 700px) {
 
   .website-maintenance-hero {
-    padding: 46px 0 76px;
+    padding:
+      46px
+      0
+      72px;
   }
 
   .website-maintenance-hero-layout {
-    gap: 40px;
+    gap: 38px;
   }
 
   .website-maintenance-hero-eyebrow {
@@ -807,13 +819,10 @@
 
   .website-maintenance-hero-description {
     margin-top: 18px;
-
     font-size: 15px;
   }
 
   .website-maintenance-hero-actions {
-    flex-wrap: wrap;
-
     margin-top: 25px;
   }
 
@@ -826,12 +835,15 @@
   }
 
   .website-maintenance-visual-frame {
+    width: 100%;
     max-width: 680px;
+
+    transform: rotate(0);
   }
 
   .website-maintenance-update-card {
     left: 0;
-    bottom: 35px;
+    bottom: 34px;
   }
 
   .website-maintenance-stat-card {
@@ -840,9 +852,12 @@
   }
 
   .website-maintenance-platform-card {
-    right: 8px;
+    right: 6px;
   }
 
+  .website-maintenance-hero-capabilities {
+    width: 100%;
+  }
 }
 
 
@@ -853,24 +868,23 @@
 @media (max-width: 600px) {
 
   .website-maintenance-hero {
-    padding: 42px 0 82px;
+    padding:
+      42px
+      0
+      80px;
   }
 
   .website-maintenance-hero-layout {
-    gap: 34px;
+    gap: 32px;
   }
 
   .website-maintenance-hero-eyebrow {
     gap: 8px;
-
     margin-bottom: 13px;
-
-    font-size: 14px;
   }
 
   .website-maintenance-hero-content h1 {
     font-size: clamp(38px, 10vw, 48px);
-
     letter-spacing: -0.04em;
   }
 
@@ -878,16 +892,16 @@
     margin-top: 17px;
 
     font-size: 14px;
-
     line-height: 1.65;
   }
 
 
-  /* Actions */
+  /* =====================================================
+     ACTIONS
+  ===================================================== */
 
   .website-maintenance-hero-actions {
     flex-direction: column;
-
     align-items: stretch;
 
     gap: 9px;
@@ -905,17 +919,17 @@
   }
 
 
-  /* Platforms */
+  /* =====================================================
+     PLATFORMS
+  ===================================================== */
 
   .website-maintenance-platforms {
     flex-direction: column;
-
     align-items: flex-start;
 
     gap: 8px;
 
     margin-top: 24px;
-
     padding-top: 17px;
   }
 
@@ -924,17 +938,21 @@
   }
 
 
-  /* Note */
+  /* =====================================================
+     NOTE
+  ===================================================== */
 
   .website-maintenance-hero-note {
     margin-top: 18px;
   }
 
 
-  /* Visual */
+  /* =====================================================
+     VISUAL
+  ===================================================== */
 
   .website-maintenance-hero-visual {
-    min-height: 380px;
+    min-height: 390px;
   }
 
   .website-maintenance-visual-frame {
@@ -942,7 +960,8 @@
 
     border-radius: 13px;
 
-    transform: rotate(0);
+    box-shadow:
+      0 20px 48px rgba(0, 77, 64, 0.10);
   }
 
   .website-maintenance-main-image {
@@ -954,11 +973,15 @@
   }
 
 
-  /* Update */
+  /* =====================================================
+     UPDATE CARD
+  ===================================================== */
 
   .website-maintenance-update-card {
     left: 2px;
-    bottom: 25px;
+    bottom: 24px;
+
+    max-width: 245px;
 
     gap: 8px;
 
@@ -973,7 +996,9 @@
   }
 
 
-  /* Stat */
+  /* =====================================================
+     STAT CARD
+  ===================================================== */
 
   .website-maintenance-stat-card {
     top: 8px;
@@ -991,7 +1016,9 @@
   }
 
 
-  /* Platform */
+  /* =====================================================
+     PLATFORM CARD
+  ===================================================== */
 
   .website-maintenance-platform-card {
     right: 5px;
@@ -1003,13 +1030,12 @@
   }
 
 
-  /* Capability strip */
+  /* =====================================================
+     CAPABILITY STRIP
+  ===================================================== */
 
   .website-maintenance-hero-capabilities {
-    left: 0;
-    right: 0;
-
-    bottom: -72px;
+    margin-top: 14px;
 
     grid-template-columns:
       repeat(3, minmax(0, 1fr));
@@ -1037,8 +1063,8 @@
   .website-maintenance-capability strong,
   .website-maintenance-capability span {
     font-size: 14px;
+    line-height: 1.2;
   }
-
 }
 
 
@@ -1049,11 +1075,14 @@
 @media (max-width: 420px) {
 
   .website-maintenance-hero {
-    padding: 38px 0 78px;
+    padding:
+      38px
+      0
+      76px;
   }
 
   .website-maintenance-hero-layout {
-    gap: 30px;
+    gap: 29px;
   }
 
   .website-maintenance-hero-content h1 {
@@ -1061,12 +1090,14 @@
   }
 
   .website-maintenance-hero-visual {
-    min-height: 325px;
+    min-height: 340px;
   }
 
   .website-maintenance-update-card {
     left: 0;
     bottom: 21px;
+
+    max-width: 225px;
 
     padding: 8px 9px;
   }
@@ -1097,7 +1128,6 @@
   .website-maintenance-capability {
     padding: 8px 3px;
   }
-
 }
 
 
@@ -1108,7 +1138,10 @@
 @media (max-width: 360px) {
 
   .website-maintenance-hero {
-    padding: 34px 0 74px;
+    padding:
+      34px
+      0
+      72px;
   }
 
   .website-maintenance-hero-content h1 {
@@ -1116,7 +1149,7 @@
   }
 
   .website-maintenance-hero-visual {
-    min-height: 300px;
+    min-height: 315px;
   }
 
   .website-maintenance-update-card span,
@@ -1131,7 +1164,43 @@
     width: 27px;
     height: 27px;
   }
+}
 
+
+/* =========================================================
+   FOCUS ACCESSIBILITY
+========================================================= */
+
+.website-maintenance-hero a:focus-visible {
+  outline: 2px solid var(--bronze);
+  outline-offset: 3px;
+}
+
+
+/* =========================================================
+   TOUCH DEVICES
+========================================================= */
+
+@media (hover: none) {
+
+  .website-maintenance-visual-frame:hover {
+    transform: rotate(-0.5deg);
+    box-shadow:
+      0 28px 70px rgba(0, 77, 64, 0.10),
+      0 8px 24px rgba(0, 0, 0, 0.035);
+  }
+
+  .website-maintenance-visual-frame:hover
+  .website-maintenance-image {
+    transform: none;
+  }
+
+  .website-maintenance-hero-secondary:hover {
+    color: var(--text-primary);
+    background: transparent;
+    border-color: var(--primary);
+    gap: 8px;
+  }
 }
 
 
@@ -1146,5 +1215,4 @@
   .website-maintenance-hero-secondary {
     transition: none;
   }
-
 }

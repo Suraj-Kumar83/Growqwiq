@@ -226,9 +226,9 @@ export default function WebsiteDevelopmentHero() {
 
             <div className="website-development-hero-actions">
 
-             <StartProjectButton className="btn btn-primary">
-  <span>Start a Project</span>
-</StartProjectButton>
+              <StartProjectButton className="btn btn-primary">
+                <span>Start a Project</span>
+              </StartProjectButton>
 
               <Link
                 href="/case-studies"

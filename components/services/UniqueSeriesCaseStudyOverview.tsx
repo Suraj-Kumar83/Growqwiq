@@ -134,7 +134,7 @@ export default function UniqueSeriesCaseStudyOverview() {
 
                             <div className="unique-case-platform">
                                 <Image
-                                    src="/logo/instagram.png"
+                                    src="/logo/Instagram.png"
                                     alt="Instagram"
                                     width={32}
                                     height={32}
@@ -148,7 +148,7 @@ export default function UniqueSeriesCaseStudyOverview() {
 
                             <div className="unique-case-platform">
                                 <Image
-                                    src="/logo/facebook.png"
+                                    src="/logo/Facebook.png"
                                     alt="Facebook"
                                     width={32}
                                     height={32}
@@ -162,7 +162,7 @@ export default function UniqueSeriesCaseStudyOverview() {
 
                             <div className="unique-case-platform">
                                 <Image
-                                    src="/logo/linkedIN.png"
+                                    src="/logo/LinkedIN.png"
                                     alt="LinkedIn"
                                     width={32}
                                     height={32}
