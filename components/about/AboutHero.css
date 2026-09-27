@@ -1,10 +1,14 @@
+/* =========================================================
+   GROWQWIQ — ABOUT HERO
+========================================================= */
+
 .about-hero {
   position: relative;
-  overflow: hidden;
-
   min-height: calc(100vh - 80px);
 
-  padding: 8px 0 0;
+  padding: 0;
+
+  overflow: hidden;
 
   background: var(--off-white);
   color: var(--text-primary);
@@ -25,11 +29,11 @@
 .about-hero-green-glow {
   position: absolute;
 
-  width: 620px;
-  height: 620px;
+  width: clamp(420px, 45vw, 620px);
+  height: clamp(420px, 45vw, 620px);
 
-  right: 3%;
-  top: 5%;
+  right: 2%;
+  top: 4%;
 
   border-radius: 50%;
 
@@ -47,11 +51,11 @@
 .about-hero-bronze-glow {
   position: absolute;
 
-  width: 350px;
-  height: 350px;
+  width: clamp(240px, 26vw, 350px);
+  height: clamp(240px, 26vw, 350px);
 
   right: 28%;
-  bottom: 4%;
+  bottom: 3%;
 
   border-radius: 50%;
 
@@ -73,17 +77,14 @@
 .about-hero-bg-word {
   position: absolute;
 
-  right: -20px;
-  bottom: -100px;
+  right: -15px;
+  bottom: -75px;
 
   color: rgba(0, 77, 64, 0.035);
 
-  font-size: clamp(190px, 26vw, 420px);
-
+  font-size: clamp(150px, 23vw, 360px);
   line-height: 0.8;
-
   font-weight: 900;
-
   letter-spacing: -0.1em;
 
   pointer-events: none;
@@ -101,49 +102,50 @@
 }
 
 
+/* =========================================================
+   TOP META
+========================================================= */
 
 .about-hero-eyebrow {
   display: flex;
-
   align-items: center;
 
-  gap: 11px;
+  gap: 10px;
 
   color: var(--bronze);
 
   font-size: 14px;
-
   font-weight: 900;
-
+  line-height: 1.3;
   letter-spacing: 0.14em;
 }
 
 .about-hero-eyebrow-line {
-  width: 34px;
+  width: 30px;
   height: 1px;
+  flex: 0 0 auto;
 
   background: var(--bronze);
 }
 
 .about-hero-meta {
   display: flex;
-
   align-items: center;
 
-  gap: 20px;
+  gap: 18px;
 
   color: var(--text-muted);
 
   font-size: 14px;
-
   font-weight: 800;
-
+  line-height: 1.3;
   letter-spacing: 0.1em;
 }
 
 .about-hero-meta-divider {
   width: 1px;
-  height: 16px;
+  height: 15px;
+  flex: 0 0 auto;
 
   background: var(--border-dark);
 }
@@ -158,13 +160,16 @@
 
   grid-template-columns:
     minmax(0, 1.02fr)
-    minmax(480px, 0.98fr);
+    minmax(420px, 0.98fr);
 
-  gap: 55px;
+  gap: clamp(32px, 4.5vw, 58px);
 
   align-items: center;
 
-  padding: 65px 0 55px;
+  padding:
+    clamp(48px, 5vw, 68px)
+    0
+    clamp(42px, 4vw, 54px);
 }
 
 
@@ -180,26 +185,22 @@
 }
 
 .about-hero-kicker {
-  margin-bottom: 20px;
+  margin-bottom: 17px;
 
   color: var(--text-secondary);
 
   font-size: 14px;
-
   font-weight: 900;
-
-  letter-spacing: 0.15em;
+  line-height: 1.4;
+  letter-spacing: 0.14em;
 }
 
 .about-hero-title {
   margin: 0;
 
-  font-size: clamp(48px, 5.4vw, 78px);
-
-  line-height: 0.98;
-
-  letter-spacing: -0.065em;
-
+  font-size: clamp(44px, 5vw, 72px);
+  line-height: 1;
+  letter-spacing: -0.06em;
   font-weight: 800;
 }
 
@@ -215,13 +216,12 @@
 .about-hero-description {
   max-width: 610px;
 
-  margin: 28px 0 0;
+  margin: 22px 0 0;
 
   color: var(--text-secondary);
 
-  font-size: 17px;
-
-  line-height: 1.75;
+  font-size: 16px;
+  line-height: 1.7;
 }
 
 
@@ -231,12 +231,11 @@
 
 .about-hero-actions {
   display: flex;
-
   align-items: center;
 
-  gap: 12px;
+  gap: 10px;
 
-  margin-top: 32px;
+  margin-top: 26px;
 }
 
 .about-hero-primary,
@@ -246,17 +245,17 @@
   align-items: center;
   justify-content: center;
 
-  gap: 9px;
+  gap: 8px;
 
-  min-height: 48px;
+  min-height: 46px;
 
-  padding: 13px 20px;
+  padding: 11px 18px;
 
   border-radius: 7px;
 
   font-size: 14px;
-
   font-weight: 800;
+  line-height: 1.3;
 
   text-decoration: none;
 
@@ -276,7 +275,13 @@
   border: 1px solid var(--primary);
 }
 
+.about-hero-primary:hover {
+  transform: translateY(-2px);
 
+  background: var(--primary-dark);
+
+  border-color: var(--primary-dark);
+}
 
 .about-hero-secondary {
   color: var(--text-primary);
@@ -286,7 +291,13 @@
   border: 1px solid var(--border-dark);
 }
 
+.about-hero-secondary:hover {
+  transform: translateY(-2px);
 
+  color: var(--primary);
+
+  border-color: var(--primary);
+}
 
 
 /* =========================================================
@@ -295,45 +306,46 @@
 
 .about-hero-statement {
   display: flex;
-
   align-items: flex-start;
 
-  gap: 13px;
+  gap: 12px;
 
   max-width: 620px;
 
-  margin-top: 40px;
+  margin-top: 30px;
 
-  padding-top: 20px;
+  padding-top: 17px;
 
   border-top: 1px solid var(--border);
 }
 
 .about-hero-statement-icon {
   display: flex;
-
   align-items: center;
   justify-content: center;
 
-  width: 30px;
-  height: 30px;
+  width: 28px;
+  height: 28px;
 
   flex-shrink: 0;
 
   color: var(--bronze);
 }
 
+.about-hero-statement-content {
+  min-width: 0;
+}
+
 .about-hero-statement-content > span {
   display: block;
 
-  margin-bottom: 5px;
+  margin-bottom: 4px;
 
   color: var(--text-muted);
 
   font-size: 14px;
-
   font-weight: 900;
-
+  line-height: 1.4;
   letter-spacing: 0.1em;
 }
 
@@ -343,8 +355,7 @@
   color: var(--text-secondary);
 
   font-size: 14px;
-
-  line-height: 1.65;
+  line-height: 1.6;
 }
 
 .about-hero-statement strong {
@@ -359,12 +370,13 @@
 .about-hero-visual {
   position: relative;
 
-  min-height: 570px;
+  min-height: 500px;
 
   display: flex;
-
   align-items: center;
   justify-content: center;
+
+  min-width: 0;
 }
 
 
@@ -375,8 +387,8 @@
 .about-hero-visual-glow {
   position: absolute;
 
-  width: 520px;
-  height: 520px;
+  width: clamp(360px, 40vw, 520px);
+  height: clamp(360px, 40vw, 520px);
 
   right: 2%;
   top: 50%;
@@ -411,12 +423,16 @@
   border-radius: 10px;
 
   box-shadow:
-    0 25px 55px rgba(0, 0, 0, 0.12);
+    0 22px 48px rgba(0, 0, 0, 0.11);
 }
 
 .about-image img {
-  object-fit: cover;
+  display: block;
 
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
   object-position: center;
 }
 
@@ -433,14 +449,16 @@
 }
 
 
-/* BACK IMAGE */
+/* =========================================================
+   BACK IMAGE
+========================================================= */
 
 .about-image-one {
-  width: 300px;
-  height: 420px;
+  width: clamp(230px, 24vw, 300px);
+  height: clamp(330px, 34vw, 420px);
 
   right: 5%;
-  top: 40px;
+  top: 25px;
 
   transform: rotate(7deg);
 
@@ -448,14 +466,16 @@
 }
 
 
-/* MIDDLE IMAGE */
+/* =========================================================
+   MIDDLE IMAGE
+========================================================= */
 
 .about-image-two {
-  width: 270px;
-  height: 330px;
+  width: clamp(215px, 22vw, 270px);
+  height: clamp(270px, 28vw, 330px);
 
   right: -2%;
-  bottom: 38px;
+  bottom: 20px;
 
   transform: rotate(-7deg);
 
@@ -463,14 +483,16 @@
 }
 
 
-/* SMALL IMAGE */
+/* =========================================================
+   SMALL IMAGE
+========================================================= */
 
 .about-image-three {
-  width: 190px;
-  height: 250px;
+  width: clamp(150px, 16vw, 190px);
+  height: clamp(205px, 21vw, 250px);
 
   left: 5%;
-  bottom: 48px;
+  bottom: 28px;
 
   transform: rotate(-5deg);
 
@@ -484,18 +506,17 @@
 
 .about-brand-card {
   position: relative;
-
   z-index: 5;
 
-  width: min(100%, 470px);
+  width: min(100%, 450px);
 
-  min-height: 510px;
+  min-height: 470px;
 
-  padding: 25px;
+  padding: 22px;
 
   border: 1px solid rgba(255, 255, 255, 0.7);
 
-  border-radius: 15px;
+  border-radius: 14px;
 
   background:
     linear-gradient(
@@ -505,8 +526,8 @@
     );
 
   box-shadow:
-    0 35px 75px rgba(0, 0, 0, 0.13),
-    0 10px 25px rgba(0, 0, 0, 0.05);
+    0 30px 65px rgba(0, 0, 0, 0.12),
+    0 9px 22px rgba(0, 0, 0, 0.045);
 
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
@@ -519,10 +540,10 @@
 }
 
 .about-brand-card:hover {
-  transform: rotate(0deg) translateY(-5px);
+  transform: rotate(0deg) translateY(-4px);
 
   box-shadow:
-    0 45px 90px rgba(0, 0, 0, 0.16);
+    0 40px 80px rgba(0, 0, 0, 0.15);
 }
 
 
@@ -536,7 +557,9 @@
   align-items: center;
   justify-content: space-between;
 
-  padding-bottom: 17px;
+  gap: 15px;
+
+  padding-bottom: 14px;
 
   border-bottom: 1px solid var(--border);
 }
@@ -545,19 +568,17 @@
   color: var(--text-primary);
 
   font-size: 14px;
-
   font-weight: 900;
-
-  letter-spacing: 0.15em;
+  line-height: 1.3;
+  letter-spacing: 0.14em;
 }
 
 .about-brand-card-header span {
   color: var(--text-muted);
 
   font-size: 14px;
-
   font-weight: 800;
-
+  line-height: 1.3;
   letter-spacing: 0.1em;
 }
 
@@ -571,9 +592,9 @@
 
   align-items: center;
 
-  gap: 25px;
+  gap: 20px;
 
-  padding: 35px 0;
+  padding: 28px 0;
 }
 
 .about-brand-logo {
@@ -582,8 +603,8 @@
   align-items: center;
   justify-content: center;
 
-  width: 105px;
-  height: 105px;
+  width: 92px;
+  height: 92px;
 
   flex-shrink: 0;
 
@@ -595,8 +616,8 @@
 }
 
 .about-brand-logo img {
-  width: 86px;
-  height: 86px;
+  width: 75px;
+  height: 75px;
 
   object-fit: contain;
 }
@@ -604,14 +625,13 @@
 .about-brand-established span {
   display: block;
 
-  margin-bottom: 5px;
+  margin-bottom: 4px;
 
   color: var(--bronze);
 
   font-size: 14px;
-
   font-weight: 900;
-
+  line-height: 1.3;
   letter-spacing: 0.1em;
 }
 
@@ -620,20 +640,18 @@
 
   color: var(--text-primary);
 
-  font-size: 42px;
-
+  font-size: 38px;
   line-height: 1;
-
   letter-spacing: -0.05em;
 }
 
 .about-brand-established i {
   display: block;
 
-  width: 32px;
+  width: 30px;
   height: 1px;
 
-  margin-top: 13px;
+  margin-top: 11px;
 
   background: var(--bronze);
 }
@@ -644,24 +662,22 @@
 ========================================================= */
 
 .about-brand-statement {
-  padding: 20px 0;
+  padding: 17px 0;
 
   border-top: 1px solid var(--border);
-
   border-bottom: 1px solid var(--border);
 }
 
 .about-brand-statement > span {
   display: block;
 
-  margin-bottom: 9px;
+  margin-bottom: 7px;
 
   color: var(--bronze);
 
   font-size: 14px;
-
   font-weight: 900;
-
+  line-height: 1.3;
   letter-spacing: 0.12em;
 }
 
@@ -672,12 +688,9 @@
 
   color: var(--text-primary);
 
-  font-size: 20px;
-
+  font-size: 19px;
   line-height: 1.35;
-
-  letter-spacing: -0.025em;
-
+  letter-spacing: -0.02em;
   font-weight: 700;
 }
 
@@ -693,22 +706,20 @@
 .about-brand-principles {
   display: grid;
 
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
 
-  margin-top: 20px;
+  margin-top: 17px;
 
   border-top: 1px solid var(--border);
-
   border-left: 1px solid var(--border);
 }
 
 .about-brand-principle {
-  min-height: 100px;
+  min-height: 92px;
 
-  padding: 12px;
+  padding: 10px;
 
   border-right: 1px solid var(--border);
-
   border-bottom: 1px solid var(--border);
 
   background: rgba(247, 248, 247, 0.65);
@@ -720,10 +731,10 @@
   align-items: center;
   justify-content: center;
 
-  width: 28px;
-  height: 28px;
+  width: 26px;
+  height: 26px;
 
-  margin-bottom: 10px;
+  margin-bottom: 8px;
 
   color: var(--primary);
 }
@@ -736,22 +747,21 @@
   color: var(--text-muted);
 
   font-size: 14px;
-
   font-weight: 800;
+  line-height: 1.3;
 }
 
 .about-brand-principle strong {
   display: block;
 
-  margin-bottom: 4px;
+  margin-bottom: 3px;
 
   color: var(--text-primary);
 
   font-size: 14px;
-
   font-weight: 900;
-
-  letter-spacing: 0.07em;
+  line-height: 1.3;
+  letter-spacing: 0.06em;
 }
 
 .about-brand-principle small {
@@ -760,7 +770,6 @@
   color: var(--text-muted);
 
   font-size: 14px;
-
   line-height: 1.4;
 }
 
@@ -775,14 +784,15 @@
   align-items: center;
   justify-content: space-between;
 
-  padding-top: 17px;
+  gap: 15px;
+
+  padding-top: 14px;
 
   color: var(--text-muted);
 
   font-size: 14px;
-
   font-weight: 900;
-
+  line-height: 1.3;
   letter-spacing: 0.1em;
 }
 
@@ -792,8 +802,10 @@
   align-items: center;
   justify-content: center;
 
-  width: 34px;
-  height: 34px;
+  width: 32px;
+  height: 32px;
+
+  flex: 0 0 auto;
 
   border-radius: 50%;
 
@@ -812,18 +824,17 @@
 
   z-index: 7;
 
-  top: 28px;
-  right: -20px;
+  top: 22px;
+  right: -15px;
 
   display: flex;
-
   flex-direction: column;
 
   gap: 5px;
 
-  width: 145px;
+  width: 135px;
 
-  padding: 16px;
+  padding: 14px;
 
   border: 1px solid rgba(176, 122, 36, 0.22);
 
@@ -835,7 +846,7 @@
     );
 
   box-shadow:
-    0 18px 35px rgba(0, 0, 0, 0.08);
+    0 16px 32px rgba(0, 0, 0, 0.075);
 
   transform: rotate(4deg);
 }
@@ -844,10 +855,9 @@
   color: var(--text-primary);
 
   font-size: 14px;
-
   font-weight: 900;
-
-  letter-spacing: 0.12em;
+  line-height: 1.3;
+  letter-spacing: 0.1em;
 }
 
 .about-floating-note span:last-child {
@@ -864,16 +874,16 @@
 
   z-index: 8;
 
-  left: -28px;
-  bottom: 75px;
+  left: -20px;
+  bottom: 55px;
 
   display: flex;
 
   align-items: center;
 
-  gap: 10px;
+  gap: 9px;
 
-  padding: 13px 16px;
+  padding: 11px 14px;
 
   border: 1px solid var(--border);
 
@@ -882,12 +892,14 @@
   background: rgba(255, 255, 255, 0.94);
 
   box-shadow:
-    0 18px 35px rgba(0, 0, 0, 0.07);
+    0 16px 32px rgba(0, 0, 0, 0.065);
 }
 
 .about-floating-message-line {
-  width: 7px;
-  height: 34px;
+  width: 6px;
+  height: 30px;
+
+  flex: 0 0 auto;
 
   background: var(--bronze);
 }
@@ -900,10 +912,9 @@
   color: var(--text-muted);
 
   font-size: 14px;
-
   font-weight: 800;
-
-  letter-spacing: 0.08em;
+  line-height: 1.3;
+  letter-spacing: 0.07em;
 }
 
 .about-floating-message strong {
@@ -912,8 +923,8 @@
   color: var(--text-primary);
 
   font-size: 14px;
-
   font-weight: 900;
+  line-height: 1.3;
 }
 
 
@@ -930,12 +941,11 @@
   z-index: 6;
 
   display: flex;
-
   flex-direction: column;
 
   gap: 4px;
 
-  padding: 12px;
+  padding: 11px;
 
   border-left: 1px solid rgba(255, 255, 255, 0.6);
 
@@ -948,9 +958,8 @@
 
 .about-visual-caption span {
   font-size: 14px;
-
   font-weight: 900;
-
+  line-height: 1.3;
   letter-spacing: 0.1em;
 }
 
@@ -964,16 +973,15 @@
 
   z-index: 1;
 
-  width: 430px;
-  height: 430px;
+  width: clamp(300px, 36vw, 430px);
+  height: clamp(300px, 36vw, 430px);
 
   right: -20px;
-  top: 12px;
+  top: 5px;
 
   border: 1px solid rgba(176, 122, 36, 0.5);
 
   border-left-color: transparent;
-
   border-bottom-color: transparent;
 
   border-radius: 50%;
@@ -986,11 +994,11 @@
 
   z-index: 4;
 
-  top: 20px;
-  right: 125px;
+  top: 14px;
+  right: 105px;
 
-  width: 10px;
-  height: 10px;
+  width: 9px;
+  height: 9px;
 
   border-radius: 50%;
 
@@ -1001,108 +1009,85 @@
 }
 
 
-
-
-
 /* =========================================================
-   TABLET
+   TABLET / SMALL LAPTOP
 ========================================================= */
 
 @media (max-width: 1100px) {
 
+  .about-hero {
+    min-height: auto;
+  }
+
   .about-hero-main {
     grid-template-columns: 1fr;
 
-    gap: 60px;
+    gap: 34px;
+
+    padding:
+      48px 0
+      48px;
   }
 
   .about-hero-content {
     max-width: 850px;
   }
 
+  .about-hero-title {
+    max-width: 800px;
+
+    font-size: clamp(44px, 6vw, 64px);
+  }
+
+  .about-hero-description {
+    max-width: 680px;
+  }
+
   .about-hero-visual {
     width: 100%;
+    max-width: 650px;
 
-    max-width: 680px;
+    min-height: 480px;
 
     margin-inline: auto;
   }
 
+  .about-brand-card {
+    width: min(100%, 440px);
+    min-height: 450px;
+  }
+
+  .about-image-one {
+    width: 260px;
+    height: 365px;
+  }
+
+  .about-image-two {
+    width: 235px;
+    height: 295px;
+  }
+
+  .about-image-three {
+    width: 165px;
+    height: 220px;
+  }
 }
 
 
 /* =========================================================
-   MOBILE
+   TABLET
 ========================================================= */
 
-@media (max-width: 768px) {
-
-  .about-hero {
-    padding-top: 38px;
-  }
-
-  .about-hero-meta {
-    display: none;
-  }
+@media (max-width: 900px) {
 
   .about-hero-main {
-    padding: 50px 0 55px;
-  }
+    gap: 30px;
 
-  .about-hero-title {
-    font-size: clamp(43px, 11vw, 64px);
-  }
-
-  .about-hero-description {
-    font-size: 16px;
-  }
-
-  .about-hero-actions {
-    flex-direction: column;
-
-    align-items: stretch;
-  }
-
-  .about-hero-primary,
-  .about-hero-secondary {
-    width: 100%;
+    padding-top: 42px;
   }
 
   .about-hero-visual {
-    min-height: 560px;
-
-    margin-top: 15px;
-  }
-
-  .about-brand-card {
-    width: min(100%, 440px);
-
-    min-height: 500px;
-
-    padding: 21px;
-  }
-
-  .about-image-one {
-    width: 245px;
-    height: 350px;
-
-    right: 2%;
-  }
-
-  .about-image-two {
-    width: 220px;
-    height: 275px;
-
-    right: -4%;
-    bottom: 45px;
-  }
-
-  .about-image-three {
-    width: 155px;
-    height: 210px;
-
-    left: 0;
-    bottom: 50px;
+    min-height: 450px;
   }
 
   .about-floating-note {
@@ -1116,19 +1101,188 @@
   .about-visual-caption {
     display: none;
   }
+}
 
-  
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 768px) {
+
+  .about-hero {
+    padding-top: 28px;
+  }
+
+  .about-hero-meta {
+    display: none;
+  }
+
+  .about-hero-main {
+    padding:
+      40px 0
+      42px;
+  }
+
+  .about-hero-kicker {
+    margin-bottom: 14px;
+
+    font-size: 14px;
+    letter-spacing: 0.12em;
+  }
+
+  .about-hero-title {
+    font-size: clamp(40px, 10vw, 58px);
+    line-height: 1.01;
+    letter-spacing: -0.055em;
+  }
+
+  .about-hero-description {
+    margin-top: 18px;
+
+    font-size: 15px;
+    line-height: 1.7;
+  }
+
+  .about-hero-actions {
+    flex-direction: column;
+
+    align-items: stretch;
+
+    gap: 8px;
+
+    margin-top: 22px;
+  }
+
+  .about-hero-primary,
+  .about-hero-secondary {
+    width: 100%;
+  }
+
+  .about-hero-statement {
+    margin-top: 25px;
+    padding-top: 15px;
+  }
+
+  .about-hero-visual {
+    min-height: 470px;
+
+    margin-top: 4px;
+  }
+
+  .about-brand-card {
+    width: min(100%, 420px);
+
+    min-height: 440px;
+
+    padding: 19px;
+
+    border-radius: 12px;
+  }
+
+  .about-brand-identity {
+    gap: 18px;
+
+    padding: 26px 0;
+  }
+
+  .about-brand-logo {
+    width: 82px;
+    height: 82px;
+  }
+
+  .about-brand-logo img {
+    width: 68px;
+    height: 68px;
+  }
+
+  .about-brand-established strong {
+    font-size: 35px;
+  }
+
+  .about-brand-statement {
+    padding: 16px 0;
+  }
+
+  .about-brand-statement p {
+    font-size: 18px;
+  }
+
+  .about-brand-principle {
+    min-height: 88px;
+
+    padding: 10px;
+  }
+
+  .about-brand-principle small {
+    display: none;
+  }
+
+  .about-image-one {
+    width: 225px;
+    height: 315px;
+
+    right: 1%;
+  }
+
+  .about-image-two {
+    width: 200px;
+    height: 255px;
+
+    right: -4%;
+    bottom: 30px;
+  }
+
+  .about-image-three {
+    width: 145px;
+    height: 195px;
+
+    left: 0;
+    bottom: 35px;
+  }
+
+  .about-floating-note {
+    top: 8px;
+    right: 0;
+
+    width: 125px;
+
+    padding: 12px;
+  }
+
+  .about-floating-message {
+    left: 0;
+    bottom: 12px;
+
+    padding: 10px 12px;
+  }
+
+  .about-visual-arc {
+    width: 290px;
+    height: 290px;
+
+    right: -35px;
+  }
+
+  .about-visual-dot {
+    top: 15px;
+    right: 75px;
+  }
+
+  .about-hero-bg-word {
+    font-size: 140px;
+    bottom: 20px;
+  }
 
   .about-bottom-item {
     border-right: 0;
-
     border-bottom: 1px solid var(--border);
   }
 
   .about-bottom-final {
     justify-content: flex-start;
 
-    padding-left: 25px;
+    padding-left: 22px;
 
     border-top: 0;
   }
@@ -1136,7 +1290,6 @@
   .about-bottom-final div {
     text-align: left;
   }
-
 }
 
 
@@ -1147,105 +1300,135 @@
 @media (max-width: 480px) {
 
   .about-hero {
-    padding-top: 30px;
+    padding-top: 24px;
   }
 
   .about-hero-main {
-    padding-top: 42px;
+    padding:
+      34px 0
+      36px;
   }
 
   .about-hero-title {
-    font-size: 42px;
+    font-size: 40px;
+
+    line-height: 1.03;
+    letter-spacing: -0.05em;
   }
 
   .about-hero-description {
-    font-size: 15px;
+    margin-top: 17px;
+
+    font-size: 14px;
+    line-height: 1.65;
+  }
+
+  .about-hero-statement {
+    margin-top: 22px;
+  }
+
+  .about-hero-statement p {
+    font-size: 14px;
   }
 
   .about-hero-visual {
-    min-height: 500px;
+    min-height: 410px;
   }
 
   .about-brand-card {
-    min-height: 450px;
+    min-height: 410px;
 
-    padding: 18px;
+    padding: 17px;
 
-    border-radius: 12px;
+    border-radius: 11px;
+  }
+
+  .about-brand-card-header {
+    padding-bottom: 12px;
   }
 
   .about-brand-identity {
-    gap: 17px;
+    gap: 15px;
 
-    padding: 28px 0;
+    padding: 22px 0;
   }
 
   .about-brand-logo {
-    width: 78px;
-    height: 78px;
+    width: 72px;
+    height: 72px;
   }
 
   .about-brand-logo img {
-    width: 62px;
-    height: 62px;
+    width: 59px;
+    height: 59px;
   }
 
   .about-brand-established strong {
-    font-size: 31px;
+    font-size: 30px;
+  }
+
+  .about-brand-statement {
+    padding: 14px 0;
   }
 
   .about-brand-statement p {
     font-size: 17px;
+    line-height: 1.35;
+  }
+
+  .about-brand-principles {
+    margin-top: 14px;
   }
 
   .about-brand-principle {
-    min-height: 84px;
+    min-height: 78px;
 
-    padding: 9px;
+    padding: 8px;
   }
 
   .about-principle-icon {
-    width: 23px;
-    height: 23px;
+    width: 22px;
+    height: 22px;
 
-    margin-bottom: 6px;
+    margin-bottom: 5px;
   }
 
-  .about-brand-principle small {
-    display: none;
+  .about-brand-principle > span,
+  .about-brand-principle strong {
+    font-size: 14px;
   }
 
   .about-image-one {
-    width: 190px;
-    height: 270px;
+    width: 180px;
+    height: 255px;
 
     right: -2%;
-    top: 55px;
+    top: 48px;
   }
 
   .about-image-two {
-    width: 170px;
-    height: 220px;
+    width: 160px;
+    height: 205px;
 
     right: -6%;
-    bottom: 28px;
+    bottom: 22px;
   }
 
   .about-image-three {
-    width: 120px;
-    height: 170px;
+    width: 112px;
+    height: 160px;
 
     left: -3%;
-    bottom: 35px;
+    bottom: 28px;
   }
 
   .about-floating-note {
-    top: 10px;
+    top: 6px;
     right: 0;
 
-    width: 118px;
+    width: 115px;
 
-    padding: 12px;
+    padding: 10px;
   }
 
   .about-floating-note span {
@@ -1254,26 +1437,159 @@
 
   .about-floating-message {
     left: 0;
-    bottom: 18px;
+    bottom: 10px;
 
-    padding: 10px 12px;
+    padding: 9px 10px;
   }
 
+  .about-floating-message-line {
+    height: 28px;
+  }
+
+  .about-floating-message small,
   .about-floating-message strong {
     font-size: 14px;
   }
 
   .about-visual-arc {
-    width: 300px;
-    height: 300px;
+    width: 260px;
+    height: 260px;
 
-    right: -35px;
+    right: -40px;
+  }
+
+  .about-visual-dot {
+    top: 12px;
+    right: 60px;
+
+    width: 8px;
+    height: 8px;
   }
 
   .about-hero-bg-word {
-    font-size: 150px;
+    font-size: 125px;
 
-    bottom: 30px;
+    right: -5px;
+    bottom: 10px;
+  }
+}
+
+
+/* =========================================================
+   VERY SMALL MOBILE
+========================================================= */
+
+@media (max-width: 380px) {
+
+  .about-hero {
+    padding-top: 20px;
   }
 
+  .about-hero-main {
+    padding:
+      30px 0
+      32px;
+  }
+
+  .about-hero-title {
+    font-size: 36px;
+  }
+
+  .about-hero-description {
+    font-size: 14px;
+  }
+
+  .about-hero-visual {
+    min-height: 380px;
+  }
+
+  .about-brand-card {
+    min-height: 380px;
+
+    padding: 15px;
+  }
+
+  .about-brand-identity {
+    padding: 19px 0;
+  }
+
+  .about-brand-logo {
+    width: 64px;
+    height: 64px;
+  }
+
+  .about-brand-logo img {
+    width: 52px;
+    height: 52px;
+  }
+
+  .about-brand-established strong {
+    font-size: 28px;
+  }
+
+  .about-brand-statement p {
+    font-size: 16px;
+  }
+
+  .about-brand-principle {
+    min-height: 72px;
+    padding: 7px;
+  }
+
+  .about-brand-footer {
+    padding-top: 11px;
+  }
+
+  .about-image-one {
+    width: 160px;
+    height: 225px;
+  }
+
+  .about-image-two {
+    width: 145px;
+    height: 185px;
+  }
+
+  .about-image-three {
+    width: 100px;
+    height: 145px;
+  }
+
+  .about-floating-note {
+    width: 105px;
+    padding: 9px;
+  }
+
+  .about-floating-message {
+    max-width: 190px;
+  }
+
+  .about-visual-arc {
+    width: 230px;
+    height: 230px;
+  }
+
+  .about-hero-bg-word {
+    font-size: 110px;
+  }
+}
+
+
+/* =========================================================
+   REDUCED MOTION
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .about-brand-card,
+  .about-hero-primary,
+  .about-hero-secondary {
+    transition: none;
+  }
+
+  .about-brand-card:hover,
+  .about-hero-primary:hover,
+  .about-hero-secondary:hover {
+    transform: none;
+  }
 }

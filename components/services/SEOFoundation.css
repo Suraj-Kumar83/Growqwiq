@@ -5,9 +5,11 @@
 .seo-foundation {
   position: relative;
 
-  padding: 40px 0;
+  padding: clamp(48px, 5vw, 72px) 0;
 
   background: var(--white);
+
+  overflow: hidden;
 }
 
 
@@ -18,13 +20,15 @@
 .seo-foundation-header {
   display: grid;
 
-  grid-template-columns: 1fr 0.8fr;
+  grid-template-columns:
+    minmax(0, 1fr)
+    minmax(320px, 0.8fr);
 
   align-items: end;
 
-  gap: 80px;
+  gap: clamp(40px, 6vw, 80px);
 
-  margin-bottom: 60px;
+  margin-bottom: clamp(36px, 4vw, 52px);
 }
 
 
@@ -38,20 +42,22 @@
 
   gap: 10px;
 
-  margin-bottom: 20px;
+  margin-bottom: 17px;
 
   color: var(--primary);
 
   font-size: 14px;
-
   font-weight: 800;
+  line-height: 1.4;
 
   letter-spacing: 0.12em;
 }
 
 .seo-foundation .section-eyebrow span {
-  width: 32px;
+  width: 30px;
   height: 2px;
+
+  flex-shrink: 0;
 
   background: var(--bronze);
 }
@@ -62,17 +68,19 @@
 ========================================================= */
 
 .seo-foundation-header h2 {
+  max-width: 720px;
+
   margin: 0;
 
   color: var(--text-primary);
 
-  font-size: clamp(42px, 4.5vw, 64px);
+  font-size: clamp(38px, 4.4vw, 62px);
 
   line-height: 1.04;
 
   font-weight: 800;
 
-  letter-spacing: -0.045em;
+  letter-spacing: -0.04em;
 }
 
 .seo-foundation-header h2 span {
@@ -95,11 +103,11 @@
 
   font-size: 16px;
 
-  line-height: 1.7;
+  line-height: 1.65;
 }
 
 .seo-foundation-intro p + p {
-  margin-top: 14px;
+  margin-top: 12px;
 }
 
 
@@ -110,9 +118,10 @@
 .seo-foundation-grid {
   display: grid;
 
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns:
+    repeat(3, minmax(0, 1fr));
 
-  gap: 16px;
+  gap: 14px;
 }
 
 
@@ -123,13 +132,12 @@
 .seo-foundation-card {
   position: relative;
 
-  min-height: 365px;
+  min-height: 330px;
 
   display: flex;
-
   flex-direction: column;
 
-  padding: 28px;
+  padding: clamp(22px, 2.5vw, 28px);
 
   border: 1px solid var(--border);
 
@@ -144,12 +152,12 @@
 }
 
 .seo-foundation-card:hover {
-  transform: translateY(-5px);
+  transform: translateY(-4px);
 
   border-color: var(--border-dark);
 
   box-shadow:
-    0 20px 45px rgba(0, 77, 64, 0.08);
+    0 18px 40px rgba(0, 77, 64, 0.07);
 }
 
 
@@ -161,18 +169,17 @@
   display: flex;
 
   align-items: center;
-
   justify-content: space-between;
 
-  margin-bottom: 40px;
+  margin-bottom: 32px;
 }
 
 .seo-foundation-number {
   color: var(--bronze);
 
   font-size: 14px;
-
   font-weight: 800;
+  line-height: 1.4;
 
   letter-spacing: 0.08em;
 }
@@ -183,19 +190,21 @@
 ========================================================= */
 
 .seo-foundation-icon {
-  width: 46px;
-  height: 46px;
+  width: 44px;
+  height: 44px;
 
   display: flex;
 
   align-items: center;
   justify-content: center;
 
+  flex-shrink: 0;
+
   border-radius: 9px;
 
   color: var(--primary);
 
-  background: var(--light-green);
+  background: var(--primary-light);
 }
 
 
@@ -204,11 +213,11 @@
 ========================================================= */
 
 .seo-foundation-card h3 {
-  margin: 0 0 12px;
+  margin: 0 0 10px;
 
   color: var(--text-primary);
 
-  font-size: 23px;
+  font-size: 22px;
 
   line-height: 1.2;
 
@@ -224,7 +233,7 @@
 
   font-size: 14px;
 
-  line-height: 1.65;
+  line-height: 1.6;
 }
 
 
@@ -235,13 +244,14 @@
 .seo-foundation-points {
   display: grid;
 
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns:
+    repeat(2, minmax(0, 1fr));
 
-  gap: 9px;
+  gap: 8px 12px;
 
   margin-top: auto;
 
-  padding-top: 25px;
+  padding-top: 22px;
 }
 
 .seo-foundation-point {
@@ -251,9 +261,13 @@
 
   gap: 7px;
 
+  min-width: 0;
+
   color: var(--text-muted);
 
   font-size: 14px;
+
+  line-height: 1.4;
 }
 
 .seo-foundation-point svg {
@@ -270,15 +284,17 @@
 .seo-foundation-strip {
   display: grid;
 
-  grid-template-columns: 220px 1fr;
+  grid-template-columns:
+    minmax(190px, 220px)
+    minmax(0, 1fr);
 
   align-items: center;
 
-  gap: 35px;
+  gap: 28px;
 
-  margin-top: 18px;
+  margin-top: 14px;
 
-  padding: 25px 28px;
+  padding: 21px 24px;
 
   border: 1px solid var(--border);
 
@@ -297,9 +313,9 @@
 
   flex-direction: column;
 
-  gap: 5px;
+  gap: 4px;
 
-  padding-right: 25px;
+  padding-right: 24px;
 
   border-right: 1px solid var(--border);
 }
@@ -311,6 +327,8 @@
 
   font-weight: 800;
 
+  line-height: 1.4;
+
   letter-spacing: 0.09em;
 }
 
@@ -320,6 +338,8 @@
   font-size: 16px;
 
   font-weight: 800;
+
+  line-height: 1.4;
 }
 
 
@@ -332,7 +352,7 @@
 
   flex-wrap: wrap;
 
-  gap: 10px 18px;
+  gap: 9px 18px;
 }
 
 .seo-foundation-strip-item {
@@ -347,6 +367,8 @@
   font-size: 14px;
 
   font-weight: 600;
+
+  line-height: 1.4;
 }
 
 .seo-foundation-strip-item span {
@@ -362,41 +384,78 @@
 
 
 /* =========================================================
+   LARGE TABLET
+========================================================= */
+
+@media (max-width: 1100px) {
+
+  .seo-foundation-header {
+    gap: 42px;
+  }
+
+  .seo-foundation-card {
+    min-height: 320px;
+  }
+
+  .seo-foundation-card h3 {
+    font-size: 21px;
+  }
+
+}
+
+
+/* =========================================================
    TABLET
 ========================================================= */
 
-@media (max-width: 950px) {
+@media (max-width: 900px) {
 
   .seo-foundation {
-    padding: 40px 0;
+    padding: 48px 0;
   }
 
   .seo-foundation-header {
     grid-template-columns: 1fr;
 
-    gap: 22px;
+    gap: 18px;
 
-    margin-bottom: 45px;
+    align-items: start;
+
+    margin-bottom: 34px;
   }
 
+  .seo-foundation-intro {
+    max-width: 680px;
+  }
+
+
+  /* Two columns on tablet */
+
   .seo-foundation-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+
+    gap: 12px;
   }
 
   .seo-foundation-card {
-    min-height: 300px;
+    min-height: 310px;
   }
+
+
+  /* Strip */
 
   .seo-foundation-strip {
     grid-template-columns: 1fr;
 
-    gap: 20px;
+    gap: 16px;
+
+    padding: 20px;
   }
 
   .seo-foundation-strip-heading {
     padding-right: 0;
-
-    padding-bottom: 15px;
+    padding-bottom: 13px;
 
     border-right: 0;
 
@@ -413,17 +472,25 @@
 @media (max-width: 640px) {
 
   .seo-foundation {
-    padding: 35px 0;
+    padding: 42px 0;
   }
 
   .seo-foundation-header {
-    gap: 18px;
+    gap: 15px;
 
-    margin-bottom: 35px;
+    margin-bottom: 28px;
+  }
+
+  .seo-foundation .section-eyebrow {
+    margin-bottom: 14px;
+
+    font-size: 14px;
   }
 
   .seo-foundation-header h2 {
-    font-size: 40px;
+    font-size: clamp(34px, 9vw, 42px);
+
+    line-height: 1.06;
   }
 
   .seo-foundation-intro p {
@@ -436,44 +503,166 @@
   /* Cards */
 
   .seo-foundation-grid {
-    gap: 12px;
+    grid-template-columns: 1fr;
+
+    gap: 10px;
   }
 
   .seo-foundation-card {
-    min-height: 300px;
+    min-height: 0;
 
-    padding: 22px;
+    padding: 21px;
+
+    border-radius: 12px;
   }
 
   .seo-foundation-card-top {
-    margin-bottom: 32px;
+    margin-bottom: 26px;
+  }
+
+  .seo-foundation-number {
+    font-size: 14px;
+  }
+
+  .seo-foundation-icon {
+    width: 42px;
+    height: 42px;
   }
 
   .seo-foundation-card h3 {
+    margin-bottom: 9px;
+
     font-size: 21px;
   }
 
   .seo-foundation-card > p {
     font-size: 14px;
+
+    line-height: 1.6;
   }
 
   .seo-foundation-points {
-    gap: 8px;
+    gap: 8px 10px;
 
-    padding-top: 22px;
+    margin-top: 24px;
+
+    padding-top: 18px;
   }
 
 
   /* Strip */
 
   .seo-foundation-strip {
-    margin-top: 12px;
+    margin-top: 10px;
 
-    padding: 20px;
+    padding: 18px;
+
+    border-radius: 11px;
   }
 
   .seo-foundation-strip-items {
-    gap: 10px 15px;
+    gap: 9px 14px;
+  }
+
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 480px) {
+
+  .seo-foundation {
+    padding: 38px 0;
+  }
+
+  .seo-foundation-header {
+    margin-bottom: 25px;
+  }
+
+  .seo-foundation-header h2 {
+    font-size: 34px;
+  }
+
+  .seo-foundation-card {
+    padding: 19px;
+  }
+
+  .seo-foundation-card-top {
+    margin-bottom: 23px;
+  }
+
+  .seo-foundation-icon {
+    width: 40px;
+    height: 40px;
+  }
+
+  .seo-foundation-points {
+    grid-template-columns: 1fr 1fr;
+
+    gap: 8px;
+  }
+
+  .seo-foundation-strip {
+    padding: 16px;
+  }
+
+}
+
+
+/* =========================================================
+   EXTRA SMALL MOBILE
+========================================================= */
+
+@media (max-width: 380px) {
+
+  .seo-foundation {
+    padding: 34px 0;
+  }
+
+  .seo-foundation-header h2 {
+    font-size: 32px;
+  }
+
+  .seo-foundation-card {
+    padding: 17px;
+  }
+
+  .seo-foundation-card h3 {
+    font-size: 20px;
+  }
+
+  .seo-foundation-points {
+    grid-template-columns: 1fr;
+  }
+
+  .seo-foundation-strip-items {
+    flex-direction: column;
+
+    gap: 8px;
+  }
+
+}
+
+
+/* =========================================================
+   FOCUS STATES
+========================================================= */
+
+.seo-foundation-card:focus-within {
+  border-color: var(--primary);
+}
+
+
+/* =========================================================
+   REDUCED MOTION
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .seo-foundation-card {
+    transition: none;
   }
 
 }

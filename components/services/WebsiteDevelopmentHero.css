@@ -4,16 +4,17 @@
 
 .website-development-hero {
   position: relative;
-  overflow: hidden;
-
-  min-height: 760px;
 
   display: flex;
   align-items: center;
 
-  padding: 30px 0;
+  min-height: 680px;
+
+  padding: clamp(54px, 6vw, 82px) 0;
 
   background: var(--off-white);
+
+  overflow: hidden;
 }
 
 
@@ -27,7 +28,7 @@
 
   pointer-events: none;
 
-  opacity: 0.45;
+  opacity: 0.4;
 
   background-image:
     linear-gradient(
@@ -43,11 +44,19 @@
 
   background-size: 70px 70px;
 
-  mask-image: linear-gradient(
-    to bottom,
-    black 0%,
-    transparent 90%
-  );
+  -webkit-mask-image:
+    linear-gradient(
+      to bottom,
+      black 0%,
+      transparent 92%
+    );
+
+  mask-image:
+    linear-gradient(
+      to bottom,
+      black 0%,
+      transparent 92%
+    );
 }
 
 
@@ -57,17 +66,18 @@
 
 .website-development-hero-layout {
   position: relative;
+
   z-index: 2;
 
   display: grid;
 
   grid-template-columns:
-    minmax(0, 1.15fr)
-    minmax(380px, 0.85fr);
+    minmax(0, 1.05fr)
+    minmax(360px, 0.95fr);
 
   align-items: center;
 
-  gap: 80px;
+  gap: clamp(42px, 6vw, 76px);
 }
 
 
@@ -80,7 +90,7 @@
 
   width: 100%;
 
-  min-height: 590px;
+  min-height: 550px;
 }
 
 
@@ -95,19 +105,17 @@
   left: 30px;
 
   width: 74%;
-  height: 420px;
+  height: 390px;
 
   overflow: hidden;
-
- 
 
   background: var(--white);
 
   border: 1px solid var(--border);
 
   box-shadow:
-    0 35px 80px rgba(0, 77, 64, 0.15),
-    0 10px 30px rgba(0, 0, 0, 0.05);
+    0 30px 70px rgba(0, 77, 64, 0.14),
+    0 10px 28px rgba(0, 0, 0, 0.05);
 
   transform: rotate(-1.5deg);
 
@@ -120,8 +128,8 @@
   transform: rotate(0deg) translateY(-5px);
 
   box-shadow:
-    0 45px 90px rgba(0, 77, 64, 0.18),
-    0 15px 35px rgba(0, 0, 0, 0.06);
+    0 40px 85px rgba(0, 77, 64, 0.17),
+    0 14px 34px rgba(0, 0, 0, 0.06);
 }
 
 
@@ -130,6 +138,9 @@
 ========================================================= */
 
 .website-development-work-image {
+  width: 100%;
+  height: 100%;
+
   object-fit: contain;
   object-position: center;
 
@@ -158,7 +169,7 @@
     linear-gradient(
       to top,
       rgba(0, 59, 50, 0.72),
-      transparent 40%
+      transparent 42%
     );
 }
 
@@ -170,18 +181,21 @@
 .website-development-work-label {
   position: absolute;
 
-  left: 20px;
-  bottom: 20px;
+  left: 18px;
+  bottom: 18px;
 
   display: flex;
   align-items: center;
 
-  gap: 10px;
+  gap: 9px;
 
   color: var(--white);
 
   font-size: 14px;
+
   font-weight: 800;
+
+  line-height: 1.4;
 
   letter-spacing: 0.08em;
 }
@@ -192,12 +206,14 @@
   align-items: center;
   justify-content: center;
 
-  width: 30px;
-  height: 30px;
+  width: 29px;
+  height: 29px;
 
-
+  flex-shrink: 0;
 
   background: var(--bronze);
+
+  color: var(--white);
 
   font-size: 14px;
 }
@@ -212,14 +228,12 @@
 
   overflow: hidden;
 
-
-
   background: var(--white);
 
   border: 1px solid var(--border);
 
   box-shadow:
-    0 20px 50px rgba(0, 77, 64, 0.12);
+    0 18px 45px rgba(0, 77, 64, 0.11);
 
   transition:
     transform 0.45s ease,
@@ -230,18 +244,20 @@
   z-index: 10;
 
   box-shadow:
-    0 30px 65px rgba(0, 77, 64, 0.18);
+    0 28px 62px rgba(0, 77, 64, 0.17);
 }
 
 
-/* Card 02 */
+/* =========================================================
+   CARD 02
+========================================================= */
 
 .website-development-work-card-one {
   top: 0;
   right: 5px;
 
-  width: 220px;
-  height: 145px;
+  width: 210px;
+  height: 140px;
 
   transform: rotate(2.5deg);
 }
@@ -251,14 +267,16 @@
 }
 
 
-/* Card 03 */
+/* =========================================================
+   CARD 03
+========================================================= */
 
 .website-development-work-card-two {
   right: 0;
-  bottom: 90px;
+  bottom: 82px;
 
-  width: 245px;
-  height: 165px;
+  width: 230px;
+  height: 158px;
 
   transform: rotate(-2deg);
 }
@@ -268,14 +286,16 @@
 }
 
 
-/* Card 04 */
+/* =========================================================
+   CARD 04
+========================================================= */
 
 .website-development-work-card-three {
   left: 0;
-  bottom: 25px;
+  bottom: 22px;
 
-  width: 205px;
-  height: 140px;
+  width: 195px;
+  height: 132px;
 
   transform: rotate(2deg);
 }
@@ -285,14 +305,16 @@
 }
 
 
-/* Card 05 */
+/* =========================================================
+   CARD 05
+========================================================= */
 
 .website-development-work-card-four {
-  left: 245px;
+  left: 230px;
   bottom: 0;
 
-  width: 220px;
-  height: 145px;
+  width: 210px;
+  height: 140px;
 
   transform: rotate(-1deg);
 }
@@ -310,14 +332,14 @@
   position: absolute;
   inset: 0;
 
+  pointer-events: none;
+
   background:
     linear-gradient(
       135deg,
       rgba(0, 77, 64, 0.08),
       transparent 60%
     );
-
-  pointer-events: none;
 }
 
 
@@ -328,22 +350,23 @@
 .website-development-work-number {
   position: absolute;
 
-  top: 10px;
-  left: 10px;
+  top: 9px;
+  left: 9px;
 
   width: 27px;
   height: 27px;
 
   display: flex;
+
   align-items: center;
   justify-content: center;
-
 
   background: rgba(255, 255, 255, 0.94);
 
   color: var(--primary);
 
   font-size: 14px;
+
   font-weight: 800;
 }
 
@@ -355,32 +378,31 @@
 .website-development-work-badge {
   position: absolute;
 
-  right: 45px;
-  top: 235px;
+  right: 42px;
+  top: 220px;
 
   z-index: 12;
 
   display: flex;
+
   align-items: center;
 
-  gap: 10px;
+  gap: 9px;
 
-  padding: 12px 15px;
-
- 
+  padding: 11px 14px;
 
   background: var(--primary);
 
   color: var(--white);
 
   box-shadow:
-    0 15px 35px rgba(0, 77, 64, 0.2);
+    0 14px 32px rgba(0, 77, 64, 0.19);
 
   transform: rotate(2deg);
 }
 
 .website-development-work-badge strong {
-  font-size: 25px;
+  font-size: 24px;
 
   line-height: 1;
 
@@ -403,7 +425,7 @@
 ========================================================= */
 
 .website-development-hero-content {
-  max-width: 590px;
+  max-width: 600px;
 }
 
 
@@ -413,23 +435,29 @@
 
 .website-development-hero-eyebrow {
   display: flex;
+
   align-items: center;
 
   gap: 10px;
 
-  margin-bottom: 24px;
+  margin-bottom: 20px;
 
   color: var(--primary);
 
   font-size: 14px;
+
   font-weight: 800;
+
+  line-height: 1.4;
 
   letter-spacing: 0.12em;
 }
 
 .website-development-hero-eyebrow span {
-  width: 34px;
+  width: 32px;
   height: 2px;
+
+  flex-shrink: 0;
 
   background: var(--bronze);
 }
@@ -444,7 +472,7 @@
 
   color: var(--text-primary);
 
-  font-size: clamp(48px, 5vw, 70px);
+  font-size: clamp(44px, 5vw, 68px);
 
   line-height: 1.02;
 
@@ -463,13 +491,13 @@
 ========================================================= */
 
 .website-development-hero-content > p {
-  max-width: 530px;
+  max-width: 540px;
 
-  margin-top: 28px;
+  margin: 24px 0 0;
 
   color: var(--text-secondary);
 
-  font-size: 17px;
+  font-size: 16px;
 
   line-height: 1.7;
 }
@@ -481,17 +509,18 @@
 
 .website-development-hero-actions {
   display: flex;
+
   align-items: center;
 
-  gap: 25px;
+  gap: 14px;
 
-  margin-top: 34px;
+  margin-top: 30px;
 }
 
 .website-development-hero-actions .btn {
-  min-height: 52px;
+  min-height: 50px;
 
-  padding-inline: 22px;
+  padding-inline: 21px;
 }
 
 
@@ -501,17 +530,28 @@
 
 .website-development-hero-work-link {
   display: inline-flex;
+
   align-items: center;
+  justify-content: center;
+
   gap: 8px;
-  padding: 12px 18px;
+
+  min-height: 50px;
+
+  padding: 12px 17px;
 
   color: var(--text-primary);
+
   font-size: 14px;
+
   font-weight: 800;
+
+  line-height: 1.4;
+
   text-decoration: none;
 
   border: 1px solid var(--primary);
-  
+
   background: transparent;
 
   transition:
@@ -522,9 +562,18 @@
 
 .website-development-hero-work-link:hover {
   color: var(--white);
+
   background: var(--primary);
-  gap: 12px;
+
+  gap: 11px;
 }
+
+.website-development-hero-work-link:focus-visible {
+  outline: 2px solid var(--bronze);
+
+  outline-offset: 3px;
+}
+
 
 /* =========================================================
    CAPABILITIES
@@ -533,9 +582,10 @@
 .website-development-hero-capabilities {
   display: flex;
 
-  margin-top: 42px;
+  margin-top: 36px;
 
   border-top: 1px solid var(--border);
+
   border-bottom: 1px solid var(--border);
 }
 
@@ -543,11 +593,12 @@
   flex: 1;
 
   display: flex;
+
   flex-direction: column;
 
-  gap: 5px;
+  gap: 4px;
 
-  padding: 17px 15px;
+  padding: 15px 12px;
 }
 
 .website-development-hero-capabilities > div + div {
@@ -560,6 +611,8 @@
   font-size: 14px;
 
   font-weight: 800;
+
+  line-height: 1.4;
 }
 
 .website-development-hero-capabilities span {
@@ -569,7 +622,9 @@
 
   font-weight: 800;
 
-  letter-spacing: 0.08em;
+  line-height: 1.4;
+
+  letter-spacing: 0.07em;
 }
 
 
@@ -580,9 +635,9 @@
 .website-development-hero-note {
   display: flex;
 
-  gap: 12px;
+  gap: 11px;
 
-  margin-top: 25px;
+  margin-top: 21px;
 }
 
 .website-development-hero-note-line {
@@ -603,6 +658,7 @@
   line-height: 1.6;
 }
 
+
 /* =========================================================
    FREE WEBSITE AUDIT CARD
 ========================================================= */
@@ -611,20 +667,20 @@
   position: relative;
 
   display: flex;
+
   align-items: center;
 
-  gap: 15px;
+  gap: 13px;
 
   width: 100%;
 
-  margin-top: 28px;
-  padding: 16px 18px;
+  margin-top: 24px;
+
+  padding: 14px 16px;
 
   border: 1px solid var(--border);
 
   border-left: 3px solid var(--bronze);
-
- 
 
   background: var(--white);
 
@@ -633,7 +689,7 @@
   text-decoration: none;
 
   box-shadow:
-    0 10px 30px rgba(0, 77, 64, 0.06);
+    0 9px 26px rgba(0, 77, 64, 0.055);
 
   transition:
     transform 0.3s ease,
@@ -647,7 +703,13 @@
   border-color: var(--bronze);
 
   box-shadow:
-    0 18px 40px rgba(0, 77, 64, 0.1);
+    0 16px 36px rgba(0, 77, 64, 0.09);
+}
+
+.website-development-audit-card:focus-visible {
+  outline: 2px solid var(--bronze);
+
+  outline-offset: 3px;
 }
 
 
@@ -656,15 +718,15 @@
 ========================================================= */
 
 .website-development-audit-icon {
-  flex-shrink: 0;
-
-  width: 44px;
-  height: 44px;
+  width: 42px;
+  height: 42px;
 
   display: flex;
+
   align-items: center;
   justify-content: center;
 
+  flex-shrink: 0;
 
   color: var(--primary);
 
@@ -680,6 +742,7 @@
   min-width: 0;
 
   display: flex;
+
   flex-direction: column;
 
   gap: 3px;
@@ -689,7 +752,10 @@
   color: var(--bronze);
 
   font-size: 14px;
+
   font-weight: 800;
+
+  line-height: 1.4;
 
   letter-spacing: 0.08em;
 }
@@ -698,6 +764,7 @@
   color: var(--text-primary);
 
   font-size: 16px;
+
   font-weight: 800;
 
   line-height: 1.3;
@@ -711,6 +778,7 @@
   color: var(--text-muted);
 
   font-size: 14px;
+
   line-height: 1.5;
 }
 
@@ -720,14 +788,15 @@
 ========================================================= */
 
 .website-development-audit-arrow {
-  flex-shrink: 0;
+  width: 36px;
+  height: 36px;
 
-  width: 38px;
-  height: 38px;
+  flex-shrink: 0;
 
   margin-left: auto;
 
   display: flex;
+
   align-items: center;
   justify-content: center;
 
@@ -749,28 +818,188 @@
   background: var(--bronze);
 }
 
+
+/* =========================================================
+   LARGE TABLET
+========================================================= */
+
+@media (max-width: 1150px) {
+
+  .website-development-hero-layout {
+    grid-template-columns:
+      minmax(0, 1fr)
+      minmax(330px, 0.85fr);
+
+    gap: 42px;
+  }
+
+  .website-development-work {
+    min-height: 500px;
+  }
+
+  .website-development-work-main {
+    width: 76%;
+
+    height: 360px;
+  }
+
+  .website-development-work-card-one {
+    width: 190px;
+    height: 128px;
+  }
+
+  .website-development-work-card-two {
+    width: 210px;
+    height: 145px;
+  }
+
+  .website-development-work-card-three {
+    width: 180px;
+    height: 122px;
+  }
+
+  .website-development-work-card-four {
+    left: 205px;
+
+    width: 190px;
+    height: 128px;
+  }
+
+  .website-development-work-badge {
+    right: 25px;
+
+    top: 205px;
+  }
+
+}
+
+
 /* =========================================================
    TABLET
 ========================================================= */
 
-@media (max-width: 1100px) {
+@media (max-width: 950px) {
+
+  .website-development-hero {
+    min-height: auto;
+  }
 
   .website-development-hero-layout {
     grid-template-columns: 1fr;
 
-    gap: 70px;
+    gap: 54px;
   }
 
   .website-development-hero-content {
     max-width: 760px;
+
+    order: 1;
   }
 
   .website-development-work {
+    order: 2;
+
     max-width: 800px;
 
     margin-inline: auto;
+  }
 
-    width: 100%;
+}
+
+
+/* =========================================================
+   SMALL TABLET
+========================================================= */
+
+@media (max-width: 700px) {
+
+  .website-development-hero {
+    padding: 50px 0 44px;
+  }
+
+  .website-development-hero-layout {
+    gap: 42px;
+  }
+
+  .website-development-hero-content h1 {
+    font-size: clamp(40px, 8.5vw, 54px);
+  }
+
+  .website-development-hero-content > p {
+    font-size: 15px;
+
+    line-height: 1.65;
+  }
+
+  .website-development-hero-actions {
+    flex-wrap: wrap;
+
+    margin-top: 25px;
+  }
+
+  .website-development-work {
+    min-height: 450px;
+  }
+
+  .website-development-work-main {
+    top: 20px;
+    left: 15px;
+
+    width: 77%;
+
+    height: 290px;
+  }
+
+  .website-development-work-card-one {
+    top: 0;
+    right: 0;
+
+    width: 150px;
+    height: 102px;
+  }
+
+  .website-development-work-card-two {
+    right: 0;
+    bottom: 65px;
+
+    width: 170px;
+    height: 116px;
+  }
+
+  .website-development-work-card-three {
+    left: 0;
+    bottom: 12px;
+
+    width: 145px;
+    height: 100px;
+  }
+
+  .website-development-work-card-four {
+    left: 150px;
+    bottom: 0;
+
+    width: 155px;
+    height: 103px;
+  }
+
+  .website-development-work-badge {
+    right: 12px;
+    top: 160px;
+
+    padding: 9px 11px;
+  }
+
+  .website-development-work-badge strong {
+    font-size: 20px;
+  }
+
+  .website-development-work-label {
+    left: 12px;
+    bottom: 12px;
+  }
+
+  .website-development-audit-card {
+    margin-top: 20px;
   }
 
 }
@@ -780,78 +1009,63 @@
    MOBILE
 ========================================================= */
 
-@media (max-width: 640px) {
+@media (max-width: 600px) {
 
   .website-development-hero {
-    min-height: auto;
-
-    padding: 20px 0 15px;
+    padding: 44px 0 38px;
   }
-
-
-  .website-development-hero-layout {
-    gap: 50px;
-  }
-
-
-  /* Content */
 
   .website-development-hero-eyebrow {
-    font-size: 14px;
+    gap: 8px;
 
-    margin-bottom: 8px;
+    margin-bottom: 13px;
+
+    font-size: 14px;
   }
 
   .website-development-hero-content h1 {
-    font-size: 43px;
+    font-size: clamp(38px, 10vw, 48px);
 
     letter-spacing: -0.04em;
   }
 
   .website-development-hero-content > p {
-    margin-top: 20px;
+    margin-top: 17px;
 
     font-size: 14px;
-
-    line-height: 1.65;
   }
 
 
-  /* Buttons */
+  /* Actions */
 
   .website-development-hero-actions {
     flex-direction: column;
 
     align-items: stretch;
 
-    gap: 12px;
+    gap: 9px;
 
-    margin-top: 27px;
+    margin-top: 23px;
   }
 
-  .website-development-hero-actions .btn {
+  .website-development-hero-actions .btn,
+  .website-development-hero-work-link {
     width: 100%;
   }
 
   .website-development-hero-work-link {
     min-height: 48px;
-
-    justify-content: center;
-
-    border: 1px solid var(--border);
-
-   
   }
 
 
   /* Capabilities */
 
   .website-development-hero-capabilities {
-    margin-top: 32px;
+    margin-top: 27px;
   }
 
   .website-development-hero-capabilities > div {
-    padding: 14px 7px;
+    padding: 13px 6px;
 
     text-align: center;
 
@@ -864,66 +1078,65 @@
   }
 
 
+  /* Note */
+
+  .website-development-hero-note {
+    margin-top: 18px;
+  }
+
+
   /* Work */
 
   .website-development-work {
-    min-height: 430px;
+    min-height: 400px;
   }
 
   .website-development-work-main {
-    top: 20px;
-    left: 10px;
+    top: 17px;
+    left: 8px;
 
     width: 78%;
-    height: 270px;
 
+    height: 255px;
   }
 
-
   .website-development-work-card-one {
-    top: 0;
-    right: 0;
-
     width: 125px;
-    height: 90px;
+    height: 88px;
   }
 
   .website-development-work-card-two {
-    right: 0;
-    bottom: 75px;
+    bottom: 60px;
 
-    width: 145px;
-    height: 100px;
+    width: 142px;
+    height: 98px;
   }
 
   .website-development-work-card-three {
-    left: 0;
-    bottom: 15px;
+    bottom: 10px;
 
-    width: 125px;
-    height: 90px;
+    width: 120px;
+    height: 84px;
   }
 
   .website-development-work-card-four {
-    left: 145px;
-    bottom: 0;
+    left: 128px;
 
-    width: 135px;
-    height: 90px;
+    width: 130px;
+    height: 88px;
   }
 
-
   .website-development-work-badge {
-    right: 15px;
-    top: 170px;
+    right: 8px;
+    top: 142px;
 
-    padding: 9px 11px;
+    padding: 8px 10px;
 
-    gap: 7px;
+    gap: 6px;
   }
 
   .website-development-work-badge strong {
-    font-size: 20px;
+    font-size: 18px;
   }
 
   .website-development-work-badge span {
@@ -931,54 +1144,200 @@
   }
 
   .website-development-work-label {
-    left: 12px;
-    bottom: 12px;
+    left: 10px;
+    bottom: 10px;
+
+    gap: 7px;
+  }
+
+  .website-development-work-label span {
+    width: 25px;
+    height: 25px;
+  }
+
+
+  /* Audit */
+
+  .website-development-audit-card {
+    align-items: flex-start;
+
+    gap: 9px;
+
+    margin-top: 19px;
+
+    padding: 13px;
+  }
+
+  .website-development-audit-icon {
+    width: 39px;
+    height: 39px;
+  }
+
+  .website-development-audit-content > strong {
+    font-size: 14px;
+  }
+
+  .website-development-audit-content > p {
+    font-size: 14px;
+  }
+
+  .website-development-audit-arrow {
+    width: 32px;
+    height: 32px;
+  }
+
+  .website-development-audit-arrow svg {
+    width: 16px;
+    height: 16px;
+  }
+
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 420px) {
+
+  .website-development-hero {
+    padding: 38px 0 34px;
+  }
+
+  .website-development-hero-layout {
+    gap: 36px;
+  }
+
+  .website-development-hero-content h1 {
+    font-size: 36px;
+  }
+
+  .website-development-hero-capabilities > div {
+    padding-inline: 4px;
+  }
+
+  .website-development-work {
+    min-height: 350px;
+  }
+
+  .website-development-work-main {
+    top: 14px;
+    left: 5px;
+
+    width: 79%;
+
+    height: 220px;
+  }
+
+  .website-development-work-card-one {
+    width: 105px;
+    height: 75px;
+  }
+
+  .website-development-work-card-two {
+    bottom: 50px;
+
+    width: 120px;
+    height: 82px;
+  }
+
+  .website-development-work-card-three {
+    width: 105px;
+    height: 74px;
+  }
+
+  .website-development-work-card-four {
+    left: 108px;
+
+    width: 112px;
+    height: 76px;
+  }
+
+  .website-development-work-badge {
+    right: 5px;
+    top: 120px;
+
+    padding: 7px 8px;
+  }
+
+  .website-development-work-badge strong {
+    font-size: 16px;
+  }
+
+  .website-development-work-label {
+    left: 8px;
+    bottom: 8px;
 
     font-size: 14px;
   }
 
-  .website-development-work-label span {
-    width: 26px;
-    height: 26px;
+}
+
+
+/* =========================================================
+   EXTRA SMALL
+========================================================= */
+
+@media (max-width: 360px) {
+
+  .website-development-hero {
+    padding: 34px 0 30px;
   }
 
-  .website-development-audit-card {
-  align-items: flex-start;
+  .website-development-hero-content h1 {
+    font-size: 34px;
+  }
 
-  gap: 10px;
+  .website-development-work {
+    min-height: 325px;
+  }
 
-  margin-top: 22px;
+  .website-development-work-main {
+    height: 200px;
+  }
 
-  padding: 14px;
+  .website-development-work-card-one {
+    width: 95px;
+    height: 68px;
+  }
+
+  .website-development-work-card-two {
+    width: 108px;
+    height: 74px;
+  }
+
+  .website-development-work-card-three {
+    width: 95px;
+    height: 68px;
+  }
+
+  .website-development-work-card-four {
+    left: 98px;
+
+    width: 102px;
+    height: 69px;
+  }
+
+  .website-development-work-badge {
+    top: 110px;
+  }
+
 }
 
-.website-development-audit-icon {
-  width: 40px;
-  height: 40px;
-}
 
-.website-development-audit-content > span {
-  font-size: 14px;
-}
+/* =========================================================
+   REDUCED MOTION
+========================================================= */
 
-.website-development-audit-content > strong {
-  font-size: 14px;
-}
+@media (prefers-reduced-motion: reduce) {
 
-.website-development-audit-content > p {
-  font-size: 14px;
-  line-height: 1.5;
-}
-
-.website-development-audit-arrow {
-  width: 32px;
-  height: 32px;
-}
-
-.website-development-audit-arrow svg {
-  width: 16px;
-  height: 16px;
-}
+  .website-development-work-main,
+  .website-development-work-image,
+  .website-development-work-card,
+  .website-development-hero-work-link,
+  .website-development-audit-card,
+  .website-development-audit-arrow {
+    transition: none;
+  }
 
 }
-

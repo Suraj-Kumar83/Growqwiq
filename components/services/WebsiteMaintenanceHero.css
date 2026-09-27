@@ -5,16 +5,16 @@
 .website-maintenance-hero {
   position: relative;
 
-  overflow: hidden;
-
-  min-height: 780px;
-
   display: flex;
   align-items: center;
 
-  padding: 45px 0;
+  min-height: 680px;
+
+  padding: clamp(54px, 6vw, 82px) 0;
 
   background: var(--off-white);
+
+  overflow: hidden;
 }
 
 
@@ -44,11 +44,19 @@
 
   background-size: 70px 70px;
 
-  mask-image: linear-gradient(
-    to bottom,
-    black 0%,
-    transparent 92%
-  );
+  -webkit-mask-image:
+    linear-gradient(
+      to bottom,
+      black 0%,
+      transparent 92%
+    );
+
+  mask-image:
+    linear-gradient(
+      to bottom,
+      black 0%,
+      transparent 92%
+    );
 }
 
 
@@ -58,17 +66,18 @@
 
 .website-maintenance-hero-layout {
   position: relative;
+
   z-index: 2;
 
   display: grid;
 
   grid-template-columns:
-    minmax(0, 1.1fr)
-    minmax(0, 1fr);
+    minmax(0, 1.05fr)
+    minmax(360px, 0.95fr);
 
   align-items: center;
 
-  gap: 75px;
+  gap: clamp(42px, 6vw, 76px);
 }
 
 
@@ -77,7 +86,7 @@
 ========================================================= */
 
 .website-maintenance-hero-content {
-  max-width: 700px;
+  max-width: 650px;
 }
 
 
@@ -87,11 +96,12 @@
 
 .website-maintenance-hero-eyebrow {
   display: flex;
+
   align-items: center;
 
   gap: 10px;
 
-  margin-bottom: 24px;
+  margin-bottom: 20px;
 
   color: var(--primary);
 
@@ -99,11 +109,13 @@
 
   font-weight: 800;
 
+  line-height: 1.4;
+
   letter-spacing: 0.12em;
 }
 
 .website-maintenance-hero-eyebrow span {
-  width: 34px;
+  width: 32px;
   height: 2px;
 
   flex-shrink: 0;
@@ -121,7 +133,7 @@
 
   color: var(--text-primary);
 
-  font-size: clamp(48px, 5vw, 70px);
+  font-size: clamp(44px, 5vw, 68px);
 
   line-height: 1.02;
 
@@ -142,11 +154,11 @@
 .website-maintenance-hero-description {
   max-width: 590px;
 
-  margin: 28px 0 0;
+  margin: 24px 0 0;
 
   color: var(--text-secondary);
 
-  font-size: 17px;
+  font-size: 16px;
 
   line-height: 1.7;
 }
@@ -158,40 +170,48 @@
 
 .website-maintenance-hero-actions {
   display: flex;
+
   align-items: center;
 
-  gap: 24px;
+  gap: 14px;
 
-  margin-top: 34px;
+  margin-top: 30px;
 }
 
 .website-maintenance-hero-actions .btn {
-  min-height: 52px;
+  min-height: 50px;
 
-  padding-inline: 22px;
+  padding-inline: 21px;
 }
 
 
-/* Secondary CTA */
+/* =========================================================
+   SECONDARY CTA
+========================================================= */
 
 .website-maintenance-hero-secondary {
   display: inline-flex;
+
   align-items: center;
   justify-content: center;
 
   gap: 8px;
 
-  padding: 14px 20px;
+  min-height: 50px;
+
+  padding: 12px 17px;
 
   color: var(--text-primary);
 
   font-size: 14px;
+
   font-weight: 800;
+
+  line-height: 1.4;
 
   text-decoration: none;
 
   border: 1px solid var(--primary);
-  
 
   background: transparent;
 
@@ -209,8 +229,15 @@
 
   border-color: var(--primary);
 
-  gap: 12px;
+  gap: 11px;
 }
+
+.website-maintenance-hero-secondary:focus-visible {
+  outline: 2px solid var(--bronze);
+
+  outline-offset: 3px;
+}
+
 
 /* =========================================================
    PLATFORM LINE
@@ -218,13 +245,14 @@
 
 .website-maintenance-platforms {
   display: flex;
+
   align-items: center;
 
-  gap: 18px;
+  gap: 16px;
 
-  margin-top: 32px;
+  margin-top: 30px;
 
-  padding-top: 22px;
+  padding-top: 20px;
 
   border-top: 1px solid var(--border);
 }
@@ -236,14 +264,19 @@
 
   font-weight: 800;
 
+  line-height: 1.4;
+
   letter-spacing: 0.08em;
 }
 
 .website-maintenance-platform-list {
   display: flex;
+
   align-items: center;
 
-  gap: 10px;
+  flex-wrap: wrap;
+
+  gap: 9px;
 }
 
 .website-maintenance-platform-list strong {
@@ -252,11 +285,15 @@
   font-size: 14px;
 
   font-weight: 700;
+
+  line-height: 1.4;
 }
 
 .website-maintenance-platform-list i {
   width: 4px;
   height: 4px;
+
+  flex-shrink: 0;
 
   border-radius: 50%;
 
@@ -271,15 +308,15 @@
 .website-maintenance-hero-note {
   display: flex;
 
-  gap: 12px;
+  gap: 11px;
 
-  margin-top: 24px;
+  margin-top: 20px;
 }
 
 .website-maintenance-hero-note-line {
-  flex-shrink: 0;
-
   width: 2px;
+
+  flex-shrink: 0;
 
   background: var(--bronze);
 }
@@ -304,9 +341,10 @@
 .website-maintenance-hero-visual {
   position: relative;
 
-  min-height: 590px;
+  min-height: 550px;
 
   display: flex;
+
   align-items: center;
   justify-content: center;
 }
@@ -321,19 +359,19 @@
 
   width: 100%;
 
-  max-width: 700px;
+  max-width: 660px;
 
-  padding: 11px;
+  padding: 10px;
 
   border: 1px solid var(--border);
 
-  border-radius: 20px;
+  border-radius: 18px;
 
   background: var(--white);
 
   box-shadow:
-    0 35px 90px rgba(0, 77, 64, 0.14),
-    0 10px 30px rgba(0, 0, 0, 0.04);
+    0 30px 80px rgba(0, 77, 64, 0.13),
+    0 10px 28px rgba(0, 0, 0, 0.04);
 
   transform: rotate(-1deg);
 
@@ -346,8 +384,8 @@
   transform: rotate(0deg) translateY(-5px);
 
   box-shadow:
-    0 45px 100px rgba(0, 77, 64, 0.17),
-    0 15px 35px rgba(0, 0, 0, 0.05);
+    0 40px 90px rgba(0, 77, 64, 0.16),
+    0 14px 34px rgba(0, 0, 0, 0.05);
 }
 
 
@@ -364,12 +402,15 @@
 
   overflow: hidden;
 
-  border-radius: 13px;
+  border-radius: 12px;
 
   background: var(--surface);
 }
 
 .website-maintenance-image {
+  width: 100%;
+  height: 100%;
+
   object-fit: contain;
 
   object-position: center;
@@ -411,33 +452,37 @@
 .website-maintenance-update-card {
   position: absolute;
 
-  left: -32px;
-  bottom: 55px;
+  left: -28px;
+  bottom: 48px;
 
   display: flex;
+
   align-items: center;
 
-  gap: 12px;
+  gap: 11px;
 
-  padding: 13px 16px;
+  padding: 12px 14px;
 
   border: 1px solid var(--border);
 
-  border-radius: 11px;
+  border-radius: 10px;
 
   background: rgba(255, 255, 255, 0.97);
 
   box-shadow:
-    0 18px 45px rgba(0, 77, 64, 0.12);
+    0 16px 40px rgba(0, 77, 64, 0.11);
 }
 
 .website-maintenance-update-icon {
-  width: 38px;
-  height: 38px;
+  width: 37px;
+  height: 37px;
 
   display: flex;
+
   align-items: center;
   justify-content: center;
+
+  flex-shrink: 0;
 
   border-radius: 8px;
 
@@ -448,6 +493,7 @@
 
 .website-maintenance-update-card div:last-child {
   display: flex;
+
   flex-direction: column;
 
   gap: 3px;
@@ -460,6 +506,8 @@
 
   font-weight: 800;
 
+  line-height: 1.4;
+
   letter-spacing: 0.07em;
 }
 
@@ -469,6 +517,8 @@
   font-size: 14px;
 
   font-weight: 800;
+
+  line-height: 1.3;
 }
 
 
@@ -479,30 +529,31 @@
 .website-maintenance-stat-card {
   position: absolute;
 
-  top: 45px;
-  right: -28px;
+  top: 35px;
+  right: -24px;
 
   display: flex;
+
   align-items: center;
 
-  gap: 10px;
+  gap: 9px;
 
-  padding: 13px 16px;
+  padding: 12px 14px;
 
-  border-radius: 11px;
+  border-radius: 10px;
 
   color: var(--white);
 
   background: var(--primary);
 
   box-shadow:
-    0 18px 40px rgba(0, 77, 64, 0.2);
+    0 16px 36px rgba(0, 77, 64, 0.18);
 
   transform: rotate(2deg);
 }
 
 .website-maintenance-stat-card strong {
-  font-size: 27px;
+  font-size: 25px;
 
   line-height: 1;
 
@@ -527,31 +578,33 @@
 .website-maintenance-platform-card {
   position: absolute;
 
-  right: 25px;
-  bottom: -25px;
+  right: 22px;
+  bottom: -20px;
 
-  padding: 14px 17px;
+  padding: 12px 15px;
 
   border: 1px solid var(--border);
 
-  border-radius: 10px;
+  border-radius: 9px;
 
   background: var(--white);
 
   box-shadow:
-    0 15px 40px rgba(0, 77, 64, 0.1);
+    0 14px 36px rgba(0, 77, 64, 0.09);
 }
 
 .website-maintenance-platform-card span {
   display: block;
 
-  margin-bottom: 5px;
+  margin-bottom: 4px;
 
   color: var(--bronze);
 
   font-size: 14px;
 
   font-weight: 800;
+
+  line-height: 1.4;
 
   letter-spacing: 0.08em;
 }
@@ -576,46 +629,51 @@
 
   left: 10px;
   right: 10px;
-  bottom: -75px;
+
+  bottom: -70px;
 
   display: grid;
 
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns:
+    repeat(3, minmax(0, 1fr));
 
   border: 1px solid var(--border);
 
-  border-radius: 12px;
+  border-radius: 11px;
 
   background: var(--white);
 
   box-shadow:
-    0 15px 40px rgba(0, 77, 64, 0.08);
+    0 14px 38px rgba(0, 77, 64, 0.075);
 
   overflow: hidden;
 }
 
 .website-maintenance-capability {
   display: flex;
+
   align-items: center;
 
-  gap: 10px;
+  gap: 9px;
 
-  padding: 15px;
+  padding: 14px;
 }
 
-.website-maintenance-capability + .website-maintenance-capability {
+.website-maintenance-capability
++ .website-maintenance-capability {
   border-left: 1px solid var(--border);
 }
 
 .website-maintenance-capability-icon {
-  flex-shrink: 0;
-
-  width: 34px;
-  height: 34px;
+  width: 33px;
+  height: 33px;
 
   display: flex;
+
   align-items: center;
   justify-content: center;
+
+  flex-shrink: 0;
 
   border-radius: 8px;
 
@@ -628,6 +686,7 @@
   min-width: 0;
 
   display: flex;
+
   flex-direction: column;
 
   gap: 2px;
@@ -638,7 +697,7 @@
 
   font-size: 14px;
 
-  line-height: 1.2;
+  line-height: 1.25;
 
   font-weight: 800;
 }
@@ -648,7 +707,44 @@
 
   font-size: 14px;
 
-  line-height: 1.2;
+  line-height: 1.3;
+}
+
+
+/* =========================================================
+   LARGE TABLET
+========================================================= */
+
+@media (max-width: 1150px) {
+
+  .website-maintenance-hero-layout {
+    grid-template-columns:
+      minmax(0, 1fr)
+      minmax(330px, 0.9fr);
+
+    gap: 42px;
+  }
+
+  .website-maintenance-hero-content {
+    max-width: 620px;
+  }
+
+  .website-maintenance-hero-content h1 {
+    font-size: clamp(42px, 5vw, 60px);
+  }
+
+  .website-maintenance-hero-visual {
+    min-height: 500px;
+  }
+
+  .website-maintenance-update-card {
+    left: -15px;
+  }
+
+  .website-maintenance-stat-card {
+    right: -12px;
+  }
+
 }
 
 
@@ -656,16 +752,18 @@
    TABLET
 ========================================================= */
 
-@media (max-width: 1050px) {
+@media (max-width: 950px) {
 
   .website-maintenance-hero {
-    padding: 25px 0 30px;
+    min-height: auto;
+
+    padding: 52px 0 74px;
   }
 
   .website-maintenance-hero-layout {
     grid-template-columns: 1fr;
 
-    gap: 70px;
+    gap: 48px;
   }
 
   .website-maintenance-hero-content {
@@ -673,11 +771,76 @@
   }
 
   .website-maintenance-hero-visual {
-    min-height: 600px;
+    min-height: 500px;
+
+    max-width: 780px;
+
+    width: 100%;
+
+    margin-inline: auto;
+  }
+
+}
+
+
+/* =========================================================
+   SMALL TABLET
+========================================================= */
+
+@media (max-width: 700px) {
+
+  .website-maintenance-hero {
+    padding: 46px 0 76px;
+  }
+
+  .website-maintenance-hero-layout {
+    gap: 40px;
+  }
+
+  .website-maintenance-hero-eyebrow {
+    margin-bottom: 14px;
+  }
+
+  .website-maintenance-hero-content h1 {
+    font-size: clamp(40px, 8.5vw, 54px);
+  }
+
+  .website-maintenance-hero-description {
+    margin-top: 18px;
+
+    font-size: 15px;
+  }
+
+  .website-maintenance-hero-actions {
+    flex-wrap: wrap;
+
+    margin-top: 25px;
+  }
+
+  .website-maintenance-platforms {
+    margin-top: 25px;
+  }
+
+  .website-maintenance-hero-visual {
+    min-height: 450px;
   }
 
   .website-maintenance-visual-frame {
-    max-width: 760px;
+    max-width: 680px;
+  }
+
+  .website-maintenance-update-card {
+    left: 0;
+    bottom: 35px;
+  }
+
+  .website-maintenance-stat-card {
+    top: 18px;
+    right: 0;
+  }
+
+  .website-maintenance-platform-card {
+    right: 8px;
   }
 
 }
@@ -687,35 +850,32 @@
    MOBILE
 ========================================================= */
 
-@media (max-width: 640px) {
+@media (max-width: 600px) {
 
   .website-maintenance-hero {
-    min-height: auto;
-
-    padding: 20px 0 50px;
+    padding: 42px 0 82px;
   }
 
   .website-maintenance-hero-layout {
-    gap: 50px;
+    gap: 34px;
   }
 
-
-  /* Content */
-
   .website-maintenance-hero-eyebrow {
-    font-size: 14px;
+    gap: 8px;
 
-    margin-bottom: 18px;
+    margin-bottom: 13px;
+
+    font-size: 14px;
   }
 
   .website-maintenance-hero-content h1 {
-    font-size: 43px;
+    font-size: clamp(38px, 10vw, 48px);
 
     letter-spacing: -0.04em;
   }
 
   .website-maintenance-hero-description {
-    margin-top: 20px;
+    margin-top: 17px;
 
     font-size: 14px;
 
@@ -730,22 +890,18 @@
 
     align-items: stretch;
 
-    gap: 12px;
+    gap: 9px;
 
-    margin-top: 27px;
+    margin-top: 23px;
   }
 
-  .website-maintenance-hero-actions .btn {
+  .website-maintenance-hero-actions .btn,
+  .website-maintenance-hero-secondary {
     width: 100%;
   }
 
   .website-maintenance-hero-secondary {
     min-height: 48px;
-
-    justify-content: center;
-
-    border: 1px solid var(--border);
-
   }
 
 
@@ -758,80 +914,92 @@
 
     gap: 8px;
 
-    margin-top: 25px;
+    margin-top: 24px;
 
-    padding-top: 18px;
+    padding-top: 17px;
   }
 
   .website-maintenance-platform-list {
-    flex-wrap: wrap;
-
     gap: 7px;
+  }
+
+
+  /* Note */
+
+  .website-maintenance-hero-note {
+    margin-top: 18px;
   }
 
 
   /* Visual */
 
   .website-maintenance-hero-visual {
-    min-height: 420px;
+    min-height: 380px;
   }
 
   .website-maintenance-visual-frame {
     padding: 7px;
 
-    border-radius: 14px;
+    border-radius: 13px;
 
     transform: rotate(0);
   }
 
   .website-maintenance-main-image {
-    border-radius: 9px;
+    border-radius: 8px;
   }
 
+  .website-maintenance-image {
+    padding: 5px;
+  }
+
+
+  /* Update */
+
   .website-maintenance-update-card {
-    left: 5px;
-    bottom: 35px;
+    left: 2px;
+    bottom: 25px;
+
+    gap: 8px;
 
     padding: 9px 10px;
 
-    gap: 8px;
+    border-radius: 9px;
   }
 
   .website-maintenance-update-icon {
-    width: 32px;
-    height: 32px;
+    width: 31px;
+    height: 31px;
   }
 
-  .website-maintenance-update-card span,
-  .website-maintenance-update-card strong {
-    font-size: 14px;
-  }
+
+  /* Stat */
 
   .website-maintenance-stat-card {
-    top: 15px;
-    right: 5px;
+    top: 8px;
+    right: 2px;
 
-    padding: 9px 11px;
+    gap: 7px;
+
+    padding: 8px 10px;
+
+    border-radius: 9px;
   }
 
   .website-maintenance-stat-card strong {
-    font-size: 21px;
+    font-size: 20px;
   }
 
-  .website-maintenance-stat-card span {
-    font-size: 14px;
-  }
+
+  /* Platform */
 
   .website-maintenance-platform-card {
-    right: 8px;
-    bottom: -20px;
+    right: 5px;
+    bottom: -18px;
 
     padding: 9px 11px;
-  }
 
-  .website-maintenance-platform-card span,
-  .website-maintenance-platform-card strong {
-    font-size: 14px;
+    border-radius: 8px;
   }
 
 
@@ -840,11 +1008,13 @@
   .website-maintenance-hero-capabilities {
     left: 0;
     right: 0;
-    bottom: -75px;
 
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    bottom: -72px;
 
-    border-radius: 10px;
+    grid-template-columns:
+      repeat(3, minmax(0, 1fr));
+
+    border-radius: 9px;
   }
 
   .website-maintenance-capability {
@@ -854,14 +1024,14 @@
 
     gap: 5px;
 
-    padding: 10px 5px;
+    padding: 9px 5px;
 
     text-align: center;
   }
 
   .website-maintenance-capability-icon {
-    width: 30px;
-    height: 30px;
+    width: 29px;
+    height: 29px;
   }
 
   .website-maintenance-capability strong,
@@ -869,19 +1039,112 @@
     font-size: 14px;
   }
 
-  .website-maintenance-capability span {
-    white-space: normal;
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 420px) {
+
+  .website-maintenance-hero {
+    padding: 38px 0 78px;
   }
 
-
-  /* Note */
-
-  .website-maintenance-hero-note {
-    margin-top: 22px;
+  .website-maintenance-hero-layout {
+    gap: 30px;
   }
 
-  .website-maintenance-hero-note p {
+  .website-maintenance-hero-content h1 {
+    font-size: 36px;
+  }
+
+  .website-maintenance-hero-visual {
+    min-height: 325px;
+  }
+
+  .website-maintenance-update-card {
+    left: 0;
+    bottom: 21px;
+
+    padding: 8px 9px;
+  }
+
+  .website-maintenance-update-icon {
+    width: 28px;
+    height: 28px;
+  }
+
+  .website-maintenance-stat-card {
+    top: 4px;
+    right: 0;
+
+    padding: 7px 8px;
+  }
+
+  .website-maintenance-stat-card strong {
+    font-size: 17px;
+  }
+
+  .website-maintenance-platform-card {
+    right: 3px;
+    bottom: -17px;
+
+    padding: 8px 9px;
+  }
+
+  .website-maintenance-capability {
+    padding: 8px 3px;
+  }
+
+}
+
+
+/* =========================================================
+   EXTRA SMALL
+========================================================= */
+
+@media (max-width: 360px) {
+
+  .website-maintenance-hero {
+    padding: 34px 0 74px;
+  }
+
+  .website-maintenance-hero-content h1 {
+    font-size: 34px;
+  }
+
+  .website-maintenance-hero-visual {
+    min-height: 300px;
+  }
+
+  .website-maintenance-update-card span,
+  .website-maintenance-update-card strong,
+  .website-maintenance-stat-card span,
+  .website-maintenance-platform-card span,
+  .website-maintenance-platform-card strong {
     font-size: 14px;
+  }
+
+  .website-maintenance-capability-icon {
+    width: 27px;
+    height: 27px;
+  }
+
+}
+
+
+/* =========================================================
+   REDUCED MOTION
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .website-maintenance-visual-frame,
+  .website-maintenance-image,
+  .website-maintenance-hero-secondary {
+    transition: none;
   }
 
 }

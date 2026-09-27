@@ -1,11 +1,11 @@
 /* =========================================================
    SEO CTA
-========================================================= */
+   ========================================================= */
 
 .seo-cta {
   position: relative;
 
-  padding: 30px 0;
+  padding: clamp(42px, 5vw, 68px) 0;
 
   background: var(--off-white);
 
@@ -15,22 +15,21 @@
 
 /* =========================================================
    MAIN WRAPPER
-========================================================= */
+   ========================================================= */
 
 .seo-cta-wrapper {
   position: relative;
 
   display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(360px, 0.85fr);
 
-  grid-template-columns: 1fr 0.85fr;
-
-  gap: 70px;
+  gap: clamp(32px, 5vw, 64px);
 
   align-items: center;
 
-  padding: 20px;
+  padding: clamp(28px, 4vw, 48px);
 
-  border-radius: 20px;
+  border-radius: var(--radius-xl);
 
   background: var(--primary);
 
@@ -40,7 +39,7 @@
 
 /* =========================================================
    DECORATIVE CIRCLES
-========================================================= */
+   ========================================================= */
 
 .seo-cta-circle {
   position: absolute;
@@ -53,16 +52,16 @@
 }
 
 .seo-cta-circle-one {
-  width: 550px;
-  height: 550px;
+  width: clamp(360px, 45vw, 550px);
+  height: clamp(360px, 45vw, 550px);
 
   top: -350px;
   right: -160px;
 }
 
 .seo-cta-circle-two {
-  width: 420px;
-  height: 420px;
+  width: clamp(300px, 36vw, 420px);
+  height: clamp(300px, 36vw, 420px);
 
   bottom: -300px;
   left: -170px;
@@ -71,11 +70,10 @@
 
 /* =========================================================
    CONTENT
-========================================================= */
+   ========================================================= */
 
 .seo-cta-content {
   position: relative;
-
   z-index: 2;
 
   max-width: 680px;
@@ -84,29 +82,29 @@
 
 /* =========================================================
    EYEBROW
-========================================================= */
+   ========================================================= */
 
 .seo-cta-eyebrow {
   display: flex;
-
   align-items: center;
-
   gap: 10px;
 
-  margin-bottom: 22px;
+  margin-bottom: 18px;
 
   color: var(--bronze);
 
   font-size: 14px;
-
   font-weight: 800;
+  line-height: 1.4;
 
   letter-spacing: 0.12em;
 }
 
 .seo-cta-eyebrow span {
-  width: 32px;
+  width: 30px;
   height: 2px;
+
+  flex-shrink: 0;
 
   background: var(--bronze);
 }
@@ -114,20 +112,21 @@
 
 /* =========================================================
    HEADING
-========================================================= */
+   ========================================================= */
 
 .seo-cta-content h2 {
   margin: 0;
 
+  max-width: 680px;
+
   color: var(--white);
 
-  font-size: clamp(42px, 4.5vw, 64px);
-
-  line-height: 1.03;
+  font-size: clamp(38px, 4.2vw, 62px);
+  line-height: 1.04;
 
   font-weight: 800;
 
-  letter-spacing: -0.045em;
+  letter-spacing: -0.04em;
 }
 
 .seo-cta-content h2 span {
@@ -137,65 +136,64 @@
 
 /* =========================================================
    DESCRIPTION
-========================================================= */
+   ========================================================= */
 
 .seo-cta-content > p {
-  max-width: 600px;
+  max-width: 590px;
 
-  margin: 24px 0 0;
+  margin: 20px 0 0;
 
   color: rgba(255, 255, 255, 0.72);
 
   font-size: 16px;
-
-  line-height: 1.7;
+  line-height: 1.65;
 }
 
 .seo-cta-content > p + p {
-  margin-top: 12px;
+  margin-top: 10px;
 }
 
 
 /* =========================================================
    ACTIONS
-========================================================= */
+   ========================================================= */
 
 .seo-cta-actions {
   display: flex;
-
   align-items: center;
+  flex-wrap: wrap;
 
-  gap: 14px;
+  gap: 12px;
 
-  margin-top: 32px;
+  margin-top: 28px;
 }
 
 
-/* Primary */
+/* =========================================================
+   PRIMARY BUTTON
+   ========================================================= */
 
 .seo-cta-primary {
   display: inline-flex;
-
   align-items: center;
   justify-content: center;
 
-  gap: 9px;
+  gap: 8px;
 
-  min-height: 52px;
+  min-height: 50px;
 
-  padding: 14px 20px;
+  padding: 13px 19px;
 
   color: var(--primary);
 
   background: var(--white);
 
   border: 1px solid var(--white);
-
   border-radius: 8px;
 
   font-size: 14px;
-
   font-weight: 800;
+  line-height: 1.4;
 
   text-decoration: none;
 
@@ -214,29 +212,31 @@
 }
 
 
-/* Secondary */
+/* =========================================================
+   SECONDARY BUTTON
+   ========================================================= */
 
 .seo-cta-secondary {
   display: inline-flex;
-
   align-items: center;
   justify-content: center;
 
-  gap: 9px;
+  gap: 8px;
 
-  min-height: 52px;
+  min-height: 50px;
 
-  padding: 14px 20px;
+  padding: 13px 19px;
 
   color: var(--white);
 
-  border: 1px solid rgba(255, 255, 255, 0.45);
+  background: transparent;
 
+  border: 1px solid rgba(255, 255, 255, 0.45);
   border-radius: 8px;
 
   font-size: 14px;
-
   font-weight: 800;
+  line-height: 1.4;
 
   text-decoration: none;
 
@@ -251,23 +251,21 @@
 
   background: rgba(255, 255, 255, 0.06);
 
-  gap: 13px;
+  gap: 12px;
 }
 
 
 /* =========================================================
    RIGHT VISUAL
-========================================================= */
+   ========================================================= */
 
 .seo-cta-visual {
   position: relative;
-
   z-index: 2;
 
-  padding: 28px;
+  padding: clamp(18px, 2.5vw, 26px);
 
   border: 1px solid rgba(255, 255, 255, 0.14);
-
   border-radius: 14px;
 
   background: rgba(0, 59, 50, 0.55);
@@ -276,16 +274,15 @@
 
 /* =========================================================
    VISUAL HEADING
-========================================================= */
+   ========================================================= */
 
 .seo-cta-visual-heading {
   display: flex;
-
   flex-direction: column;
 
-  gap: 8px;
+  gap: 6px;
 
-  padding-bottom: 23px;
+  padding-bottom: 18px;
 
   border-bottom: 1px solid rgba(255, 255, 255, 0.12);
 }
@@ -294,8 +291,8 @@
   color: var(--bronze);
 
   font-size: 14px;
-
   font-weight: 800;
+  line-height: 1.4;
 
   letter-spacing: 0.1em;
 }
@@ -303,8 +300,7 @@
 .seo-cta-visual-heading strong {
   color: var(--white);
 
-  font-size: 20px;
-
+  font-size: 19px;
   line-height: 1.35;
 
   font-weight: 800;
@@ -313,22 +309,26 @@
 
 /* =========================================================
    AREA LIST
-========================================================= */
+   ========================================================= */
 
 .seo-cta-area-list {
-  padding: 8px 0;
+  padding: 6px 0;
 }
 
 .seo-cta-area {
   display: grid;
 
-  grid-template-columns: 30px 38px minmax(0, 1fr) 20px;
+  grid-template-columns:
+    28px
+    36px
+    minmax(0, 1fr)
+    18px;
 
   align-items: center;
 
-  gap: 12px;
+  gap: 11px;
 
-  padding: 13px 0;
+  padding: 11px 0;
 
   border-bottom: 1px solid rgba(255, 255, 255, 0.1);
 }
@@ -341,18 +341,17 @@
   color: rgba(255, 255, 255, 0.45);
 
   font-size: 14px;
-
   font-weight: 800;
+  line-height: 1.4;
 }
 
 .seo-cta-area-icon {
-  width: 34px;
-  height: 34px;
-
   display: flex;
-
   align-items: center;
   justify-content: center;
+
+  width: 33px;
+  height: 33px;
 
   border-radius: 7px;
 
@@ -362,11 +361,13 @@
 }
 
 .seo-cta-area > span {
+  min-width: 0;
+
   color: var(--white);
 
   font-size: 14px;
-
   font-weight: 800;
+  line-height: 1.4;
 }
 
 .seo-cta-area-arrow {
@@ -390,18 +391,16 @@
 
 /* =========================================================
    NOTE
-========================================================= */
+   ========================================================= */
 
 .seo-cta-note {
   display: flex;
-
   align-items: flex-start;
 
   gap: 10px;
 
-  margin-top: 20px;
-
-  padding-top: 20px;
+  margin-top: 18px;
+  padding-top: 18px;
 
   border-top: 1px solid rgba(255, 255, 255, 0.12);
 }
@@ -421,7 +420,6 @@
   color: rgba(255, 255, 255, 0.6);
 
   font-size: 14px;
-
   line-height: 1.55;
 }
 
@@ -433,21 +431,52 @@
 
 
 /* =========================================================
-   TABLET
-========================================================= */
+   LARGE TABLET
+   ========================================================= */
 
-@media (max-width: 950px) {
+@media (max-width: 1100px) {
+
+  .seo-cta-wrapper {
+    grid-template-columns:
+      minmax(0, 1fr)
+      minmax(320px, 0.85fr);
+
+    gap: 34px;
+
+    padding: 34px;
+  }
+
+  .seo-cta-content h2 {
+    font-size: clamp(38px, 5vw, 54px);
+  }
+
+}
+
+
+/* =========================================================
+   TABLET
+   ========================================================= */
+
+@media (max-width: 900px) {
 
   .seo-cta {
-    padding: 90px 0;
+    padding: 48px 0;
   }
 
   .seo-cta-wrapper {
     grid-template-columns: 1fr;
 
-    gap: 45px;
+    gap: 32px;
 
-    padding: 55px;
+    padding: 34px;
+  }
+
+  .seo-cta-content {
+    max-width: 760px;
+  }
+
+  .seo-cta-visual {
+    max-width: 760px;
   }
 
 }
@@ -455,40 +484,41 @@
 
 /* =========================================================
    MOBILE
-========================================================= */
+   ========================================================= */
 
 @media (max-width: 640px) {
 
   .seo-cta {
-    padding: 30px 0;
+    padding: 42px 0;
   }
 
   .seo-cta-wrapper {
-    gap: 35px;
+    gap: 28px;
 
-    padding: 38px 20px;
+    padding: 28px 20px;
 
-    border-radius: 14px;
+    border-radius: 16px;
   }
 
 
   /* Content */
 
   .seo-cta-eyebrow {
-    margin-bottom: 18px;
+    margin-bottom: 15px;
 
     font-size: 14px;
   }
 
   .seo-cta-content h2 {
-    font-size: 40px;
+    font-size: clamp(34px, 10vw, 42px);
+
+    line-height: 1.06;
   }
 
   .seo-cta-content > p {
-    margin-top: 20px;
+    margin-top: 17px;
 
     font-size: 14px;
-
     line-height: 1.65;
   }
 
@@ -497,24 +527,31 @@
 
   .seo-cta-actions {
     flex-direction: column;
-
     align-items: stretch;
 
-    gap: 10px;
+    gap: 9px;
 
-    margin-top: 26px;
+    margin-top: 24px;
   }
 
   .seo-cta-primary,
   .seo-cta-secondary {
     width: 100%;
+
+    min-height: 48px;
   }
 
 
   /* Visual */
 
   .seo-cta-visual {
-    padding: 18px;
+    padding: 17px;
+
+    border-radius: 12px;
+  }
+
+  .seo-cta-visual-heading {
+    padding-bottom: 16px;
   }
 
   .seo-cta-visual-heading strong {
@@ -522,16 +559,159 @@
   }
 
   .seo-cta-area {
-    grid-template-columns: 27px 34px minmax(0, 1fr) 18px;
+    grid-template-columns:
+      25px
+      32px
+      minmax(0, 1fr)
+      16px;
 
-    gap: 9px;
+    gap: 8px;
 
-    padding: 11px 0;
+    padding: 10px 0;
   }
 
   .seo-cta-area-icon {
-    width: 31px;
-    height: 31px;
+    width: 30px;
+    height: 30px;
+  }
+
+  .seo-cta-area > span {
+    font-size: 14px;
+  }
+
+  .seo-cta-note {
+    margin-top: 15px;
+    padding-top: 15px;
+  }
+
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+   ========================================================= */
+
+@media (max-width: 480px) {
+
+  .seo-cta {
+    padding: 36px 0;
+  }
+
+  .seo-cta-wrapper {
+    gap: 24px;
+
+    padding: 24px 16px;
+
+    border-radius: 14px;
+  }
+
+  .seo-cta-eyebrow {
+    gap: 8px;
+
+    font-size: 14px;
+
+    letter-spacing: 0.09em;
+  }
+
+  .seo-cta-eyebrow span {
+    width: 24px;
+  }
+
+  .seo-cta-content h2 {
+    font-size: 34px;
+  }
+
+  .seo-cta-content > p {
+    font-size: 14px;
+  }
+
+  .seo-cta-visual {
+    padding: 15px;
+  }
+
+  .seo-cta-visual-heading strong {
+    font-size: 17px;
+  }
+
+  .seo-cta-area {
+    grid-template-columns:
+      23px
+      30px
+      minmax(0, 1fr)
+      14px;
+
+    gap: 7px;
+  }
+
+  .seo-cta-area-icon {
+    width: 28px;
+    height: 28px;
+  }
+
+  .seo-cta-area-arrow {
+    opacity: 1;
+    transform: none;
+  }
+
+}
+
+
+/* =========================================================
+   EXTRA SMALL MOBILE
+   ========================================================= */
+
+@media (max-width: 380px) {
+
+  .seo-cta-wrapper {
+    padding: 22px 14px;
+  }
+
+  .seo-cta-content h2 {
+    font-size: 32px;
+  }
+
+  .seo-cta-visual {
+    padding: 14px;
+  }
+
+  .seo-cta-area {
+    grid-template-columns:
+      22px
+      28px
+      minmax(0, 1fr)
+      12px;
+
+    gap: 6px;
+  }
+
+  .seo-cta-area > span {
+    font-size: 14px;
+  }
+
+}
+
+
+/* =========================================================
+   FOCUS STATES
+   ========================================================= */
+
+.seo-cta-primary:focus-visible,
+.seo-cta-secondary:focus-visible {
+  outline: 2px solid var(--bronze);
+  outline-offset: 3px;
+}
+
+
+/* =========================================================
+   REDUCED MOTION
+   ========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .seo-cta-primary,
+  .seo-cta-secondary,
+  .seo-cta-area-arrow {
+    transition: none;
   }
 
 }

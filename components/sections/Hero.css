@@ -66,7 +66,6 @@
   border-radius: 50%;
 
   pointer-events: none;
-
   filter: blur(90px);
 }
 
@@ -75,7 +74,7 @@
   right: 5%;
 
   background: var(--color-primary);
-  opacity: 0.10;
+  opacity: 0.1;
 }
 
 .hero-glow-two {
@@ -99,16 +98,12 @@
 }
 
 /* =========================================================
-   TOP INFORMATION BAR
+   TOP INFORMATION
 ========================================================= */
-
-
-/* Eyebrow */
 
 .hero-eyebrow {
   display: inline-flex;
   align-items: center;
-
   gap: 10px;
 
   color: var(--color-text-muted);
@@ -121,8 +116,6 @@
   line-height: 1.4;
 }
 
-/* Dot */
-
 .hero-eyebrow-dot {
   width: 7px;
   height: 7px;
@@ -134,15 +127,12 @@
   background: var(--color-bronze);
 
   box-shadow:
-    0 0 0 5px rgba(176, 122, 36, 0.10);
+    0 0 0 5px rgba(176, 122, 36, 0.1);
 }
-
-/* Scroll text */
 
 .hero-scroll-label {
   display: flex;
   align-items: center;
-
   gap: 8px;
 
   color: var(--color-text-light);
@@ -181,6 +171,7 @@
 .hero-content {
   position: relative;
   z-index: 5;
+  min-width: 0;
 }
 
 /* =========================================================
@@ -203,9 +194,9 @@
   line-height: 0.98;
 
   letter-spacing: -4px;
-}
 
-/* Outline word */
+  overflow-wrap: break-word;
+}
 
 .hero-title-outline {
   color: transparent;
@@ -242,7 +233,6 @@
 .hero-actions {
   display: flex;
   align-items: center;
-
   flex-wrap: wrap;
 
   gap: 12px;
@@ -259,23 +249,25 @@
 }
 
 /* =========================================================
-   TRUST POINTS
+   HERO TRUST / STATS
 ========================================================= */
-/* =========================================
-   HERO STATS / TRUST BOX
-========================================= */
 
 .hero-trust {
   display: flex;
   align-items: stretch;
+
   width: fit-content;
+  max-width: 100%;
+
   margin-top: 36px;
 
   border: 1px solid var(--border);
   border-radius: 16px;
+
   background: rgba(255, 255, 255, 0.85);
 
-  box-shadow: 0 12px 35px rgba(0, 77, 64, 0.08);
+  box-shadow:
+    0 12px 35px rgba(0, 77, 64, 0.08);
 
   overflow: hidden;
 }
@@ -283,46 +275,62 @@
 .hero-trust-item {
   display: flex;
   align-items: center;
+
   gap: 14px;
 
-  padding: 20px 24px;
   min-width: 150px;
+
+  padding: 20px 24px;
 }
 
 .hero-trust-item strong {
+  color: var(--primary);
+
   font-size: 28px;
   line-height: 1;
+
   font-weight: 800;
-  color: var(--primary);
+
   letter-spacing: -0.04em;
 }
 
 .hero-trust-item div {
   display: flex;
   flex-direction: column;
+
   gap: 3px;
 }
 
 .hero-trust-item span {
+  color: var(--text-primary);
+
   font-size: 14px;
   line-height: 1.2;
+
   font-weight: 800;
+
   letter-spacing: 0.08em;
-  color: var(--text-primary);
 }
 
 .hero-trust-item small {
+  color: var(--text-muted);
+
   font-size: 14px;
   line-height: 1.3;
+
   font-weight: 500;
-  color: var(--text-muted);
 }
 
 .hero-trust-divider {
   width: 1px;
+
   margin: 14px 0;
+
   background: var(--border);
+
+  flex-shrink: 0;
 }
+
 /* =========================================================
    RIGHT VISUAL
 ========================================================= */
@@ -330,12 +338,14 @@
 .hero-visual {
   position: relative;
 
+  width: 100%;
   min-height: 500px;
+
+  min-width: 0;
 }
 
 .hero-visual-frame {
   position: absolute;
-
   inset: 0;
 
   min-height: 500px;
@@ -347,7 +357,6 @@
   background: rgba(247, 248, 247, 0.62);
 
   backdrop-filter: blur(4px);
-
   -webkit-backdrop-filter: blur(4px);
 }
 
@@ -359,7 +368,6 @@
   content: "";
 
   position: absolute;
-
   inset: 0;
 
   pointer-events: none;
@@ -400,10 +408,11 @@
   font-family: var(--font-geist-mono), monospace;
 
   font-size: 14px;
-
   font-weight: 700;
 
   letter-spacing: 1.5px;
+
+  pointer-events: none;
 }
 
 .hero-corner-top {
@@ -447,7 +456,9 @@
   animation: heroOrbitTwo 16s linear infinite;
 }
 
-/* Orbit dots */
+/* =========================================================
+   ORBIT DOTS
+========================================================= */
 
 .hero-orbit-large::before,
 .hero-orbit-large::after,
@@ -490,18 +501,22 @@
 
   background: var(--color-primary);
 }
+
 /* =========================================================
    SYSTEM STATUS
 ========================================================= */
 
 .hero-system-status {
   position: absolute;
+
   top: 58px;
   right: 22px;
+
   z-index: 15;
 
   display: inline-flex;
   align-items: center;
+
   gap: 8px;
 
   padding: 8px 12px;
@@ -509,8 +524,10 @@
   color: var(--color-text-muted);
 
   font-family: var(--font-geist-mono), monospace;
+
   font-size: 14px;
   font-weight: 700;
+
   letter-spacing: 1px;
 
   border: 1px solid var(--color-border);
@@ -519,11 +536,14 @@
   background: rgba(255, 255, 255, 0.82);
 
   backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
 }
 
 .hero-status-dot {
   width: 7px;
   height: 7px;
+
+  flex-shrink: 0;
 
   border-radius: 50%;
 
@@ -533,22 +553,25 @@
     0 0 0 4px rgba(0, 77, 64, 0.08);
 }
 
-
 /* =========================================================
    ORBIT LABELS
 ========================================================= */
 
 .hero-orbit-label {
   position: absolute;
+
   z-index: 4;
 
   color: var(--color-text-light);
 
   font-family: var(--font-geist-mono), monospace;
+
   font-size: 14px;
   font-weight: 700;
 
   letter-spacing: 1.5px;
+
+  white-space: nowrap;
 }
 
 .hero-orbit-label-top {
@@ -574,116 +597,8 @@
   transform: translateX(-50%);
 }
 
-
 /* =========================================================
-   CORE TEXT
-========================================================= */
-
-.hero-core-text {
-  position: absolute;
-
-  bottom: -34px;
-
-  color: var(--color-text-muted);
-
-  font-family: var(--font-geist-mono), monospace;
-  font-size: 14px;
-  font-weight: 700;
-
-  letter-spacing: 1.4px;
-  white-space: nowrap;
-}
-
-
-/* =========================================================
-   GROW CARD
-========================================================= */
-
-.hero-card-grow {
-  left: 42px;
-  bottom: 68px;
-
-  animation: floatingCardThree 5s ease-in-out infinite;
-}
-
-@keyframes floatingCardThree {
-  0%,
-  100% {
-    transform: translateY(0);
-  }
-
-  50% {
-    transform: translateY(-7px);
-  }
-}
-
-
-/* =========================================================
-   MINI PANEL
-========================================================= */
-
-.hero-mini-panel {
-  position: absolute;
-  right: 22px;
-  bottom: 22px;
-  z-index: 14;
-
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
-
-  padding: 11px 14px;
-
-  border-left: 2px solid var(--color-bronze);
-
-  background: rgba(255, 255, 255, 0.76);
-
-  backdrop-filter: blur(10px);
-}
-
-.hero-mini-panel span {
-  color: var(--color-bronze);
-
-  font-family: var(--font-geist-mono), monospace;
-  font-size: 14px;
-  font-weight: 800;
-
-  letter-spacing: 1.5px;
-}
-
-.hero-mini-panel strong {
-  color: var(--color-text-primary);
-
-  font-family: var(--font-geist-mono), monospace;
-  font-size: 14px;
-  font-weight: 700;
-}
-/* =========================================================
-   ORBIT ANIMATIONS
-========================================================= */
-
-@keyframes heroOrbitOne {
-  from {
-    transform: translate(-50%, -50%) rotate(0deg);
-  }
-
-  to {
-    transform: translate(-50%, -50%) rotate(360deg);
-  }
-}
-
-@keyframes heroOrbitTwo {
-  from {
-    transform: translate(-50%, -50%) rotate(360deg);
-  }
-
-  to {
-    transform: translate(-50%, -50%) rotate(0deg);
-  }
-}
-
-/* =========================================================
-   CENTER CORE
+   CORE
 ========================================================= */
 
 .hero-core {
@@ -700,7 +615,6 @@
   transform: translate(-50%, -50%);
 
   border: 1px solid var(--color-primary);
-
   border-radius: 50%;
 
   background: var(--color-white);
@@ -721,24 +635,26 @@
   width: 100%;
   height: 100%;
 }
+
 .hero-core-logo {
+  display: block;
+
   width: 115px;
   height: 115px;
-
-  display: block;
 
   object-fit: contain;
 }
 
 .hero-core-text {
-  margin-top: 9px;
+  position: absolute;
+
+  bottom: -34px;
 
   color: var(--color-text-muted);
 
   font-family: var(--font-geist-mono), monospace;
 
   font-size: 14px;
-
   font-weight: 700;
 
   line-height: 1.5;
@@ -746,6 +662,8 @@
   letter-spacing: 1.5px;
 
   text-align: center;
+
+  white-space: nowrap;
 }
 
 /* =========================================================
@@ -772,7 +690,6 @@
     0 14px 40px rgba(23, 32, 30, 0.08);
 
   backdrop-filter: blur(12px);
-
   -webkit-backdrop-filter: blur(12px);
 
   transition:
@@ -799,28 +716,11 @@
   animation: floatingCardTwo 4.5s ease-in-out infinite;
 }
 
-/* Floating animation */
+.hero-card-grow {
+  left: 42px;
+  bottom: 68px;
 
-@keyframes floatingCardOne {
-  0%,
-  100% {
-    transform: translateY(0);
-  }
-
-  50% {
-    transform: translateY(-8px);
-  }
-}
-
-@keyframes floatingCardTwo {
-  0%,
-  100% {
-    transform: translateY(0);
-  }
-
-  50% {
-    transform: translateY(8px);
-  }
+  animation: floatingCardThree 5s ease-in-out infinite;
 }
 
 /* =========================================================
@@ -853,7 +753,6 @@
   font-family: var(--font-geist-mono), monospace;
 
   font-size: 14px;
-
   font-weight: 700;
 
   letter-spacing: 1px;
@@ -869,7 +768,53 @@
   font-family: var(--font-geist-mono), monospace;
 
   font-size: 14px;
+  font-weight: 700;
+}
 
+/* =========================================================
+   MINI PANEL
+========================================================= */
+
+.hero-mini-panel {
+  position: absolute;
+
+  right: 22px;
+  bottom: 22px;
+
+  z-index: 14;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 4px;
+
+  padding: 11px 14px;
+
+  border-left: 2px solid var(--color-bronze);
+
+  background: rgba(255, 255, 255, 0.76);
+
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.hero-mini-panel span {
+  color: var(--color-bronze);
+
+  font-family: var(--font-geist-mono), monospace;
+
+  font-size: 14px;
+  font-weight: 800;
+
+  letter-spacing: 1.5px;
+}
+
+.hero-mini-panel strong {
+  color: var(--color-text-primary);
+
+  font-family: var(--font-geist-mono), monospace;
+
+  font-size: 14px;
   font-weight: 700;
 }
 
@@ -885,6 +830,8 @@
   height: 2px;
 
   background: var(--color-border);
+
+  pointer-events: none;
 }
 
 .hero-line-one {
@@ -926,8 +873,9 @@
   font-family: var(--font-geist-mono), monospace;
 
   font-size: 17px;
-
   font-weight: 400;
+
+  pointer-events: none;
 }
 
 .hero-cross-one {
@@ -947,7 +895,7 @@
 .hero-capabilities {
   display: grid;
 
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
 
   border-top: 1px solid var(--color-border);
 }
@@ -956,7 +904,6 @@
   position: relative;
 
   display: flex;
-
   align-items: center;
 
   gap: 14px;
@@ -980,8 +927,6 @@
   background: var(--color-primary-light);
 }
 
-/* Number */
-
 .hero-capability-number {
   align-self: flex-start;
 
@@ -990,11 +935,8 @@
   font-family: var(--font-geist-mono), monospace;
 
   font-size: 14px;
-
   font-weight: 700;
 }
-
-/* Icon */
 
 .hero-capability-icon {
   display: flex;
@@ -1014,14 +956,14 @@
   background: var(--color-white);
 }
 
-/* Content */
-
 .hero-capability-content {
   display: flex;
 
   flex-direction: column;
 
   gap: 4px;
+
+  min-width: 0;
 }
 
 .hero-capability-content strong {
@@ -1030,7 +972,6 @@
   font-family: var(--font-geist-mono), monospace;
 
   font-size: 14px;
-
   font-weight: 700;
 
   letter-spacing: 0.5px;
@@ -1042,14 +983,15 @@
   font-family: var(--font-geist-mono), monospace;
 
   font-size: 14px;
-
   font-weight: 400;
-}
 
-/* Arrow */
+  line-height: 1.35;
+}
 
 .hero-capability-arrow {
   margin-left: auto;
+
+  flex-shrink: 0;
 
   color: var(--color-text-light);
 
@@ -1065,45 +1007,210 @@
 }
 
 /* =========================================================
-   TABLET
+   LARGE TABLET / SMALL DESKTOP
 ========================================================= */
 
-@media (max-width: 1100px) {
+@media (max-width: 1200px) {
+
   .hero-main {
     grid-template-columns:
       minmax(0, 1fr)
-      minmax(350px, 0.85fr);
+      minmax(380px, 0.9fr);
 
-    gap: 45px;
+    gap: 50px;
   }
 
   .hero-title {
-    font-size: clamp(46px, 6vw, 68px);
+    font-size: clamp(48px, 6vw, 74px);
+
+    letter-spacing: -3.5px;
+  }
+
+  .hero-visual,
+  .hero-visual-frame {
+    min-height: 460px;
+  }
+
+  .hero-orbit-large {
+    width: 300px;
+    height: 300px;
+  }
+
+  .hero-orbit-small {
+    width: 200px;
+    height: 200px;
+  }
+
+  .hero-core {
+    width: 140px;
+    height: 140px;
+  }
+
+  .hero-core-logo {
+    width: 105px;
+    height: 105px;
+  }
+}
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 1024px) {
+
+  .hero-container {
+    padding-top: 24px;
+  }
+
+  .hero-main {
+    grid-template-columns:
+      minmax(0, 1fr)
+      minmax(340px, 0.85fr);
+
+    gap: 38px;
+
+    min-height: 560px;
+
+    padding: 52px 0 50px;
+  }
+
+  .hero-title {
+    font-size: clamp(44px, 6.5vw, 64px);
+
+    line-height: 1;
 
     letter-spacing: -3px;
   }
 
-  .hero-visual {
-    min-height: 440px;
+  .hero-description {
+    margin-top: 28px;
+
+    font-size: 15px;
   }
 
+  .hero-actions {
+    margin-top: 30px;
+  }
+
+  .hero-trust {
+    margin-top: 30px;
+  }
+
+  .hero-trust-item {
+    min-width: 135px;
+
+    padding: 17px 18px;
+
+    gap: 10px;
+  }
+
+  .hero-trust-item strong {
+    font-size: 24px;
+  }
+
+  .hero-visual,
   .hero-visual-frame {
-    min-height: 440px;
+    min-height: 420px;
   }
 
   .hero-orbit-large {
-    width: 280px;
-    height: 280px;
+    width: 270px;
+    height: 270px;
   }
 
   .hero-orbit-small {
-    width: 190px;
-    height: 190px;
+    width: 180px;
+    height: 180px;
   }
 
   .hero-core {
-    width: 130px;
-    height: 130px;
+    width: 125px;
+    height: 125px;
+  }
+
+  .hero-core-logo {
+    width: 95px;
+    height: 95px;
+  }
+
+  .hero-floating-card {
+    gap: 10px;
+
+    padding: 11px 13px;
+  }
+
+  .hero-card-top {
+    top: 92px;
+    left: 16px;
+  }
+
+  .hero-card-bottom {
+    right: 14px;
+    bottom: 80px;
+  }
+
+  .hero-card-grow {
+    left: 26px;
+    bottom: 56px;
+  }
+
+  .hero-mini-panel {
+    right: 14px;
+    bottom: 14px;
+  }
+
+  .hero-capability {
+    padding: 16px 18px;
+
+    gap: 10px;
+  }
+}
+
+/* =========================================================
+   TABLET PORTRAIT
+========================================================= */
+
+@media (max-width: 900px) {
+
+  .hero-main {
+    grid-template-columns: 1fr;
+
+    gap: 46px;
+
+    min-height: auto;
+
+    padding: 48px 0 44px;
+  }
+
+  .hero-content {
+    max-width: 760px;
+  }
+
+  .hero-title {
+    max-width: 720px;
+
+    font-size: clamp(48px, 8vw, 72px);
+  }
+
+  .hero-description {
+    max-width: 640px;
+  }
+
+  .hero-visual {
+    width: 100%;
+    max-width: 760px;
+
+    min-height: 500px;
+
+    margin-inline: auto;
+  }
+
+  .hero-visual-frame {
+    min-height: 500px;
+  }
+
+  .hero-capabilities {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
 
@@ -1112,204 +1219,424 @@
 ========================================================= */
 
 @media (max-width: 768px) {
+
+  .hero-section {
+    min-height: auto;
+  }
+
+  .hero-grid-background {
+    background-size: 52px 52px;
+
+    opacity: 0.4;
+  }
+
+  .hero-glow {
+    width: 280px;
+    height: 280px;
+
+    filter: blur(70px);
+  }
+
+  .hero-glow-one {
+    top: 5%;
+    right: -15%;
+  }
+
+  .hero-glow-two {
+    bottom: 15%;
+    left: -15%;
+  }
+
   .hero-container {
     padding-top: 20px;
   }
 
-  /* Top line */
+  /* -------------------------------------------------------
+     TOP
+  ------------------------------------------------------- */
+
+  .hero-eyebrow {
+    gap: 9px;
+
+    font-size: 14px;
+
+    letter-spacing: 1.4px;
+  }
+
+  .hero-eyebrow-dot {
+    width: 6px;
+    height: 6px;
+  }
 
   .hero-scroll-label {
     display: none;
   }
 
-  /* Main */
+  /* -------------------------------------------------------
+     MAIN
+  ------------------------------------------------------- */
 
   .hero-main {
     display: flex;
 
     flex-direction: column;
 
-    gap: 40px;
+    gap: 42px;
 
     min-height: auto;
 
-    padding: 48px 0 40px;
+    padding: 46px 0 40px;
   }
 
-  /* Heading */
+  /* -------------------------------------------------------
+     TITLE
+  ------------------------------------------------------- */
 
   .hero-title {
-    font-size: clamp(42px, 12vw, 62px);
+    max-width: 100%;
+
+    font-size: clamp(44px, 11vw, 64px);
 
     line-height: 1;
 
     letter-spacing: -2.5px;
   }
 
-  /* Description */
-
-  .hero-description {
-    margin-top: 25px;
-
-    font-size: 13px;
-
-    line-height: 1.7;
+  .hero-title-outline {
+    -webkit-text-stroke-width: 1.2px;
   }
 
-  /* Buttons */
+  /* -------------------------------------------------------
+     DESCRIPTION
+  ------------------------------------------------------- */
+
+  .hero-description {
+    max-width: 100%;
+
+    margin-top: 24px;
+
+    font-size: 14px;
+
+    line-height: 1.75;
+  }
+
+  /* -------------------------------------------------------
+     BUTTONS
+  ------------------------------------------------------- */
 
   .hero-actions {
+    width: 100%;
+
     margin-top: 28px;
+
+    gap: 10px;
+  }
+
+  .hero-primary-btn,
+  .hero-secondary-btn {
+    min-width: 0;
   }
 
   .hero-actions .btn {
-    min-height: 46px;
+    min-height: 48px;
   }
 
-  /* Trust */
+  /* -------------------------------------------------------
+     TRUST
+  ------------------------------------------------------- */
 
- 
   .hero-trust {
     width: 100%;
     max-width: 100%;
-    display: flex;
-    align-items: stretch;
+
     margin-top: 28px;
+
     border-radius: 14px;
-    box-sizing: border-box;
   }
 
   .hero-trust-item {
     flex: 1;
+
     min-width: 0;
 
-    padding: 16px 8px;
+    padding: 17px 8px;
 
-    display: flex;
     flex-direction: column;
+
     align-items: center;
     justify-content: center;
 
     text-align: center;
-    gap: 5px;
+
+    gap: 6px;
   }
 
   .hero-trust-item strong {
     font-size: 22px;
-    line-height: 1;
-    font-weight: 800;
   }
 
   .hero-trust-item div {
-    display: flex;
-    flex-direction: column;
     align-items: center;
-    gap: 2px;
+
+    gap: 3px;
+
+    min-width: 0;
   }
 
   .hero-trust-item span {
     font-size: 14px;
+
     line-height: 1.2;
-    font-weight: 800;
+
     letter-spacing: 0.03em;
   }
 
   .hero-trust-item small {
     font-size: 14px;
-    line-height: 1.2;
+
+    line-height: 1.3;
   }
 
   .hero-trust-divider {
     width: 1px;
+
     height: auto;
+
     margin: 12px 0;
-    flex-shrink: 0;
   }
 
-  /* Visual */
+  /* -------------------------------------------------------
+     VISUAL
+  ------------------------------------------------------- */
 
   .hero-visual {
     width: 100%;
 
-    min-height: 380px;
+    min-height: clamp(350px, 72vw, 480px);
   }
 
   .hero-visual-frame {
-    min-height: 380px;
+    min-height: clamp(350px, 72vw, 480px);
   }
 
+  .hero-visual-frame::before {
+    background-size: 34px 34px;
+  }
+
+  /* -------------------------------------------------------
+     ORBITS
+  ------------------------------------------------------- */
+
   .hero-orbit-large {
-    width: 250px;
-    height: 250px;
+    width: min(64vw, 270px);
+    height: min(64vw, 270px);
   }
 
   .hero-orbit-small {
-    width: 165px;
-    height: 165px;
+    width: min(43vw, 180px);
+    height: min(43vw, 180px);
   }
 
   .hero-core {
-    width: 115px;
-    height: 115px;
+    width: min(31vw, 125px);
+    height: min(31vw, 125px);
+
+    min-width: 100px;
+    min-height: 100px;
   }
 
-  
-  
+  .hero-core-logo {
+    width: 78%;
+    height: 78%;
+  }
 
-  /* Cards */
+  .hero-core-text {
+    bottom: -31px;
+
+    font-size: 14px;
+
+    letter-spacing: 1.2px;
+  }
+
+  /* -------------------------------------------------------
+     CORNER LABELS
+  ------------------------------------------------------- */
+
+  .hero-corner {
+    left: 14px;
+    right: 14px;
+
+    font-size: 14px;
+
+    letter-spacing: 1px;
+  }
+
+  .hero-corner-top {
+    top: 14px;
+  }
+
+  .hero-corner-bottom {
+    bottom: 14px;
+  }
+
+  /* -------------------------------------------------------
+     STATUS
+  ------------------------------------------------------- */
+
+  .hero-system-status {
+    top: 48px;
+    right: 14px;
+
+    padding: 7px 10px;
+
+    font-size: 14px;
+
+    letter-spacing: 0.8px;
+  }
+
+  /* -------------------------------------------------------
+     ORBIT LABELS
+  ------------------------------------------------------- */
+
+  .hero-orbit-label {
+    font-size: 14px;
+
+    letter-spacing: 1px;
+  }
+
+  .hero-orbit-label-right {
+    right: 7%;
+  }
+
+  /* -------------------------------------------------------
+     FLOATING CARDS
+  ------------------------------------------------------- */
+
+  .hero-floating-card {
+    gap: 9px;
+
+    padding: 10px 12px;
+
+    max-width: 170px;
+  }
+
+  .hero-floating-card span,
+  .hero-floating-card strong {
+    font-size: 14px;
+
+    line-height: 1.25;
+  }
+
+  .hero-card-icon {
+    width: 30px;
+    height: 30px;
+  }
 
   .hero-card-top {
-    top: 70px;
+    top: 72px;
     left: 12px;
   }
 
   .hero-card-bottom {
     right: 12px;
-    bottom: 70px;
+    bottom: 72px;
   }
 
-  .hero-floating-card {
-    padding: 10px 12px;
+  .hero-card-grow {
+    left: 24px;
+    bottom: 42px;
   }
 
-  .hero-floating-card strong {
-    font-size: 12px;
+  /* -------------------------------------------------------
+     MINI PANEL
+  ------------------------------------------------------- */
+
+  .hero-mini-panel {
+    right: 12px;
+    bottom: 12px;
+
+    padding: 9px 11px;
   }
 
-  /* Capability */
+  .hero-mini-panel span,
+  .hero-mini-panel strong {
+    font-size: 14px;
+  }
+
+  /* -------------------------------------------------------
+     DECORATIVE ELEMENTS
+  ------------------------------------------------------- */
+
+  .hero-line-one {
+    width: 18%;
+  }
+
+  .hero-line-two {
+    width: 14%;
+  }
+
+  .hero-line-three {
+    left: 10%;
+    width: 20%;
+  }
+
+  .hero-cross {
+    font-size: 16px;
+  }
+
+  .hero-cross-one {
+    top: 18%;
+    right: 8%;
+  }
+
+  .hero-cross-two {
+    bottom: 15%;
+    left: 7%;
+  }
+
+  /* -------------------------------------------------------
+     CAPABILITIES
+  ------------------------------------------------------- */
 
   .hero-capabilities {
     width: 100%;
-    max-width: 100%;
 
     grid-template-columns: repeat(3, minmax(0, 1fr));
-
-    border-radius: 12px;
   }
 
   .hero-capability {
     min-width: 0;
+    min-height: 108px;
 
-    padding: 3px 2px;
+    padding: 12px 6px;
 
-    gap: 3px;
+    gap: 6px;
 
     flex-direction: column;
+
     justify-content: center;
+
     text-align: center;
   }
 
+  .hero-capability:first-child {
+    border-left: 1px solid var(--color-border);
+  }
+
   .hero-capability:not(:last-child) {
-    border-right: 1px solid var(--border);
+    border-right: 1px solid var(--color-border);
   }
 
   .hero-capability-number {
+    align-self: center;
+
     font-size: 14px;
   }
 
   .hero-capability-icon {
     width: 32px;
     height: 32px;
+
     border-radius: 8px;
   }
 
@@ -1320,19 +1647,24 @@
 
   .hero-capability-content {
     width: 100%;
+
     align-items: center;
   }
 
   .hero-capability-content strong {
     font-size: 14px;
-    white-space: normal;
+
     line-height: 1.2;
+
+    white-space: normal;
   }
 
   .hero-capability-content span {
     font-size: 14px;
+
+    line-height: 1.3;
+
     white-space: normal;
-    line-height: 1.25;
   }
 
   .hero-capability-arrow {
@@ -1345,35 +1677,87 @@
 ========================================================= */
 
 @media (max-width: 480px) {
-  .hero-eyebrow {
-    font-size: 10px;
 
-    letter-spacing: 1.2px;
+  .hero-container {
+    padding-top: 18px;
+  }
+
+  .hero-eyebrow {
+    font-size: 14px;
+
+    letter-spacing: 1px;
+  }
+
+  .hero-main {
+    gap: 34px;
+
+    padding-top: 38px;
+    padding-bottom: 32px;
   }
 
   .hero-title {
-    font-size: 40px;
+    font-size: clamp(40px, 11.5vw, 54px);
 
     letter-spacing: -2px;
   }
 
   .hero-description {
-    font-size: 12px;
+    margin-top: 21px;
+
+    font-size: 14px;
+
+    line-height: 1.7;
   }
 
-  /* Full width buttons */
+  /* -------------------------------------------------------
+     BUTTONS
+  ------------------------------------------------------- */
 
   .hero-actions {
     flex-direction: column;
 
     align-items: stretch;
+
+    width: 100%;
   }
 
   .hero-actions .btn {
     width: 100%;
+
+    min-height: 48px;
   }
 
-  /* Smaller visual */
+  /* -------------------------------------------------------
+     TRUST
+  ------------------------------------------------------- */
+
+  .hero-trust {
+    margin-top: 24px;
+
+    border-radius: 12px;
+  }
+
+  .hero-trust-item {
+    padding: 15px 5px;
+  }
+
+  .hero-trust-item strong {
+    font-size: 20px;
+  }
+
+  .hero-trust-item span {
+    font-size: 14px;
+
+    letter-spacing: 0;
+  }
+
+  .hero-trust-item small {
+    font-size: 14px;
+  }
+
+  /* -------------------------------------------------------
+     VISUAL
+  ------------------------------------------------------- */
 
   .hero-visual,
   .hero-visual-frame {
@@ -1393,21 +1777,81 @@
   .hero-core {
     width: 100px;
     height: 100px;
+
+    min-width: 100px;
+    min-height: 100px;
   }
 
- 
-  
+  .hero-core-text {
+    bottom: -29px;
 
-  /* Floating cards */
-
-  .hero-card-top {
-    top: 55px;
-    left: 8px;
+    font-size: 14px;
   }
 
-  .hero-card-bottom {
-    right: 8px;
-    bottom: 55px;
+  /* -------------------------------------------------------
+     STATUS
+  ------------------------------------------------------- */
+
+  .hero-system-status {
+    top: 42px;
+    right: 10px;
+
+    padding: 6px 9px;
+
+    font-size: 14px;
+  }
+
+  /* -------------------------------------------------------
+     CORNER LABELS
+  ------------------------------------------------------- */
+
+  .hero-corner {
+    left: 10px;
+    right: 10px;
+
+    font-size: 14px;
+  }
+
+  .hero-corner-top {
+    top: 10px;
+  }
+
+  .hero-corner-bottom {
+    bottom: 10px;
+  }
+
+  /* -------------------------------------------------------
+     ORBIT LABELS
+  ------------------------------------------------------- */
+
+  .hero-orbit-label {
+    font-size: 14px;
+
+    letter-spacing: 0.7px;
+  }
+
+  .hero-orbit-label-top {
+    top: 23%;
+  }
+
+  .hero-orbit-label-bottom {
+    bottom: 23%;
+  }
+
+  .hero-orbit-label-right {
+    right: 4%;
+  }
+
+  /* -------------------------------------------------------
+     FLOATING CARDS
+  ------------------------------------------------------- */
+
+  .hero-floating-card {
+    gap: 7px;
+
+    max-width: 145px;
+
+    padding: 8px 9px;
   }
 
   .hero-card-icon {
@@ -1415,10 +1859,204 @@
     height: 28px;
   }
 
-  .hero-floating-card {
-    gap: 8px;
+  .hero-floating-card span,
+  .hero-floating-card strong {
+    font-size: 14px;
 
-    padding: 8px 10px;
+    line-height: 1.2;
+  }
+
+  .hero-card-top {
+    top: 55px;
+    left: 7px;
+  }
+
+  .hero-card-bottom {
+    right: 7px;
+    bottom: 55px;
+  }
+
+  .hero-card-grow {
+    left: 14px;
+    bottom: 30px;
+  }
+
+  /* -------------------------------------------------------
+     MINI PANEL
+  ------------------------------------------------------- */
+
+  .hero-mini-panel {
+    right: 8px;
+    bottom: 8px;
+
+    padding: 7px 9px;
+  }
+
+  .hero-mini-panel span,
+  .hero-mini-panel strong {
+    font-size: 14px;
+  }
+
+  /* -------------------------------------------------------
+     DECORATIVE ELEMENTS
+  ------------------------------------------------------- */
+
+  .hero-line-one {
+    width: 14%;
+  }
+
+  .hero-line-two {
+    width: 10%;
+  }
+
+  .hero-line-three {
+    display: none;
+  }
+
+  .hero-cross-one {
+    top: 16%;
+    right: 5%;
+  }
+
+  .hero-cross-two {
+    bottom: 13%;
+    left: 4%;
+  }
+
+  /* -------------------------------------------------------
+     CAPABILITIES
+  ------------------------------------------------------- */
+
+  .hero-capability {
+    min-height: 100px;
+
+    padding: 10px 3px;
+
+    gap: 5px;
+  }
+
+  .hero-capability-number {
+    font-size: 14px;
+  }
+
+  .hero-capability-icon {
+    width: 30px;
+    height: 30px;
+  }
+
+  .hero-capability-content strong,
+  .hero-capability-content span {
+    font-size: 14px;
+  }
+}
+
+/* =========================================================
+   EXTRA SMALL MOBILE
+========================================================= */
+
+@media (max-width: 380px) {
+
+  .hero-main {
+    padding-top: 34px;
+  }
+
+  .hero-title {
+    font-size: 38px;
+
+    letter-spacing: -1.8px;
+  }
+
+  .hero-description {
+    font-size: 14px;
+  }
+
+  .hero-trust-item {
+    padding: 14px 3px;
+  }
+
+  .hero-trust-item strong {
+    font-size: 19px;
+  }
+
+  .hero-trust-item span,
+  .hero-trust-item small {
+    font-size: 14px;
+  }
+
+  .hero-visual,
+  .hero-visual-frame {
+    min-height: 305px;
+  }
+
+  .hero-orbit-large {
+    width: 200px;
+    height: 200px;
+  }
+
+  .hero-orbit-small {
+    width: 130px;
+    height: 130px;
+  }
+
+  .hero-core {
+    width: 92px;
+    height: 92px;
+
+    min-width: 92px;
+    min-height: 92px;
+  }
+
+  .hero-floating-card {
+    max-width: 130px;
+
+    padding: 7px 8px;
+  }
+
+  .hero-card-icon {
+    width: 26px;
+    height: 26px;
+  }
+
+  .hero-floating-card span,
+  .hero-floating-card strong {
+    font-size: 14px;
+  }
+
+  .hero-card-top {
+    top: 50px;
+    left: 5px;
+  }
+
+  .hero-card-bottom {
+    right: 5px;
+    bottom: 48px;
+  }
+
+  .hero-card-grow {
+    left: 8px;
+    bottom: 24px;
+  }
+
+  .hero-system-status {
+    right: 7px;
+
+    font-size: 14px;
+  }
+
+  .hero-capability {
+    min-height: 94px;
+
+    padding-inline: 2px;
+  }
+
+  .hero-capability-icon {
+    width: 28px;
+    height: 28px;
+  }
+
+  .hero-capability-content strong,
+  .hero-capability-content span {
+    font-size: 14px;
   }
 }
 
@@ -1427,10 +2065,18 @@
 ========================================================= */
 
 @media (prefers-reduced-motion: reduce) {
+
   .hero-orbit-large,
   .hero-orbit-small,
   .hero-card-top,
-  .hero-card-bottom {
+  .hero-card-bottom,
+  .hero-card-grow {
     animation: none;
+  }
+
+  .hero-floating-card,
+  .hero-capability,
+  .hero-capability-arrow {
+    transition: none;
   }
 }

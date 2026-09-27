@@ -8,6 +8,8 @@
   background: var(--white);
 
   border-bottom: 1px solid var(--border);
+
+  overflow: hidden;
 }
 
 
@@ -18,9 +20,10 @@
 .website-maintenance-trust-inner {
   display: grid;
 
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns:
+    repeat(4, minmax(0, 1fr));
 
-  min-height: 105px;
+  min-height: 92px;
 
   border-left: 1px solid var(--border);
   border-right: 1px solid var(--border);
@@ -36,13 +39,21 @@
 
   align-items: center;
 
-  gap: 14px;
+  gap: 13px;
 
-  padding: 40px 35px;
+  min-width: 0;
+
+  padding: 22px clamp(16px, 2.2vw, 30px);
+
+  transition: background 0.25s ease;
 }
 
 .website-maintenance-trust-item + .website-maintenance-trust-item {
   border-left: 1px solid var(--border);
+}
+
+.website-maintenance-trust-item:hover {
+  background: var(--off-white);
 }
 
 
@@ -51,20 +62,26 @@
 ========================================================= */
 
 .website-maintenance-trust-icon {
-  flex-shrink: 0;
-
-  width: 42px;
-  height: 42px;
+  width: 40px;
+  height: 40px;
 
   display: flex;
+
   align-items: center;
   justify-content: center;
+
+  flex-shrink: 0;
 
   border-radius: 9px;
 
   color: var(--primary);
 
-  background: var(--light-green);
+  background: var(--primary-light);
+}
+
+.website-maintenance-trust-icon svg {
+  width: 18px;
+  height: 18px;
 }
 
 
@@ -73,6 +90,8 @@
 ========================================================= */
 
 .website-maintenance-trust-content {
+  min-width: 0;
+
   display: flex;
 
   flex-direction: column;
@@ -85,9 +104,11 @@
 
   font-size: 16px;
 
-  line-height: 1.2;
+  line-height: 1.25;
 
   font-weight: 800;
+
+  white-space: nowrap;
 }
 
 .website-maintenance-trust-content span {
@@ -100,16 +121,30 @@
 
 
 /* =========================================================
-   HOVER
+   LARGE TABLET
 ========================================================= */
 
-.website-maintenance-trust-item {
-  transition:
-    background 0.25s ease;
-}
+@media (max-width: 1100px) {
 
-.website-maintenance-trust-item:hover {
-  background: var(--off-white);
+  .website-maintenance-trust-inner {
+    min-height: 88px;
+  }
+
+  .website-maintenance-trust-item {
+    gap: 11px;
+
+    padding: 20px 17px;
+  }
+
+  .website-maintenance-trust-icon {
+    width: 38px;
+    height: 38px;
+  }
+
+  .website-maintenance-trust-content strong {
+    font-size: 15px;
+  }
+
 }
 
 
@@ -120,11 +155,21 @@
 @media (max-width: 900px) {
 
   .website-maintenance-trust-inner {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+
+    min-height: auto;
+  }
+
+  .website-maintenance-trust-item {
+    min-height: 82px;
+
+    padding: 18px 20px;
   }
 
   .website-maintenance-trust-item:nth-child(3) {
     border-left: 0;
+
     border-top: 1px solid var(--border);
   }
 
@@ -142,9 +187,8 @@
 @media (max-width: 640px) {
 
   .website-maintenance-trust-inner {
-    display: grid;
-
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-columns:
+      repeat(4, minmax(0, 1fr));
 
     min-height: auto;
 
@@ -153,13 +197,17 @@
   }
 
   .website-maintenance-trust-item {
+    min-height: 94px;
+
     flex-direction: column;
 
     justify-content: center;
 
+    align-items: center;
+
     gap: 7px;
 
-    padding: 15px 5px;
+    padding: 12px 4px;
 
     text-align: center;
   }
@@ -171,9 +219,16 @@
     border-top: 0;
   }
 
+  .website-maintenance-trust-item:nth-child(3),
+  .website-maintenance-trust-item:nth-child(4) {
+    border-top: 0;
+  }
+
   .website-maintenance-trust-icon {
     width: 34px;
     height: 34px;
+
+    border-radius: 8px;
   }
 
   .website-maintenance-trust-icon svg {
@@ -185,16 +240,96 @@
     align-items: center;
 
     gap: 3px;
+
+    width: 100%;
   }
 
   .website-maintenance-trust-content strong {
+    max-width: 100%;
+
     font-size: 14px;
+
+    line-height: 1.2;
+
+    white-space: normal;
   }
 
   .website-maintenance-trust-content span {
+    max-width: 100%;
+
     font-size: 14px;
 
-    line-height: 1.25;
+    line-height: 1.2;
+  }
+
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 420px) {
+
+  .website-maintenance-trust-item {
+    min-height: 88px;
+
+    gap: 6px;
+
+    padding: 10px 3px;
+  }
+
+  .website-maintenance-trust-icon {
+    width: 32px;
+    height: 32px;
+  }
+
+  .website-maintenance-trust-icon svg {
+    width: 15px;
+    height: 15px;
+  }
+
+  .website-maintenance-trust-content strong,
+  .website-maintenance-trust-content span {
+    font-size: 14px;
+  }
+
+}
+
+
+/* =========================================================
+   EXTRA SMALL
+========================================================= */
+
+@media (max-width: 360px) {
+
+  .website-maintenance-trust-item {
+    min-height: 84px;
+
+    padding-inline: 2px;
+  }
+
+  .website-maintenance-trust-icon {
+    width: 30px;
+    height: 30px;
+  }
+
+  .website-maintenance-trust-icon svg {
+    width: 14px;
+    height: 14px;
+  }
+
+}
+
+
+/* =========================================================
+   REDUCED MOTION
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .website-maintenance-trust-item {
+    transition: none;
   }
 
 }

@@ -138,11 +138,7 @@ export default function Hero() {
               <div className="hero-orbit hero-orbit-large" />
               <div className="hero-orbit hero-orbit-small" />
 
-              {/* Orbit Labels */}
-              <div className="hero-orbit-label hero-orbit-label-top">
-                DIGITAL PRESENCE
-              </div>
-
+            
               <div className="hero-orbit-label hero-orbit-label-right">
                 STRATEGY
               </div>
@@ -170,41 +166,11 @@ export default function Hero() {
 
               {/* Floating Cards */}
 
-              {/* BUILD */}
-              <div className="hero-floating-card hero-card-top">
-                <div className="hero-card-icon">
-                  <Code2 size={19} />
-                </div>
+         
 
-                <div>
-                  <span>01 / BUILD</span>
-                  <strong>Web Experience</strong>
-                </div>
-              </div>
+              
 
-              {/* REACH */}
-              <div className="hero-floating-card hero-card-bottom">
-                <div className="hero-card-icon">
-                  <Search size={19} />
-                </div>
-
-                <div>
-                  <span>02 / REACH</span>
-                  <strong>Search + Social</strong>
-                </div>
-              </div>
-
-              {/* GROW */}
-              <div className="hero-floating-card hero-card-grow">
-                <div className="hero-card-icon">
-                  <Share2 size={19} />
-                </div>
-
-                <div>
-                  <span>03 / GROW</span>
-                  <strong>Digital Growth</strong>
-                </div>
-              </div>
+           
 
 
 

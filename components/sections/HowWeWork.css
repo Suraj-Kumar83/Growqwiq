@@ -1,25 +1,21 @@
 /* =========================================================
-   HOW WE WORK
+   GROWQWIQ — HOW WE WORK
 ========================================================= */
 
 .how-we-work {
   position: relative;
-
   width: 100%;
-
   overflow: hidden;
 
   background: var(--color-white);
 
-  padding: 40px 0 0;
+  padding: 32px 0 0;
 }
 
 .hww-container {
   width: min(calc(100% - 48px), var(--container-width));
-
   margin-inline: auto;
 }
-
 
 /* =========================================================
    TOP HEADER
@@ -28,36 +24,34 @@
 .hww-top {
   display: grid;
 
-  grid-template-columns: 1.15fr 0.85fr;
+  grid-template-columns: minmax(0, 1.15fr) minmax(280px, 0.85fr);
 
-  gap: 80px;
+  gap: 60px;
 
   align-items: end;
 
-  padding-bottom: 75px;
+  padding-bottom: 58px;
 }
 
 .hww-heading {
-  max-width: 800px;
+  max-width: 760px;
+  min-width: 0;
 }
 
 .hww-label {
   display: inline-flex;
-
   align-items: center;
 
-  gap: 12px;
+  gap: 11px;
 
-  margin-bottom: 25px;
+  margin-bottom: 20px;
 
   font-family: var(--font-geist-mono), monospace;
 
   font-size: 14px;
-
   font-weight: 700;
 
   letter-spacing: 0.12em;
-
   text-transform: uppercase;
 
   color: var(--color-primary);
@@ -66,9 +60,10 @@
 .hww-label span {
   display: block;
 
-  width: 32px;
-
+  width: 28px;
   height: 2px;
+
+  flex-shrink: 0;
 
   background: var(--color-bronze);
 }
@@ -78,37 +73,38 @@
 
   font-family: var(--font-geist-mono), monospace;
 
-  font-size: clamp(46px, 6vw, 78px);
+  font-size: clamp(44px, 5.5vw, 72px);
 
   line-height: 0.98;
 
-  letter-spacing: -0.06em;
+  letter-spacing: -0.055em;
 
   font-weight: 800;
 
   color: var(--color-text-primary);
+
+  overflow-wrap: break-word;
 }
 
 .hww-heading h2 em {
   font-style: normal;
-
   color: var(--color-primary);
 }
 
 .hww-intro {
-  max-width: 440px;
-
+  max-width: 430px;
   margin-left: auto;
+  min-width: 0;
 }
 
 .hww-intro p {
-  margin: 0 0 30px;
+  margin: 0 0 24px;
 
   font-family: var(--font-geist-mono), monospace;
 
-  font-size: 16px;
+  font-size: 15px;
 
-  line-height: 1.75;
+  line-height: 1.7;
 
   font-weight: 400;
 
@@ -117,26 +113,24 @@
 
 .hww-intro-line {
   display: flex;
-
   align-items: center;
-
   justify-content: space-between;
 
-  padding-top: 18px;
+  gap: 16px;
+
+  padding-top: 15px;
 
   border-top: 1px solid var(--color-border);
 
   font-family: var(--font-geist-mono), monospace;
 
   font-size: 14px;
-
   font-weight: 700;
 
-  letter-spacing: 0.08em;
+  letter-spacing: 0.07em;
 
   color: var(--color-text-muted);
 }
-
 
 /* =========================================================
    PROCESS AREA
@@ -147,7 +141,7 @@
 
   background: var(--color-primary-dark);
 
-  padding: 40px 0;
+  padding: 32px 0;
 }
 
 .hww-process-container {
@@ -157,11 +151,14 @@
 
   display: grid;
 
-  grid-template-columns: 0.9fr 1.1fr;
+  grid-template-columns:
+    minmax(320px, 0.85fr)
+    minmax(0, 1.15fr);
 
-  gap: 70px;
+  gap: 52px;
+
+  align-items: stretch;
 }
-
 
 /* =========================================================
    LEFT VISUAL
@@ -170,7 +167,7 @@
 .hww-visual {
   position: relative;
 
-  min-height: 620px;
+  min-height: 540px;
 
   overflow: hidden;
 
@@ -181,10 +178,9 @@
 
 .hww-visual-grid {
   position: absolute;
-
   inset: 0;
 
-  opacity: 0.18;
+  opacity: 0.16;
 
   background-image:
     linear-gradient(
@@ -197,9 +193,16 @@
       transparent 1px
     );
 
-  background-size: 48px 48px;
+  background-size: 44px 44px;
 
   mask-image:
+    linear-gradient(
+      to bottom,
+      black 0%,
+      transparent 90%
+    );
+
+  -webkit-mask-image:
     linear-gradient(
       to bottom,
       black 0%,
@@ -212,11 +215,11 @@
 
   position: absolute;
 
-  width: 420px;
-  height: 420px;
+  width: 380px;
+  height: 380px;
 
-  top: -170px;
-  right: -170px;
+  top: -155px;
+  right: -155px;
 
   border: 1px solid rgba(255, 255, 255, 0.14);
 
@@ -228,11 +231,11 @@
 
   position: absolute;
 
-  width: 280px;
-  height: 280px;
+  width: 250px;
+  height: 250px;
 
-  top: -100px;
-  right: -100px;
+  top: -88px;
+  right: -88px;
 
   border: 1px solid rgba(176, 122, 36, 0.45);
 
@@ -241,17 +244,14 @@
 
 .hww-visual-content {
   position: relative;
-
   z-index: 2;
 
   height: 100%;
+  min-height: 540px;
 
-  min-height: 620px;
-
-  padding: 38px;
+  padding: 30px;
 
   display: flex;
-
   flex-direction: column;
 }
 
@@ -259,7 +259,6 @@
   font-family: var(--font-geist-mono), monospace;
 
   font-size: 14px;
-
   font-weight: 700;
 
   letter-spacing: 0.12em;
@@ -269,12 +268,11 @@
 
 .hww-big-number {
   margin-top: auto;
-
-  margin-bottom: 25px;
+  margin-bottom: 20px;
 
   font-family: var(--font-geist-mono), monospace;
 
-  font-size: clamp(130px, 15vw, 220px);
+  font-size: clamp(120px, 14vw, 190px);
 
   line-height: 0.75;
 
@@ -286,9 +284,9 @@
 }
 
 .hww-active-info {
-  max-width: 470px;
+  max-width: 450px;
 
-  padding-top: 25px;
+  padding-top: 20px;
 
   border-top: 1px solid rgba(255, 255, 255, 0.2);
 }
@@ -296,12 +294,11 @@
 .hww-active-step {
   display: block;
 
-  margin-bottom: 12px;
+  margin-bottom: 9px;
 
   font-family: var(--font-geist-mono), monospace;
 
   font-size: 14px;
-
   font-weight: 700;
 
   letter-spacing: 0.1em;
@@ -310,11 +307,11 @@
 }
 
 .hww-active-info h3 {
-  margin: 0 0 12px;
+  margin: 0 0 9px;
 
   font-family: var(--font-geist-mono), monospace;
 
-  font-size: 32px;
+  font-size: 28px;
 
   line-height: 1.1;
 
@@ -330,13 +327,12 @@
 
   font-family: var(--font-geist-mono), monospace;
 
-  font-size: 15px;
+  font-size: 14px;
 
-  line-height: 1.7;
+  line-height: 1.65;
 
   color: rgba(255, 255, 255, 0.72);
 }
-
 
 /* =========================================================
    VISUAL FOOTER
@@ -347,27 +343,25 @@
 
   z-index: 3;
 
-  left: 38px;
-  right: 38px;
-  bottom: 30px;
+  left: 30px;
+  right: 30px;
+  bottom: 22px;
 
-  padding-top: 18px;
+  padding-top: 14px;
 
   border-top: 1px solid rgba(255, 255, 255, 0.15);
 
   display: flex;
-
   align-items: center;
 
-  gap: 15px;
+  gap: 12px;
 
   font-family: var(--font-geist-mono), monospace;
 
   font-size: 14px;
-
   font-weight: 700;
 
-  letter-spacing: 0.1em;
+  letter-spacing: 0.08em;
 
   color: rgba(255, 255, 255, 0.55);
 }
@@ -390,11 +384,12 @@
 
   display: block;
 
+  flex-shrink: 0;
+
   border-radius: 50%;
 
   background: rgba(255, 255, 255, 0.3);
 }
-
 
 /* =========================================================
    STEPS
@@ -406,22 +401,24 @@
   flex-direction: column;
 
   justify-content: center;
+
+  min-width: 0;
 }
 
 .hww-step {
   width: 100%;
 
-  min-height: 95px;
+  min-height: 88px;
 
-  padding: 20px 0;
+  padding: 16px 0;
 
   display: grid;
 
-  grid-template-columns: 70px 1fr 50px;
+  grid-template-columns: 52px minmax(0, 1fr) 44px;
 
   align-items: center;
 
-  gap: 25px;
+  gap: 18px;
 
   border: 0;
 
@@ -436,8 +433,8 @@
   font-family: inherit;
 
   transition:
-    padding 0.35s ease,
-    border-color 0.35s ease;
+    padding 0.3s ease,
+    border-color 0.3s ease;
 }
 
 .hww-step:last-child {
@@ -446,7 +443,7 @@
 
 .hww-step:hover,
 .hww-step.is-active {
-  padding-left: 18px;
+  padding-left: 14px;
 
   border-color: var(--color-bronze);
 }
@@ -455,7 +452,6 @@
   font-family: var(--font-geist-mono), monospace;
 
   font-size: 14px;
-
   font-weight: 700;
 
   color: rgba(255, 255, 255, 0.4);
@@ -472,13 +468,15 @@
 
   flex-direction: column;
 
-  gap: 8px;
+  gap: 6px;
+
+  min-width: 0;
 }
 
 .hww-step-title {
   font-family: var(--font-geist-mono), monospace;
 
-  font-size: clamp(24px, 3vw, 38px);
+  font-size: clamp(23px, 2.6vw, 34px);
 
   line-height: 1;
 
@@ -515,14 +513,15 @@
 }
 
 .hww-step-icon {
-  width: 46px;
-  height: 46px;
+  width: 42px;
+  height: 42px;
 
   display: flex;
 
   align-items: center;
-
   justify-content: center;
+
+  flex-shrink: 0;
 
   border: 1px solid rgba(255, 255, 255, 0.18);
 
@@ -547,21 +546,20 @@
   transform: rotate(45deg);
 }
 
-
 /* =========================================================
    BOTTOM
 ========================================================= */
 
 .hww-bottom {
-  min-height: 105px;
+  min-height: 88px;
 
   display: grid;
 
-  grid-template-columns: auto 1fr auto;
+  grid-template-columns: auto minmax(0, 1fr) auto;
 
   align-items: center;
 
-  gap: 40px;
+  gap: 30px;
 
   border-bottom: 1px solid var(--color-border);
 }
@@ -571,12 +569,11 @@
 
   align-items: center;
 
-  gap: 14px;
+  gap: 12px;
 
   font-family: var(--font-geist-mono), monospace;
 
   font-size: 14px;
-
   font-weight: 800;
 
   letter-spacing: 0.1em;
@@ -606,8 +603,9 @@
   font-family: var(--font-geist-mono), monospace;
 
   font-size: 14px;
-
   font-weight: 500;
+
+  line-height: 1.5;
 
   color: var(--color-text-muted);
 }
@@ -617,9 +615,13 @@
 
   align-items: center;
 
-  gap: 10px;
+  justify-content: center;
 
-  padding: 13px 20px;
+  gap: 9px;
+
+  min-height: 46px;
+
+  padding: 11px 18px;
 
   background: var(--color-primary);
 
@@ -628,170 +630,128 @@
   font-family: var(--font-geist-mono), monospace;
 
   font-size: 14px;
-
   font-weight: 700;
 
   text-decoration: none;
 
   transition:
     background 0.3s ease,
-    gap 0.3s ease;
+    gap 0.3s ease,
+    transform 0.3s ease;
 }
 
 .hww-cta:hover {
   background: var(--color-bronze);
 
-  gap: 15px;
+  gap: 13px;
+
+  transform: translateY(-2px);
 }
 
+/* =========================================================
+   LARGE TABLET
+========================================================= */
+
+@media (max-width: 1200px) {
+
+  .hww-top {
+    gap: 45px;
+  }
+
+  .hww-process-container {
+    grid-template-columns:
+      minmax(300px, 0.85fr)
+      minmax(0, 1.15fr);
+
+    gap: 40px;
+  }
+
+  .hww-visual,
+  .hww-visual-content {
+    min-height: 500px;
+  }
+
+  .hww-big-number {
+    font-size: clamp(110px, 13vw, 170px);
+  }
+
+  .hww-step {
+    grid-template-columns: 46px minmax(0, 1fr) 42px;
+
+    gap: 14px;
+  }
+
+  .hww-step-title {
+    font-size: clamp(22px, 2.7vw, 31px);
+  }
+}
 
 /* =========================================================
    TABLET
 ========================================================= */
 
-@media (max-width: 1100px) {
+@media (max-width: 1024px) {
 
   .how-we-work {
-    padding-top: 35px;
+    padding-top: 28px;
   }
 
   .hww-top {
-    gap: 50px;
+    grid-template-columns:
+      minmax(0, 1fr)
+      minmax(250px, 0.75fr);
 
-    grid-template-columns: 1fr 0.8fr;
-  }
+    gap: 35px;
 
-  .hww-process-container {
-    grid-template-columns: 0.85fr 1.15fr;
-
-    gap: 45px;
-  }
-
-  .hww-visual {
-    min-height: 570px;
-  }
-
-  .hww-visual-content {
-    min-height: 570px;
-
-    padding: 30px;
-  }
-
-  .hww-visual-footer {
-    left: 30px;
-    right: 30px;
-  }
-
-  .hww-step {
-    grid-template-columns: 55px 1fr 46px;
-
-    gap: 18px;
-  }
-
-  .hww-step-title {
-    font-size: 28px;
-  }
-
-}
-
-
-/* =========================================================
-   MOBILE
-========================================================= */
-
-@media (max-width: 768px) {
-
-  .how-we-work {
-    padding-top: 80px;
-  }
-
-  .hww-container {
-    width: min(calc(100% - 32px), var(--container-width));
-  }
-
-  .hww-top {
-    display: block;
-
-    padding-bottom: 55px;
+    padding-bottom: 48px;
   }
 
   .hww-heading h2 {
-    font-size: clamp(44px, 11vw, 58px);
-  }
-
-  .hww-intro {
-    max-width: none;
-
-    margin-top: 30px;
+    font-size: clamp(42px, 6vw, 62px);
   }
 
   .hww-intro p {
-    font-size: 15px;
+    font-size: 14px;
   }
 
   .hww-process {
-    padding: 20px 0 25px;
+    padding: 26px 0;
   }
 
   .hww-process-container {
-    width: min(calc(100% - 32px), var(--container-width));
-
-    display: flex;
-
-    flex-direction: column;
-
-    gap: 35px;
+    gap: 30px;
   }
 
-  .hww-visual {
-    min-height: 480px;
+  .hww-visual,
+  .hww-visual-content {
+    min-height: 470px;
   }
 
   .hww-visual-content {
-    min-height: 480px;
-
-    padding: 25px;
-  }
-
-  .hww-big-number {
-    font-size: 140px;
-  }
-
-  .hww-active-info h3 {
-    font-size: 28px;
-  }
-
-  .hww-active-info p {
-    font-size: 15px;
+    padding: 26px;
   }
 
   .hww-visual-footer {
-    left: 25px;
-    right: 25px;
-    bottom: 22px;
+    left: 26px;
+    right: 26px;
   }
 
-  .hww-step {
-    min-height: 85px;
-
-    grid-template-columns: 45px 1fr 42px;
-
-    gap: 12px;
-
-    padding: 18px 0;
-  }
-
-  .hww-step:hover,
-  .hww-step.is-active {
-    padding-left: 10px;
-  }
-
-  .hww-step-title {
+  .hww-active-info h3 {
     font-size: 25px;
   }
 
-  .hww-step-focus {
-    font-size: 14px;
+  .hww-step {
+    min-height: 82px;
+
+    grid-template-columns: 42px minmax(0, 1fr) 40px;
+
+    gap: 12px;
+
+    padding: 14px 0;
+  }
+
+  .hww-step-title {
+    font-size: 23px;
   }
 
   .hww-step-icon {
@@ -800,23 +760,323 @@
   }
 
   .hww-bottom {
-    padding: 28px 0;
+    gap: 22px;
+  }
+}
 
+/* =========================================================
+   TABLET PORTRAIT / LARGE MOBILE
+========================================================= */
+
+@media (max-width: 900px) {
+
+  .hww-top {
+    display: block;
+
+    padding-bottom: 42px;
+  }
+
+  .hww-heading {
+    max-width: 700px;
+  }
+
+  .hww-intro {
+    max-width: 620px;
+
+    margin: 24px 0 0;
+  }
+
+  .hww-process-container {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 28px;
+  }
+
+  .hww-visual,
+  .hww-visual-content {
+    min-height: 420px;
+  }
+
+  .hww-visual {
+    width: 100%;
+  }
+
+  .hww-big-number {
+    font-size: clamp(120px, 20vw, 180px);
+  }
+
+  .hww-active-info {
+    max-width: 560px;
+  }
+
+  .hww-steps {
+    width: 100%;
+  }
+
+  .hww-step {
+    min-height: 84px;
+  }
+
+  .hww-bottom {
+    grid-template-columns: 1fr auto;
+
+    gap: 18px;
+
+    padding: 22px 0;
+  }
+
+  .hww-bottom p {
+    grid-column: 1 / -1;
+
+    grid-row: 1;
+
+    text-align: left;
+  }
+
+  .hww-framework {
+    grid-column: 1;
+
+    grid-row: 2;
+  }
+
+  .hww-cta {
+    grid-column: 2;
+
+    grid-row: 2;
+  }
+}
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 768px) {
+
+  .how-we-work {
+    padding-top: 26px;
+  }
+
+  .hww-container {
+    width: min(calc(100% - 32px), var(--container-width));
+  }
+
+  /* -------------------------------------------------------
+     HEADER
+  ------------------------------------------------------- */
+
+  .hww-top {
+    padding-bottom: 34px;
+  }
+
+  .hww-label {
+    gap: 9px;
+
+    margin-bottom: 16px;
+
+    font-size: 14px;
+  }
+
+  .hww-label span {
+    width: 24px;
+  }
+
+  .hww-heading h2 {
+    font-size: clamp(40px, 10vw, 56px);
+
+    line-height: 1;
+
+    letter-spacing: -0.05em;
+  }
+
+  .hww-intro {
+    margin-top: 22px;
+  }
+
+  .hww-intro p {
+    margin-bottom: 18px;
+
+    font-size: 14px;
+
+    line-height: 1.7;
+  }
+
+  .hww-intro-line {
+    padding-top: 13px;
+
+    font-size: 14px;
+  }
+
+  /* -------------------------------------------------------
+     PROCESS
+  ------------------------------------------------------- */
+
+  .hww-process {
+    padding: 18px 0 22px;
+  }
+
+  .hww-process-container {
+    width: min(calc(100% - 32px), var(--container-width));
+
+    gap: 22px;
+  }
+
+  /* -------------------------------------------------------
+     VISUAL
+  ------------------------------------------------------- */
+
+  .hww-visual,
+  .hww-visual-content {
+    min-height: 390px;
+  }
+
+  .hww-visual-content {
+    padding: 22px;
+  }
+
+  .hww-visual-grid {
+    background-size: 36px 36px;
+  }
+
+  .hww-visual::before {
+    width: 300px;
+    height: 300px;
+
+    top: -130px;
+    right: -130px;
+  }
+
+  .hww-visual::after {
+    width: 205px;
+    height: 205px;
+
+    top: -82px;
+    right: -82px;
+  }
+
+  .hww-visual-label {
+    font-size: 14px;
+  }
+
+  .hww-big-number {
+    margin-bottom: 16px;
+
+    font-size: clamp(105px, 29vw, 150px);
+  }
+
+  .hww-active-info {
+    padding-top: 16px;
+  }
+
+  .hww-active-step {
+    margin-bottom: 7px;
+
+    font-size: 14px;
+  }
+
+  .hww-active-info h3 {
+    margin-bottom: 7px;
+
+    font-size: 24px;
+  }
+
+  .hww-active-info p {
+    font-size: 14px;
+
+    line-height: 1.6;
+  }
+
+  .hww-visual-footer {
+    left: 22px;
+    right: 22px;
+    bottom: 16px;
+
+    gap: 9px;
+
+    padding-top: 11px;
+
+    font-size: 14px;
+  }
+
+  /* -------------------------------------------------------
+     STEPS
+  ------------------------------------------------------- */
+
+  .hww-step {
+    min-height: 78px;
+
+    grid-template-columns: 38px minmax(0, 1fr) 38px;
+
+    gap: 10px;
+
+    padding: 13px 0;
+  }
+
+  .hww-step:hover,
+  .hww-step.is-active {
+    padding-left: 8px;
+  }
+
+  .hww-step-title {
+    font-size: clamp(21px, 6vw, 27px);
+
+    line-height: 1.05;
+  }
+
+  .hww-step-focus {
+    font-size: 14px;
+
+    line-height: 1.35;
+  }
+
+  .hww-step-icon {
+    width: 38px;
+    height: 38px;
+  }
+
+  /* -------------------------------------------------------
+     BOTTOM
+  ------------------------------------------------------- */
+
+  .hww-bottom {
     display: flex;
 
     flex-direction: column;
 
     align-items: flex-start;
 
-    gap: 22px;
+    gap: 16px;
+
+    min-height: auto;
+
+    padding: 22px 0;
   }
 
   .hww-bottom p {
+    order: 1;
+
+    width: 100%;
+
     text-align: left;
   }
 
-}
+  .hww-framework {
+    order: 2;
 
+    gap: 10px;
+
+    font-size: 14px;
+  }
+
+  .hww-cta {
+    order: 3;
+
+    width: 100%;
+
+    min-height: 48px;
+  }
+}
 
 /* =========================================================
    SMALL MOBILE
@@ -825,63 +1085,255 @@
 @media (max-width: 480px) {
 
   .how-we-work {
-    padding-top: 30px;
+    padding-top: 22px;
+  }
+
+  .hww-container {
+    width: min(calc(100% - 28px), var(--container-width));
+  }
+
+  .hww-top {
+    padding-bottom: 30px;
+  }
+
+  .hww-label {
+    font-size: 14px;
+
+    letter-spacing: 0.08em;
   }
 
   .hww-heading h2 {
     font-size: 40px;
+
+    letter-spacing: -0.045em;
+  }
+
+  .hww-intro {
+    margin-top: 20px;
+  }
+
+  .hww-intro p {
+    font-size: 14px;
+
+    line-height: 1.65;
+  }
+
+  .hww-intro-line {
+    font-size: 14px;
+
+    gap: 12px;
+  }
+
+  /* -------------------------------------------------------
+     PROCESS
+  ------------------------------------------------------- */
+
+  .hww-process {
+    padding: 14px 0 18px;
   }
 
   .hww-process-container {
-    gap: 25px;
+    width: min(calc(100% - 28px), var(--container-width));
+
+    gap: 18px;
   }
 
-  .hww-visual {
-    min-height: 440px;
+  /* -------------------------------------------------------
+     VISUAL
+  ------------------------------------------------------- */
+
+  .hww-visual,
+  .hww-visual-content {
+    min-height: 350px;
   }
 
   .hww-visual-content {
-    min-height: 440px;
+    padding: 19px;
+  }
 
-    padding: 22px;
+  .hww-visual::before {
+    width: 250px;
+    height: 250px;
+
+    top: -110px;
+    right: -110px;
+  }
+
+  .hww-visual::after {
+    width: 170px;
+    height: 170px;
+
+    top: -70px;
+    right: -70px;
   }
 
   .hww-big-number {
-    font-size: 115px;
+    font-size: 105px;
 
-    margin-bottom: 20px;
+    margin-bottom: 14px;
+  }
+
+  .hww-active-info {
+    padding-top: 14px;
   }
 
   .hww-active-info h3 {
-    font-size: 25px;
-  }
-
-  .hww-visual-footer {
-    left: 22px;
-    right: 22px;
-
-    bottom: 18px;
-  }
-
-  .hww-step {
-    grid-template-columns: 38px 1fr 38px;
-
-    gap: 10px;
-  }
-
-  .hww-step-title {
     font-size: 22px;
   }
 
-  .hww-step-icon {
-    width: 36px;
-    height: 36px;
+  .hww-active-info p {
+    font-size: 14px;
+
+    line-height: 1.55;
   }
+
+  .hww-visual-footer {
+    left: 19px;
+    right: 19px;
+    bottom: 13px;
+
+    gap: 7px;
+
+    font-size: 14px;
+  }
+
+  /* -------------------------------------------------------
+     STEPS
+  ------------------------------------------------------- */
+
+  .hww-step {
+    min-height: 74px;
+
+    grid-template-columns: 30px minmax(0, 1fr) 34px;
+
+    gap: 8px;
+
+    padding: 12px 0;
+  }
+
+  .hww-step:hover,
+  .hww-step.is-active {
+    padding-left: 5px;
+  }
+
+  .hww-step-number {
+    font-size: 14px;
+  }
+
+  .hww-step-title {
+    font-size: 20px;
+  }
+
+  .hww-step-focus {
+    font-size: 14px;
+
+    line-height: 1.3;
+  }
+
+  .hww-step-icon {
+    width: 34px;
+    height: 34px;
+  }
+
+  .hww-step-icon svg {
+    width: 15px;
+    height: 15px;
+  }
+
+  /* -------------------------------------------------------
+     FRAMEWORK
+  ------------------------------------------------------- */
 
   .hww-framework {
     flex-wrap: wrap;
 
-    line-height: 1.6;
+    gap: 8px;
+
+    font-size: 14px;
+
+    line-height: 1.5;
   }
 
+  .hww-cta {
+    font-size: 14px;
+  }
+}
+
+/* =========================================================
+   EXTRA SMALL
+========================================================= */
+
+@media (max-width: 380px) {
+
+  .hww-container,
+  .hww-process-container {
+    width: min(calc(100% - 24px), var(--container-width));
+  }
+
+  .hww-heading h2 {
+    font-size: 37px;
+  }
+
+  .hww-intro p {
+    font-size: 14px;
+  }
+
+  .hww-visual,
+  .hww-visual-content {
+    min-height: 325px;
+  }
+
+  .hww-visual-content {
+    padding: 17px;
+  }
+
+  .hww-big-number {
+    font-size: 92px;
+  }
+
+  .hww-active-info h3 {
+    font-size: 21px;
+  }
+
+  .hww-active-info p {
+    font-size: 14px;
+  }
+
+  .hww-visual-footer {
+    left: 17px;
+    right: 17px;
+
+    font-size: 14px;
+  }
+
+  .hww-step {
+    grid-template-columns: 27px minmax(0, 1fr) 32px;
+
+    gap: 6px;
+  }
+
+  .hww-step-title {
+    font-size: 19px;
+  }
+
+  .hww-step-icon {
+    width: 32px;
+    height: 32px;
+  }
+}
+
+/* =========================================================
+   REDUCED MOTION
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .hww-step,
+  .hww-step-number,
+  .hww-step-title,
+  .hww-step-focus,
+  .hww-step-icon,
+  .hww-cta {
+    transition: none;
+  }
 }

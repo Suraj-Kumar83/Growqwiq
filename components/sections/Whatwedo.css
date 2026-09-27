@@ -4,11 +4,8 @@
 
 .what-we-do-section {
   position: relative;
-
-  padding: 40px 0;
-
+  padding: clamp(56px, 6vw, 88px) 0;
   overflow: hidden;
-
   background: var(--color-white);
 }
 
@@ -19,52 +16,55 @@
 
 .what-we-do-header {
   display: grid;
+  grid-template-columns: minmax(150px, 0.65fr) minmax(0, 1.35fr);
 
-  grid-template-columns: 0.7fr 1.3fr;
+  gap: clamp(28px, 5vw, 70px);
 
-  gap: 80px;
-
-  padding-bottom: 60px;
+  padding-bottom: clamp(32px, 4vw, 48px);
 
   border-bottom: 1px solid var(--color-border);
 }
 
 
-/* Label */
+/* =========================================================
+   LABEL
+========================================================= */
 
 .what-we-do-label {
   display: flex;
   align-items: center;
-
   align-self: flex-start;
 
-  gap: 12px;
+  gap: 10px;
 
-  padding-top: 9px;
+  padding-top: 6px;
 
   color: var(--color-text-muted);
 
   font-family: var(--font-geist-mono), monospace;
-
   font-size: 14px;
-
   font-weight: 700;
-
-  letter-spacing: 2px;
+  line-height: 1.4;
+  letter-spacing: 1.4px;
 }
 
 .what-we-do-label-line {
-  width: 32px;
+  flex: 0 0 28px;
+
+  width: 28px;
   height: 1px;
 
   background: var(--color-bronze);
 }
 
 
-/* Header content */
+/* =========================================================
+   HEADER CONTENT
+========================================================= */
 
 .what-we-do-header-content {
   max-width: 820px;
+  min-width: 0;
 }
 
 .what-we-do-header-content h2 {
@@ -75,30 +75,23 @@
   color: var(--color-text-primary);
 
   font-family: var(--font-geist-mono), monospace;
-
-  font-size: clamp(40px, 4.7vw, 70px);
-
+  font-size: clamp(42px, 5vw, 68px);
   font-weight: 700;
-
-  line-height: 1.03;
-
-  letter-spacing: -3px;
+  line-height: 1.02;
+  letter-spacing: -2.8px;
 }
 
 .what-we-do-header-content p {
   max-width: 620px;
 
-  margin: 28px 0 0;
+  margin: 18px 0 0;
 
   color: var(--color-text-secondary);
 
   font-family: var(--font-geist-mono), monospace;
-
   font-size: 14px;
-
   font-weight: 400;
-
-  line-height: 1.8;
+  line-height: 1.7;
 }
 
 
@@ -108,12 +101,11 @@
 
 .what-we-do-grid {
   display: grid;
-
   grid-template-columns: repeat(2, minmax(0, 1fr));
 
-  gap: 20px;
+  gap: 18px;
 
-  margin-top: 20px;
+  margin-top: 18px;
 }
 
 
@@ -124,9 +116,9 @@
 .what-we-do-card {
   position: relative;
 
-  min-height: 620px;
+  min-height: 0;
 
-  padding: 30px;
+  padding: clamp(22px, 2.5vw, 30px);
 
   overflow: hidden;
 
@@ -141,16 +133,18 @@
 }
 
 .what-we-do-card:hover {
-  transform: translateY(-6px);
+  transform: translateY(-4px);
 
   border-color: var(--color-border-dark);
 
   box-shadow:
-    0 25px 70px rgba(23, 32, 30, 0.08);
+    0 22px 60px rgba(23, 32, 30, 0.08);
 }
 
 
-/* BUILD card */
+/* =========================================================
+   BUILD CARD
+========================================================= */
 
 .what-we-do-card-build {
   background:
@@ -163,7 +157,9 @@
 }
 
 
-/* REACH card */
+/* =========================================================
+   REACH CARD
+========================================================= */
 
 .what-we-do-card-reach {
   background:
@@ -182,7 +178,6 @@
 
 .what-we-do-card-grid {
   position: absolute;
-
   inset: 0;
 
   pointer-events: none;
@@ -203,17 +198,19 @@
 
   background-size: 42px 42px;
 
-  mask-image: linear-gradient(
-    to bottom right,
-    black,
-    transparent 75%
-  );
+  mask-image:
+    linear-gradient(
+      to bottom right,
+      black,
+      transparent 75%
+    );
 
-  -webkit-mask-image: linear-gradient(
-    to bottom right,
-    black,
-    transparent 75%
-  );
+  -webkit-mask-image:
+    linear-gradient(
+      to bottom right,
+      black,
+      transparent 75%
+    );
 }
 
 
@@ -229,33 +226,32 @@
   display: flex;
   align-items: center;
 
-  gap: 14px;
+  gap: 12px;
 }
 
 .what-we-do-number {
+  flex-shrink: 0;
+
   color: var(--color-text-light);
 
   font-family: var(--font-geist-mono), monospace;
-
   font-size: 14px;
-
   font-weight: 700;
+  line-height: 1.3;
 }
 
 .what-we-do-card-label {
-  padding: 7px 10px;
+  padding: 6px 9px;
 
   color: var(--color-white);
 
   background: var(--color-primary);
 
   font-family: var(--font-geist-mono), monospace;
-
   font-size: 14px;
-
   font-weight: 700;
-
-  letter-spacing: 1.5px;
+  line-height: 1.3;
+  letter-spacing: 1.2px;
 }
 
 .what-we-do-card-reach .what-we-do-card-label {
@@ -263,12 +259,16 @@
 }
 
 
-/* Arrow */
+/* =========================================================
+   CARD ARROW
+========================================================= */
 
 .what-we-do-card-arrow {
   display: flex;
   align-items: center;
   justify-content: center;
+
+  flex: 0 0 40px;
 
   width: 40px;
   height: 40px;
@@ -310,10 +310,10 @@
   align-items: center;
   justify-content: center;
 
-  width: 62px;
-  height: 62px;
+  width: 58px;
+  height: 58px;
 
-  margin-top: 72px;
+  margin-top: clamp(42px, 5vw, 62px);
 
   color: var(--color-primary);
 
@@ -322,7 +322,7 @@
   background: rgba(255, 255, 255, 0.75);
 
   box-shadow:
-    0 10px 30px rgba(0, 77, 64, 0.06);
+    0 9px 26px rgba(0, 77, 64, 0.06);
 }
 
 .what-we-do-card-reach .what-we-do-icon {
@@ -331,7 +331,7 @@
   border-color: rgba(176, 122, 36, 0.18);
 
   box-shadow:
-    0 10px 30px rgba(176, 122, 36, 0.07);
+    0 9px 26px rgba(176, 122, 36, 0.07);
 }
 
 
@@ -344,23 +344,21 @@
 
   z-index: 2;
 
-  margin-top: 28px;
+  margin-top: 24px;
 }
 
 .what-we-do-mini-label {
   display: block;
 
-  margin-bottom: 14px;
+  margin-bottom: 11px;
 
   color: var(--color-text-muted);
 
   font-family: var(--font-geist-mono), monospace;
-
   font-size: 14px;
-
   font-weight: 700;
-
-  letter-spacing: 1.7px;
+  line-height: 1.3;
+  letter-spacing: 1.4px;
 }
 
 .what-we-do-card-content h3 {
@@ -371,28 +369,22 @@
   color: var(--color-text-primary);
 
   font-family: var(--font-geist-mono), monospace;
-
-  font-size: clamp(27px, 3vw, 42px);
-
+  font-size: clamp(27px, 3vw, 40px);
   font-weight: 700;
-
   line-height: 1.08;
-
-  letter-spacing: -1.8px;
+  letter-spacing: -1.6px;
 }
 
 .what-we-do-card-content p {
   max-width: 510px;
 
-  margin: 22px 0 0;
+  margin: 17px 0 0;
 
   color: var(--color-text-secondary);
 
   font-family: var(--font-geist-mono), monospace;
-
   font-size: 14px;
-
-  line-height: 1.75;
+  line-height: 1.7;
 }
 
 
@@ -405,7 +397,7 @@
 
   z-index: 2;
 
-  margin-top: 30px;
+  margin-top: 24px;
 
   border-top: 1px solid var(--color-border);
 }
@@ -414,9 +406,9 @@
   display: flex;
   align-items: center;
 
-  gap: 14px;
+  gap: 12px;
 
-  min-height: 43px;
+  min-height: 41px;
 
   border-bottom: 1px solid var(--color-border);
 
@@ -428,28 +420,31 @@
 }
 
 .what-we-do-service span {
+  flex: 0 0 22px;
+
   width: 22px;
 
   color: var(--color-text-light);
 
   font-family: var(--font-geist-mono), monospace;
-
   font-size: 14px;
-
   font-weight: 700;
 }
 
 .what-we-do-service strong {
+  min-width: 0;
+
   color: var(--color-text-primary);
 
   font-family: var(--font-geist-mono), monospace;
-
   font-size: 14px;
-
   font-weight: 500;
+  line-height: 1.4;
 }
 
 .what-we-do-service svg {
+  flex-shrink: 0;
+
   margin-left: auto;
 
   color: var(--color-text-light);
@@ -464,7 +459,7 @@
 }
 
 .what-we-do-service:hover {
-  padding-left: 6px;
+  padding-left: 5px;
 
   color: var(--color-primary);
 }
@@ -485,22 +480,21 @@
 
   z-index: 2;
 
-  margin-top: 26px;
+  margin-top: 21px;
 }
 
 .what-we-do-link {
   display: inline-flex;
   align-items: center;
 
-  gap: 9px;
+  gap: 8px;
 
   color: var(--color-primary);
 
   font-family: var(--font-geist-mono), monospace;
-
   font-size: 14px;
-
   font-weight: 700;
+  line-height: 1.4;
 
   text-decoration: none;
 
@@ -516,7 +510,7 @@
 }
 
 .what-we-do-link:hover {
-  gap: 13px;
+  gap: 12px;
 }
 
 
@@ -526,29 +520,32 @@
 
 .what-we-do-bottom {
   display: flex;
-
   align-items: center;
   justify-content: space-between;
 
-  gap: 30px;
+  gap: 24px;
 
-  padding: 26px 0 0;
+  padding-top: 22px;
 }
 
 
-/* Left */
+/* =========================================================
+   BOTTOM LEFT
+========================================================= */
 
 .what-we-do-bottom-left {
   display: flex;
   align-items: center;
 
-  gap: 14px;
+  gap: 12px;
 }
 
 .what-we-do-bottom-icon {
   display: flex;
   align-items: center;
   justify-content: center;
+
+  flex: 0 0 42px;
 
   width: 42px;
   height: 42px;
@@ -566,44 +563,41 @@
   color: var(--color-text-light);
 
   font-family: var(--font-geist-mono), monospace;
-
   font-size: 14px;
-
   font-weight: 700;
-
-  letter-spacing: 1.5px;
+  line-height: 1.3;
+  letter-spacing: 1.3px;
 }
 
 .what-we-do-bottom-left strong {
   display: block;
 
-  margin-top: 4px;
+  margin-top: 3px;
 
   color: var(--color-text-primary);
 
   font-family: var(--font-geist-mono), monospace;
-
   font-size: 14px;
-
   font-weight: 700;
+  line-height: 1.4;
 }
 
 
-/* Framework */
+/* =========================================================
+   FRAMEWORK
+========================================================= */
 
 .what-we-do-framework {
   display: flex;
   align-items: center;
 
-  gap: 13px;
+  gap: 11px;
 
   font-family: var(--font-geist-mono), monospace;
-
   font-size: 14px;
-
   font-weight: 700;
-
-  letter-spacing: 1px;
+  line-height: 1.4;
+  letter-spacing: 0.8px;
 }
 
 .framework-build {
@@ -624,23 +618,15 @@
 
 
 /* =========================================================
-   TABLET
+   LARGE TABLET
 ========================================================= */
 
-@media (max-width: 1000px) {
-
-  .what-we-do-section {
-    padding: 90px 0;
-  }
+@media (max-width: 1100px) {
 
   .what-we-do-header {
-    grid-template-columns: 1fr;
+    grid-template-columns: 150px minmax(0, 1fr);
 
-    gap: 30px;
-  }
-
-  .what-we-do-label {
-    padding-top: 0;
+    gap: 28px;
   }
 
   .what-we-do-grid {
@@ -648,13 +634,70 @@
   }
 
   .what-we-do-card {
-    min-height: 600px;
+    padding: 22px;
+  }
 
+  .what-we-do-card-content h3 {
+    font-size: clamp(26px, 3vw, 34px);
+  }
+
+  .what-we-do-icon {
+    margin-top: 48px;
+  }
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 900px) {
+
+  .what-we-do-section {
+    padding: 58px 0;
+  }
+
+  .what-we-do-header {
+    display: flex;
+    flex-direction: column;
+
+    gap: 20px;
+
+    padding-bottom: 32px;
+  }
+
+  .what-we-do-label {
+    padding-top: 0;
+  }
+
+  .what-we-do-header-content h2 {
+    font-size: clamp(40px, 7vw, 58px);
+
+    letter-spacing: -2.2px;
+  }
+
+  .what-we-do-header-content p {
+    margin-top: 15px;
+  }
+
+  .what-we-do-grid {
+    grid-template-columns: 1fr;
+
+    gap: 14px;
+
+    margin-top: 14px;
+  }
+
+  .what-we-do-card {
     padding: 24px;
   }
 
   .what-we-do-icon {
-    margin-top: 55px;
+    margin-top: 48px;
+  }
+
+  .what-we-do-card-content h3 {
+    font-size: clamp(28px, 5vw, 38px);
   }
 }
 
@@ -663,60 +706,139 @@
    MOBILE
 ========================================================= */
 
-@media (max-width: 768px) {
+@media (max-width: 650px) {
 
   .what-we-do-section {
-    padding: 75px 0;
+    padding: 50px 0;
   }
 
   .what-we-do-header {
-    padding-bottom: 40px;
+    gap: 18px;
+
+    padding-bottom: 28px;
+  }
+
+  .what-we-do-label {
+    gap: 9px;
+
+    font-size: 14px;
+    letter-spacing: 1px;
+  }
+
+  .what-we-do-label-line {
+    flex-basis: 24px;
+
+    width: 24px;
   }
 
   .what-we-do-header-content h2 {
-    font-size: clamp(35px, 9vw, 52px);
+    font-size: clamp(36px, 10vw, 50px);
 
-    letter-spacing: -2px;
+    letter-spacing: -1.8px;
   }
 
   .what-we-do-header-content p {
-    margin-top: 20px;
+    margin-top: 13px;
+
+    font-size: 14px;
+    line-height: 1.65;
+  }
+
+  .what-we-do-grid {
+    gap: 12px;
+  }
+
+  .what-we-do-card {
+    padding: 19px;
+  }
+
+  .what-we-do-card-top {
+    gap: 9px;
+  }
+
+  .what-we-do-card-label {
+    padding: 6px 8px;
+
+    font-size: 14px;
+    letter-spacing: 1px;
+  }
+
+  .what-we-do-card-arrow {
+    flex-basis: 38px;
+
+    width: 38px;
+    height: 38px;
+  }
+
+  .what-we-do-icon {
+    width: 54px;
+    height: 54px;
+
+    margin-top: 42px;
+  }
+
+  .what-we-do-card-content {
+    margin-top: 21px;
+  }
+
+  .what-we-do-mini-label {
+    margin-bottom: 9px;
 
     font-size: 14px;
   }
 
-  .what-we-do-grid {
-    grid-template-columns: 1fr;
-
-    gap: 14px;
-  }
-
-  .what-we-do-card {
-    min-height: auto;
-
-    padding: 22px;
-  }
-
-  .what-we-do-icon {
-    margin-top: 55px;
-  }
-
   .what-we-do-card-content h3 {
-    font-size: 29px;
+    font-size: 28px;
 
-    letter-spacing: -1.3px;
+    letter-spacing: -1.2px;
   }
 
   .what-we-do-card-content p {
-    font-size: 12px;
+    margin-top: 13px;
+
+    font-size: 14px;
+    line-height: 1.65;
+  }
+
+  .what-we-do-services {
+    margin-top: 20px;
+  }
+
+  .what-we-do-service {
+    min-height: 40px;
+
+    gap: 10px;
+  }
+
+  .what-we-do-service strong {
+    font-size: 14px;
+  }
+
+  .what-we-do-service svg {
+    opacity: 1;
+
+    transform: none;
+  }
+
+  .what-we-do-card-footer {
+    margin-top: 18px;
   }
 
   .what-we-do-bottom {
     flex-direction: column;
-
     align-items: flex-start;
 
-    padding-top: 24px;
+    gap: 17px;
+
+    padding-top: 19px;
+  }
+
+  .what-we-do-framework {
+    gap: 9px;
+
+    flex-wrap: wrap;
+
+    font-size: 14px;
   }
 }
 
@@ -728,51 +850,66 @@
 @media (max-width: 480px) {
 
   .what-we-do-section {
-    padding: 60px 0;
+    padding: 44px 0;
   }
 
-  .what-we-do-label {
-    font-size: 10px;
+  .what-we-do-header {
+    gap: 16px;
 
-    letter-spacing: 1.4px;
+    padding-bottom: 25px;
   }
 
   .what-we-do-header-content h2 {
-    font-size: 34px;
+    font-size: 36px;
 
     line-height: 1.05;
+    letter-spacing: -1.5px;
+  }
 
-    letter-spacing: -1.7px;
+  .what-we-do-header-content p {
+    font-size: 14px;
+    line-height: 1.65;
   }
 
   .what-we-do-card {
-    padding: 18px;
+    padding: 16px;
   }
 
   .what-we-do-card-top {
-    gap: 9px;
+    gap: 8px;
+  }
+
+  .what-we-do-number {
+    font-size: 14px;
   }
 
   .what-we-do-card-label {
     padding: 6px 8px;
 
-    font-size: 10px;
+    font-size: 14px;
   }
 
   .what-we-do-card-arrow {
-    width: 35px;
-    height: 35px;
+    flex-basis: 36px;
+
+    width: 36px;
+    height: 36px;
   }
 
   .what-we-do-icon {
-    width: 55px;
-    height: 55px;
+    width: 50px;
+    height: 50px;
 
-    margin-top: 45px;
+    margin-top: 38px;
   }
 
   .what-we-do-card-content {
-    margin-top: 22px;
+    margin-top: 18px;
+  }
+
+  .what-we-do-mini-label {
+    font-size: 14px;
+    letter-spacing: 1.1px;
   }
 
   .what-we-do-card-content h3 {
@@ -781,14 +918,84 @@
     letter-spacing: -1px;
   }
 
+  .what-we-do-card-content p {
+    font-size: 14px;
+  }
+
+  .what-we-do-service {
+    min-height: 39px;
+  }
+
+  .what-we-do-service span {
+    flex-basis: 20px;
+
+    width: 20px;
+  }
+
   .what-we-do-service strong {
-    font-size: 10px;
+    font-size: 14px;
+  }
+
+  .what-we-do-link {
+    font-size: 14px;
+  }
+
+  .what-we-do-bottom-left {
+    gap: 10px;
+  }
+
+  .what-we-do-bottom-icon {
+    flex-basis: 40px;
+
+    width: 40px;
+    height: 40px;
+  }
+
+  .what-we-do-bottom-left span,
+  .what-we-do-bottom-left strong {
+    font-size: 14px;
   }
 
   .what-we-do-framework {
-    font-size: 10px;
+    gap: 8px;
 
-    gap: 9px;
+    font-size: 14px;
+  }
+}
+
+
+/* =========================================================
+   VERY SMALL MOBILE
+========================================================= */
+
+@media (max-width: 380px) {
+
+  .what-we-do-section {
+    padding: 40px 0;
+  }
+
+  .what-we-do-header-content h2 {
+    font-size: 34px;
+  }
+
+  .what-we-do-card {
+    padding: 15px;
+  }
+
+  .what-we-do-card-label {
+    font-size: 14px;
+  }
+
+  .what-we-do-card-content h3 {
+    font-size: 23px;
+  }
+
+  .what-we-do-card-content p {
+    font-size: 14px;
+  }
+
+  .what-we-do-framework {
+    row-gap: 7px;
   }
 }
 
@@ -808,6 +1015,18 @@
   }
 
   .what-we-do-card:hover {
+    transform: none;
+  }
+
+  .what-we-do-card:hover .what-we-do-card-arrow {
+    transform: none;
+  }
+
+  .what-we-do-service:hover {
+    padding-left: 0;
+  }
+
+  .what-we-do-service:hover svg {
     transform: none;
   }
 }

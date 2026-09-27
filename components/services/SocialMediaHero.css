@@ -5,12 +5,12 @@
 .social-media-hero {
   position: relative;
 
-  min-height: 820px;
+  min-height: 0;
 
   display: flex;
   align-items: center;
 
-  padding: 40px 0 50px;
+  padding: clamp(58px, 7vw, 90px) 0 clamp(54px, 6vw, 76px);
 
   background: var(--off-white);
 
@@ -24,6 +24,7 @@
 
 .social-media-hero-grid {
   position: absolute;
+
   inset: 0;
 
   pointer-events: none;
@@ -44,11 +45,19 @@
 
   background-size: 70px 70px;
 
-  mask-image: linear-gradient(
-    to bottom,
-    black 0%,
-    transparent 95%
-  );
+  mask-image:
+    linear-gradient(
+      to bottom,
+      black 0%,
+      transparent 95%
+    );
+
+  -webkit-mask-image:
+    linear-gradient(
+      to bottom,
+      black 0%,
+      transparent 95%
+    );
 }
 
 
@@ -67,16 +76,16 @@
 }
 
 .social-media-hero-orbit-one {
-  width: 600px;
-  height: 600px;
+  width: clamp(420px, 48vw, 600px);
+  height: clamp(420px, 48vw, 600px);
 
   top: -300px;
   right: -200px;
 }
 
 .social-media-hero-orbit-two {
-  width: 400px;
-  height: 400px;
+  width: clamp(300px, 34vw, 400px);
+  height: clamp(300px, 34vw, 400px);
 
   bottom: -250px;
   left: -150px;
@@ -97,12 +106,12 @@
   display: grid;
 
   grid-template-columns:
-    minmax(0, 0.9fr)
-    minmax(0, 1.1fr);
+    minmax(0, 0.92fr)
+    minmax(0, 1.08fr);
 
   align-items: center;
 
-  gap: 75px;
+  gap: clamp(42px, 6vw, 76px);
 }
 
 
@@ -125,20 +134,22 @@
 
   gap: 10px;
 
-  margin-bottom: 24px;
+  margin-bottom: 19px;
 
   color: var(--primary);
 
   font-size: 14px;
-
   font-weight: 800;
+  line-height: 1.4;
 
   letter-spacing: 0.12em;
 }
 
 .social-media-hero-eyebrow span {
-  width: 34px;
+  width: 30px;
   height: 2px;
+
+  flex-shrink: 0;
 
   background: var(--bronze);
 }
@@ -149,13 +160,15 @@
 ========================================================= */
 
 .social-media-hero-content h1 {
+  max-width: 680px;
+
   margin: 0;
 
   color: var(--text-primary);
 
-  font-size: clamp(48px, 5vw, 70px);
+  font-size: clamp(42px, 4.8vw, 68px);
 
-  line-height: 1.02;
+  line-height: 1.03;
 
   font-weight: 800;
 
@@ -174,13 +187,13 @@
 .social-media-hero-description {
   max-width: 610px;
 
-  margin: 28px 0 0;
+  margin: 22px 0 0;
 
   color: var(--text-secondary);
 
-  font-size: 17px;
+  font-size: 16px;
 
-  line-height: 1.7;
+  line-height: 1.65;
 }
 
 
@@ -191,16 +204,19 @@
 .social-media-hero-actions {
   display: flex;
   align-items: center;
+  flex-wrap: wrap;
 
-  gap: 14px;
+  gap: 12px;
 
-  margin-top: 34px;
+  margin-top: 28px;
 }
 
 .social-media-hero-actions .btn {
-  min-height: 52px;
+  min-height: 50px;
 
-  padding-inline: 22px;
+  padding-inline: 20px;
+
+  font-size: 14px;
 }
 
 
@@ -210,21 +226,20 @@
 
 .social-media-hero-secondary {
   display: inline-flex;
-
   align-items: center;
   justify-content: center;
 
   gap: 8px;
 
-  min-height: 52px;
+  min-height: 50px;
 
-  padding: 14px 20px;
+  padding: 13px 19px;
 
   color: var(--text-primary);
 
   font-size: 14px;
-
   font-weight: 800;
+  line-height: 1.4;
 
   text-decoration: none;
 
@@ -255,14 +270,14 @@
 
 .social-media-hero-focus {
   display: flex;
-
   align-items: center;
+  flex-wrap: wrap;
 
-  gap: 18px;
+  gap: 14px;
 
-  margin-top: 32px;
+  margin-top: 27px;
 
-  padding-top: 22px;
+  padding-top: 19px;
 
   border-top: 1px solid var(--border);
 }
@@ -271,17 +286,15 @@
   color: var(--text-muted);
 
   font-size: 14px;
-
   font-weight: 800;
+  line-height: 1.4;
 
   letter-spacing: 0.08em;
 }
 
 .social-media-hero-focus > div {
   display: flex;
-
   align-items: center;
-
   flex-wrap: wrap;
 
   gap: 9px;
@@ -291,13 +304,16 @@
   color: var(--text-primary);
 
   font-size: 14px;
-
   font-weight: 800;
+
+  line-height: 1.4;
 }
 
 .social-media-hero-focus i {
   width: 4px;
   height: 4px;
+
+  flex-shrink: 0;
 
   border-radius: 50%;
 
@@ -312,9 +328,9 @@
 .social-media-hero-note {
   display: flex;
 
-  gap: 12px;
+  gap: 11px;
 
-  margin-top: 23px;
+  margin-top: 20px;
 }
 
 .social-media-hero-note > span {
@@ -345,10 +361,9 @@
 .social-media-hero-visual {
   position: relative;
 
-  min-height: 590px;
+  min-height: 525px;
 
   display: flex;
-
   align-items: center;
   justify-content: center;
 }
@@ -363,21 +378,21 @@
 
   width: 100%;
 
-  max-width: 680px;
+  max-width: 650px;
 
-  min-height: 555px;
+  min-height: 500px;
 
-  padding: 25px;
+  padding: 22px;
 
   border: 1px solid var(--border);
 
-  border-radius: 20px;
+  border-radius: 18px;
 
   background: var(--white);
 
   box-shadow:
-    0 35px 85px rgba(0, 77, 64, 0.13),
-    0 10px 25px rgba(0, 0, 0, 0.04);
+    0 30px 75px rgba(0, 77, 64, 0.12),
+    0 10px 24px rgba(0, 0, 0, 0.035);
 
   transform: rotate(-1deg);
 
@@ -387,10 +402,10 @@
 }
 
 .social-media-content-board:hover {
-  transform: rotate(0deg) translateY(-5px);
+  transform: rotate(0deg) translateY(-4px);
 
   box-shadow:
-    0 45px 100px rgba(0, 77, 64, 0.16);
+    0 42px 90px rgba(0, 77, 64, 0.15);
 }
 
 
@@ -401,33 +416,36 @@
 .social-media-main-card {
   position: absolute;
 
-  left: 25px;
-  top: 25px;
+  left: 22px;
+  top: 22px;
 
   width: 57%;
 
   border: 1px solid var(--border);
 
-  border-radius: 12px;
+  border-radius: 11px;
 
   background: var(--white);
 
   overflow: hidden;
 
   box-shadow:
-    0 15px 35px rgba(0, 77, 64, 0.08);
+    0 14px 32px rgba(0, 77, 64, 0.08);
 }
 
 
-/* Top */
+/* =========================================================
+   MAIN CARD TOP
+========================================================= */
 
 .social-media-main-card-top {
   display: flex;
-
   align-items: center;
   justify-content: space-between;
 
-  padding: 11px 13px;
+  gap: 10px;
+
+  padding: 10px 12px;
 
   border-bottom: 1px solid var(--border);
 
@@ -436,20 +454,22 @@
 
 .social-media-profile {
   display: flex;
-
   align-items: center;
 
   gap: 8px;
+
+  min-width: 0;
 }
 
 .social-media-profile-icon {
-  width: 30px;
-  height: 30px;
+  width: 29px;
+  height: 29px;
 
   display: flex;
-
   align-items: center;
   justify-content: center;
+
+  flex-shrink: 0;
 
   border-radius: 7px;
 
@@ -464,6 +484,8 @@
   flex-direction: column;
 
   gap: 2px;
+
+  min-width: 0;
 }
 
 .social-media-profile strong {
@@ -472,12 +494,18 @@
   font-size: 14px;
 
   font-weight: 800;
+
+  line-height: 1.4;
+
+  white-space: nowrap;
 }
 
 .social-media-profile span {
   color: var(--text-muted);
 
   font-size: 14px;
+
+  line-height: 1.4;
 }
 
 .social-media-post-label {
@@ -487,22 +515,26 @@
 
   font-weight: 800;
 
+  line-height: 1.4;
+
   letter-spacing: 0.06em;
 }
 
 
-/* Main image */
+/* =========================================================
+   MAIN IMAGE
+========================================================= */
 
 .social-media-main-image {
   aspect-ratio: 1 / 0.95;
 
-  padding: 20px;
+  padding: 18px;
 
   background:
     linear-gradient(
       135deg,
-      var(--light-green),
-      var(--light-bronze)
+      var(--primary-light),
+      var(--bronze-light)
     );
 }
 
@@ -533,6 +565,8 @@
 
   font-weight: 900;
 
+  line-height: 1.4;
+
   letter-spacing: 0.12em;
 }
 
@@ -541,7 +575,7 @@
 
   color: var(--primary);
 
-  font-size: 34px;
+  font-size: 32px;
 
   line-height: 1;
 
@@ -556,10 +590,14 @@
   color: var(--text-secondary);
 
   font-size: 14px;
+
+  line-height: 1.4;
 }
 
 
-/* Footer */
+/* =========================================================
+   MAIN FOOTER
+========================================================= */
 
 .social-media-main-footer {
   display: flex;
@@ -567,7 +605,9 @@
   align-items: center;
   justify-content: space-between;
 
-  padding: 11px 13px;
+  gap: 10px;
+
+  padding: 10px 12px;
 }
 
 .social-media-main-footer > span {
@@ -576,6 +616,8 @@
   font-size: 14px;
 
   font-weight: 800;
+
+  line-height: 1.4;
 
   letter-spacing: 0.06em;
 }
@@ -607,21 +649,21 @@
 .social-media-reel-card {
   position: absolute;
 
-  right: 25px;
-  top: 70px;
+  right: 22px;
+  top: 62px;
 
-  width: 31%;
+  width: 30%;
 
   border: 1px solid var(--border);
 
-  border-radius: 11px;
+  border-radius: 10px;
 
   background: var(--white);
 
   overflow: hidden;
 
   box-shadow:
-    0 15px 35px rgba(0, 77, 64, 0.08);
+    0 14px 32px rgba(0, 77, 64, 0.08);
 }
 
 .social-media-reel-image {
@@ -632,16 +674,15 @@
   display: flex;
 
   align-items: flex-end;
-
   justify-content: space-between;
 
-  padding: 10px;
+  padding: 9px;
 
   background:
     linear-gradient(
       160deg,
-      var(--light-bronze),
-      var(--light-green)
+      var(--bronze-light),
+      var(--primary-light)
     );
 }
 
@@ -652,6 +693,8 @@
 
   font-weight: 900;
 
+  line-height: 1.4;
+
   letter-spacing: 0.08em;
 }
 
@@ -661,8 +704,8 @@
   top: 50%;
   left: 50%;
 
-  width: 42px;
-  height: 42px;
+  width: 40px;
+  height: 40px;
 
   display: flex;
 
@@ -685,7 +728,7 @@
 
   gap: 3px;
 
-  padding: 11px;
+  padding: 10px;
 }
 
 .social-media-reel-info strong {
@@ -694,12 +737,16 @@
   font-size: 14px;
 
   font-weight: 800;
+
+  line-height: 1.4;
 }
 
 .social-media-reel-info span {
   color: var(--text-muted);
 
   font-size: 14px;
+
+  line-height: 1.4;
 }
 
 
@@ -710,16 +757,16 @@
 .social-media-calendar-card {
   position: absolute;
 
-  left: 45px;
-  bottom: 50px;
+  left: 38px;
+  bottom: 42px;
 
   display: flex;
 
   align-items: center;
 
-  gap: 10px;
+  gap: 9px;
 
-  padding: 12px 14px;
+  padding: 11px 13px;
 
   border: 1px solid var(--border);
 
@@ -728,23 +775,25 @@
   background: var(--white);
 
   box-shadow:
-    0 18px 40px rgba(0, 77, 64, 0.1);
+    0 16px 38px rgba(0, 77, 64, 0.09);
 }
 
 .social-media-calendar-icon {
-  width: 34px;
-  height: 34px;
+  width: 33px;
+  height: 33px;
 
   display: flex;
 
   align-items: center;
   justify-content: center;
 
+  flex-shrink: 0;
+
   border-radius: 7px;
 
   color: var(--primary);
 
-  background: var(--light-green);
+  background: var(--primary-light);
 }
 
 .social-media-calendar-card div:last-child {
@@ -762,6 +811,8 @@
 
   font-weight: 800;
 
+  line-height: 1.4;
+
   letter-spacing: 0.06em;
 }
 
@@ -771,6 +822,8 @@
   font-size: 14px;
 
   font-weight: 800;
+
+  line-height: 1.4;
 }
 
 
@@ -781,21 +834,21 @@
 .social-media-analytics-card {
   position: absolute;
 
-  right: 25px;
-  bottom: 30px;
+  right: 22px;
+  bottom: 25px;
 
-  width: 48%;
+  width: 46%;
 
-  padding: 16px;
+  padding: 15px;
 
-  border-radius: 11px;
+  border-radius: 10px;
 
   color: var(--white);
 
   background: var(--primary);
 
   box-shadow:
-    0 20px 45px rgba(0, 77, 64, 0.2);
+    0 18px 42px rgba(0, 77, 64, 0.18);
 }
 
 .social-media-analytics-header {
@@ -816,11 +869,13 @@
 }
 
 .social-media-analytics-header span {
-  color: rgba(255, 255, 255, 0.6);
+  color: rgba(255, 255, 255, 0.62);
 
   font-size: 14px;
 
   font-weight: 800;
+
+  line-height: 1.4;
 
   letter-spacing: 0.06em;
 }
@@ -831,6 +886,8 @@
   font-size: 14px;
 
   font-weight: 800;
+
+  line-height: 1.4;
 }
 
 .social-media-analytics-header > svg {
@@ -838,20 +895,22 @@
 }
 
 
-/* Chart */
+/* =========================================================
+   CHART
+========================================================= */
 
 .social-media-chart {
-  height: 90px;
+  height: 82px;
 
   display: flex;
 
   align-items: flex-end;
 
-  gap: 8px;
+  gap: 7px;
 
-  margin-top: 15px;
+  margin-top: 13px;
 
-  padding-top: 10px;
+  padding-top: 9px;
 
   border-top: 1px solid rgba(255, 255, 255, 0.12);
 }
@@ -874,8 +933,8 @@
 .social-media-creative-tag {
   position: absolute;
 
-  right: 45px;
-  top: 25px;
+  right: 38px;
+  top: 22px;
 
   display: flex;
 
@@ -897,40 +956,106 @@
 
   font-weight: 800;
 
+  line-height: 1.4;
+
   box-shadow:
-    0 10px 25px rgba(0, 77, 64, 0.07);
+    0 9px 23px rgba(0, 77, 64, 0.07);
 }
 
 
+/* =========================================================
+   OPTIONAL SERVICE ROW
+========================================================= */
 
+.social-media-hero-service {
+  display: flex;
+
+  align-items: center;
+
+  gap: 10px;
+
+  padding: 14px 16px;
+}
+
+.social-media-hero-service + .social-media-hero-service {
+  border-left: 1px solid var(--border);
+}
+
+.social-media-hero-service > span,
+.social-media-hero-service strong,
+.social-media-hero-service small {
+  font-size: 14px;
+
+  line-height: 1.4;
+}
+
+
+/* =========================================================
+   LARGE TABLET
+========================================================= */
+
+@media (max-width: 1100px) {
+
+  .social-media-hero-layout {
+    gap: 48px;
+  }
+
+  .social-media-hero-content h1 {
+    font-size: clamp(40px, 5vw, 58px);
+  }
+
+  .social-media-hero-visual {
+    min-height: 490px;
+  }
+
+  .social-media-content-board {
+    max-width: 620px;
+
+    min-height: 475px;
+  }
+
+  .social-media-main-card {
+    left: 20px;
+    top: 20px;
+  }
+
+  .social-media-reel-card {
+    right: 20px;
+  }
+
+  .social-media-analytics-card {
+    right: 20px;
+  }
+
+}
 
 
 /* =========================================================
    TABLET
 ========================================================= */
 
-@media (max-width: 1050px) {
+@media (max-width: 900px) {
 
   .social-media-hero {
-    padding: 30px 0 40px;
+    padding: 54px 0 64px;
   }
 
   .social-media-hero-layout {
     grid-template-columns: 1fr;
 
-    gap: 65px;
+    gap: 42px;
   }
 
   .social-media-hero-content {
-    max-width: 800px;
+    max-width: 760px;
   }
 
   .social-media-hero-visual {
-    min-height: 590px;
+    min-height: 500px;
   }
 
   .social-media-content-board {
-    max-width: 750px;
+    max-width: 700px;
   }
 
 }
@@ -945,30 +1070,36 @@
   .social-media-hero {
     min-height: auto;
 
-    padding: 30px 0 35px;
+    padding: 44px 0 52px;
   }
 
   .social-media-hero-layout {
-    gap: 45px;
+    gap: 32px;
   }
 
 
   /* Content */
 
   .social-media-hero-eyebrow {
-    margin-bottom: 18px;
+    gap: 8px;
+
+    margin-bottom: 15px;
 
     font-size: 14px;
   }
 
-  .social-media-hero-content h1 {
-    font-size: 42px;
+  .social-media-hero-eyebrow span {
+    width: 25px;
+  }
 
-    letter-spacing: -0.04em;
+  .social-media-hero-content h1 {
+    font-size: clamp(34px, 9.5vw, 42px);
+
+    line-height: 1.06;
   }
 
   .social-media-hero-description {
-    margin-top: 20px;
+    margin-top: 17px;
 
     font-size: 14px;
 
@@ -983,14 +1114,16 @@
 
     align-items: stretch;
 
-    gap: 10px;
+    gap: 9px;
 
-    margin-top: 27px;
+    margin-top: 23px;
   }
 
   .social-media-hero-actions .btn,
   .social-media-hero-secondary {
     width: 100%;
+
+    min-height: 48px;
   }
 
 
@@ -1001,22 +1134,35 @@
 
     align-items: flex-start;
 
-    gap: 9px;
+    gap: 8px;
 
-    margin-top: 25px;
+    margin-top: 22px;
 
-    padding-top: 18px;
+    padding-top: 16px;
   }
 
   .social-media-hero-focus > div {
     flex-wrap: wrap;
+
+    gap: 8px;
+  }
+
+
+  /* Note */
+
+  .social-media-hero-note {
+    gap: 9px;
+
+    margin-top: 17px;
   }
 
 
   /* Visual */
 
   .social-media-hero-visual {
-    min-height: 430px;
+    min-height: 0;
+
+    padding: 17px 4px 25px;
   }
 
   .social-media-content-board {
@@ -1029,6 +1175,13 @@
     transform: none;
   }
 
+  .social-media-content-board:hover {
+    transform: translateY(-2px);
+  }
+
+
+  /* Main social card */
+
   .social-media-main-card {
     left: 10px;
     top: 10px;
@@ -1036,19 +1189,46 @@
     width: 56%;
   }
 
+  .social-media-main-card-top {
+    padding: 9px 10px;
+  }
+
+  .social-media-profile-icon {
+    width: 27px;
+    height: 27px;
+  }
+
+  .social-media-profile strong,
+  .social-media-profile span,
+  .social-media-post-label {
+    font-size: 14px;
+  }
+
   .social-media-main-image {
     padding: 10px;
   }
 
   .social-media-main-image-content strong {
-    font-size: 25px;
+    font-size: 24px;
   }
+
+
+  /* Reel */
 
   .social-media-reel-card {
     right: 10px;
-    top: 35px;
+    top: 34px;
 
     width: 30%;
+  }
+
+  .social-media-reel-image {
+    padding: 7px;
+  }
+
+  .social-media-reel-play {
+    width: 34px;
+    height: 34px;
   }
 
   .social-media-reel-info {
@@ -1060,11 +1240,16 @@
     font-size: 14px;
   }
 
+
+  /* Calendar */
+
   .social-media-calendar-card {
-    left: 15px;
-    bottom: 40px;
+    left: 14px;
+    bottom: 39px;
 
     padding: 8px 9px;
+
+    gap: 7px;
   }
 
   .social-media-calendar-icon {
@@ -1076,6 +1261,9 @@
   .social-media-calendar-card strong {
     font-size: 14px;
   }
+
+
+  /* Analytics */
 
   .social-media-analytics-card {
     right: 10px;
@@ -1090,10 +1278,15 @@
     height: 55px;
 
     gap: 4px;
+
+    margin-top: 9px;
   }
 
+
+  /* Creative */
+
   .social-media-creative-tag {
-    right: 15px;
+    right: 14px;
     top: 10px;
 
     padding: 6px 8px;
@@ -1104,6 +1297,7 @@
   }
 
 
+  /* Optional service row */
 
   .social-media-hero-service {
     flex-direction: column;
@@ -1125,6 +1319,159 @@
   .social-media-hero-service strong,
   .social-media-hero-service small {
     font-size: 14px;
+  }
+
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 480px) {
+
+  .social-media-hero {
+    padding: 40px 0 48px;
+  }
+
+  .social-media-hero-content h1 {
+    font-size: 34px;
+  }
+
+  .social-media-hero-description {
+    font-size: 14px;
+  }
+
+  .social-media-content-board {
+    min-height: 365px;
+
+    padding: 8px;
+
+    border-radius: 12px;
+  }
+
+  .social-media-main-card {
+    left: 8px;
+    top: 8px;
+  }
+
+  .social-media-main-card-top {
+    padding: 8px;
+  }
+
+  .social-media-profile-icon {
+    width: 25px;
+    height: 25px;
+  }
+
+  .social-media-main-image {
+    padding: 8px;
+  }
+
+  .social-media-main-image-content strong {
+    font-size: 21px;
+  }
+
+  .social-media-reel-card {
+    right: 8px;
+    top: 29px;
+  }
+
+  .social-media-calendar-card {
+    left: 10px;
+    bottom: 32px;
+
+    padding: 7px 8px;
+  }
+
+  .social-media-analytics-card {
+    right: 8px;
+    bottom: 8px;
+
+    padding: 8px;
+  }
+
+  .social-media-chart {
+    height: 46px;
+
+    gap: 3px;
+  }
+
+  .social-media-creative-tag {
+    right: 10px;
+    top: 8px;
+  }
+
+}
+
+
+/* =========================================================
+   EXTRA SMALL MOBILE
+========================================================= */
+
+@media (max-width: 380px) {
+
+  .social-media-hero {
+    padding: 36px 0 44px;
+  }
+
+  .social-media-hero-content h1 {
+    font-size: 32px;
+  }
+
+  .social-media-hero-visual {
+    padding-inline: 0;
+  }
+
+  .social-media-content-board {
+    min-height: 335px;
+  }
+
+  .social-media-main-image-content strong {
+    font-size: 19px;
+  }
+
+  .social-media-reel-play {
+    width: 30px;
+    height: 30px;
+  }
+
+  .social-media-calendar-card {
+    left: 7px;
+  }
+
+  .social-media-analytics-card {
+    right: 7px;
+  }
+
+  .social-media-creative-tag {
+    right: 7px;
+  }
+
+}
+
+
+/* =========================================================
+   FOCUS STATES
+========================================================= */
+
+.social-media-hero-secondary:focus-visible,
+.social-media-hero-actions .btn:focus-visible {
+  outline: 2px solid var(--bronze);
+
+  outline-offset: 3px;
+}
+
+
+/* =========================================================
+   REDUCED MOTION
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .social-media-content-board,
+  .social-media-hero-secondary {
+    transition: none;
   }
 
 }

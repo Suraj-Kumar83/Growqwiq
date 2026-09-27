@@ -5,7 +5,7 @@
 .social-offerings {
   position: relative;
 
-  padding: 45px 0;
+  padding: clamp(48px, 5vw, 72px) 0;
 
   background: var(--white);
 
@@ -20,7 +20,7 @@
 .social-offerings-header {
   max-width: 760px;
 
-  margin-bottom: 55px;
+  margin-bottom: clamp(36px, 4vw, 52px);
 }
 
 
@@ -30,25 +30,26 @@
 
 .social-offerings-eyebrow {
   display: flex;
-
   align-items: center;
 
-  gap: 10px;
+  gap: 9px;
 
-  margin-bottom: 18px;
+  margin-bottom: 17px;
 
   color: var(--primary);
 
   font-size: 14px;
-
   font-weight: 800;
+  line-height: 1.4;
 
   letter-spacing: 0.12em;
 }
 
 .social-offerings-eyebrow span {
-  width: 34px;
+  width: 30px;
   height: 2px;
+
+  flex-shrink: 0;
 
   background: var(--bronze);
 }
@@ -84,13 +85,13 @@
 .social-offerings-header p {
   max-width: 680px;
 
-  margin: 22px 0 0;
+  margin: 19px 0 0;
 
   color: var(--text-secondary);
 
   font-size: 16px;
 
-  line-height: 1.7;
+  line-height: 1.65;
 }
 
 
@@ -101,9 +102,10 @@
 .social-offerings-grid {
   display: grid;
 
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns:
+    repeat(3, minmax(0, 1fr));
 
-  gap: 16px;
+  gap: 14px;
 }
 
 
@@ -114,19 +116,19 @@
 .social-offering-card {
   position: relative;
 
-  min-height: 310px;
+  min-height: 285px;
 
   display: flex;
 
   flex-direction: column;
 
-  padding: 30px;
+  padding: 25px;
 
   border: 1px solid transparent;
 
   border-radius: 2px;
 
-  background: var(--light-green);
+  background: var(--primary-light);
 
   overflow: hidden;
 
@@ -138,14 +140,14 @@
 }
 
 .social-offering-card:hover {
-  transform: translateY(-5px);
+  transform: translateY(-4px);
 
   background: var(--white);
 
   border-color: var(--border);
 
   box-shadow:
-    0 18px 45px rgba(0, 77, 64, 0.09);
+    0 16px 40px rgba(0, 77, 64, 0.08);
 }
 
 
@@ -159,6 +161,8 @@
   align-items: flex-start;
 
   justify-content: space-between;
+
+  gap: 15px;
 }
 
 .social-offering-number {
@@ -167,6 +171,8 @@
   font-size: 14px;
 
   font-weight: 800;
+
+  line-height: 1.4;
 
   letter-spacing: 0.08em;
 }
@@ -177,13 +183,15 @@
 ========================================================= */
 
 .social-offering-icon {
-  width: 62px;
-  height: 62px;
+  width: 54px;
+  height: 54px;
 
   display: flex;
 
   align-items: center;
   justify-content: center;
+
+  flex-shrink: 0;
 
   color: var(--primary);
 
@@ -191,7 +199,7 @@
 
   border-radius: 50%;
 
-  background: rgba(255, 255, 255, 0.55);
+  background: rgba(255, 255, 255, 0.58);
 
   transition:
     color 0.3s ease,
@@ -215,9 +223,9 @@
 .social-offering-content {
   margin-top: auto;
 
-  padding-top: 40px;
+  padding-top: 34px;
 
-  padding-right: 25px;
+  padding-right: 30px;
 }
 
 .social-offering-content h3 {
@@ -229,7 +237,7 @@
 
   font-size: 21px;
 
-  line-height: 1.18;
+  line-height: 1.2;
 
   font-weight: 800;
 
@@ -239,13 +247,13 @@
 .social-offering-content p {
   max-width: 360px;
 
-  margin: 17px 0 0;
+  margin: 13px 0 0;
 
   color: var(--text-secondary);
 
   font-size: 14px;
 
-  line-height: 1.65;
+  line-height: 1.6;
 }
 
 
@@ -256,11 +264,12 @@
 .social-offering-arrow {
   position: absolute;
 
-  right: 22px;
-  bottom: 22px;
+  right: 18px;
 
-  width: 34px;
-  height: 34px;
+  bottom: 18px;
+
+  width: 32px;
+  height: 32px;
 
   display: flex;
 
@@ -277,11 +286,13 @@
 
   opacity: 0;
 
-  transform: translateY(6px);
+  transform: translateY(5px);
 
   transition:
     opacity 0.3s ease,
-    transform 0.3s ease;
+    transform 0.3s ease,
+    background 0.3s ease,
+    color 0.3s ease;
 }
 
 .social-offering-card:hover .social-offering-arrow {
@@ -300,13 +311,17 @@
 
   align-items: center;
 
-  gap: 12px;
+  flex-wrap: wrap;
 
-  margin-top: 24px;
+  gap: 10px;
+
+  margin-top: 22px;
 }
 
 
-/* Primary */
+/* =========================================================
+   BUTTONS
+========================================================= */
 
 .social-offerings-primary,
 .social-offerings-secondary {
@@ -319,7 +334,7 @@
 
   min-height: 48px;
 
-  padding: 13px 19px;
+  padding: 12px 18px;
 
   text-decoration: none;
 
@@ -327,12 +342,21 @@
 
   font-weight: 800;
 
+  line-height: 1.4;
+
+  border-radius: 7px;
+
   transition:
     background 0.25s ease,
     color 0.25s ease,
     border-color 0.25s ease,
     gap 0.25s ease;
 }
+
+
+/* =========================================================
+   PRIMARY BUTTON
+========================================================= */
 
 .social-offerings-primary {
   color: var(--white);
@@ -343,15 +367,19 @@
 }
 
 .social-offerings-primary:hover {
-  background: var(--dark-green);
+  color: var(--white);
 
-  border-color: var(--dark-green);
-  color: var(--dark-green);
-  gap: 12px;
+  background: var(--primary-dark);
+
+  border-color: var(--primary-dark);
+
+  gap: 11px;
 }
 
 
-/* Secondary */
+/* =========================================================
+   SECONDARY BUTTON
+========================================================= */
 
 .social-offerings-secondary {
   color: var(--text-primary);
@@ -368,7 +396,42 @@
 
   border-color: var(--primary);
 
-  gap: 12px;
+  gap: 11px;
+}
+
+
+/* =========================================================
+   FOCUS STATES
+========================================================= */
+
+.social-offerings-primary:focus-visible,
+.social-offerings-secondary:focus-visible {
+  outline: 2px solid var(--bronze);
+
+  outline-offset: 3px;
+}
+
+
+/* =========================================================
+   LARGE TABLET
+========================================================= */
+
+@media (max-width: 1100px) {
+
+  .social-offerings-grid {
+    gap: 12px;
+  }
+
+  .social-offering-card {
+    min-height: 275px;
+
+    padding: 23px;
+  }
+
+  .social-offering-content {
+    padding-top: 30px;
+  }
+
 }
 
 
@@ -376,14 +439,21 @@
    TABLET
 ========================================================= */
 
-@media (max-width: 1000px) {
+@media (max-width: 900px) {
 
   .social-offerings {
-    padding: 35px 0;
+    padding: 52px 0 64px;
   }
 
   .social-offerings-grid {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+
+    gap: 13px;
+  }
+
+  .social-offering-card {
+    min-height: 270px;
   }
 
 }
@@ -396,80 +466,195 @@
 @media (max-width: 640px) {
 
   .social-offerings {
-    padding: 30px 0;
+    padding: 44px 0 52px;
   }
 
   .social-offerings-header {
-    margin-bottom: 35px;
+    margin-bottom: 32px;
+  }
+
+  .social-offerings-eyebrow {
+    margin-bottom: 15px;
   }
 
   .social-offerings-header h2 {
-    font-size: 38px;
+    font-size: clamp(34px, 9vw, 40px);
+
+    line-height: 1.06;
   }
 
   .social-offerings-header p {
-    margin-top: 17px;
+    margin-top: 16px;
 
     font-size: 14px;
+
+    line-height: 1.65;
   }
 
+
+  /* Cards */
 
   .social-offerings-grid {
     grid-template-columns: 1fr;
 
-    gap: 12px;
+    gap: 11px;
   }
-
 
   .social-offering-card {
-    min-height: 275px;
+    min-height: 250px;
 
-    padding: 24px;
+    padding: 22px;
   }
 
+  .social-offering-card:hover {
+    transform: translateY(-2px);
+  }
 
   .social-offering-icon {
-    width: 54px;
-    height: 54px;
+    width: 50px;
+    height: 50px;
   }
-
 
   .social-offering-content {
-    padding-top: 35px;
+    padding-top: 28px;
 
-    padding-right: 20px;
+    padding-right: 24px;
   }
-
 
   .social-offering-content h3 {
     font-size: 20px;
   }
 
-
   .social-offering-content p {
+    margin-top: 11px;
+
     font-size: 14px;
+
+    line-height: 1.6;
   }
 
 
+  /* Arrow */
+
   .social-offering-arrow {
+    right: 15px;
+
+    bottom: 15px;
+
+    width: 31px;
+    height: 31px;
+
     opacity: 1;
 
     transform: none;
   }
 
 
+  /* Actions */
+
   .social-offerings-actions {
     flex-direction: column;
 
     align-items: stretch;
 
-    margin-top: 16px;
-  }
+    gap: 9px;
 
+    margin-top: 17px;
+  }
 
   .social-offerings-primary,
   .social-offerings-secondary {
     width: 100%;
+
+    min-height: 48px;
+  }
+
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 480px) {
+
+  .social-offerings {
+    padding: 40px 0 48px;
+  }
+
+  .social-offerings-header {
+    margin-bottom: 28px;
+  }
+
+  .social-offerings-header h2 {
+    font-size: 34px;
+  }
+
+  .social-offering-card {
+    min-height: 235px;
+
+    padding: 20px;
+  }
+
+  .social-offering-icon {
+    width: 48px;
+    height: 48px;
+  }
+
+  .social-offering-content {
+    padding-top: 24px;
+  }
+
+  .social-offering-content h3 {
+    font-size: 19px;
+  }
+
+}
+
+
+/* =========================================================
+   EXTRA SMALL MOBILE
+========================================================= */
+
+@media (max-width: 380px) {
+
+  .social-offerings {
+    padding: 36px 0 44px;
+  }
+
+  .social-offerings-header h2 {
+    font-size: 32px;
+  }
+
+  .social-offering-card {
+    min-height: 225px;
+
+    padding: 18px;
+  }
+
+  .social-offering-content {
+    padding-right: 20px;
+  }
+
+  .social-offering-content h3 {
+    font-size: 18px;
+  }
+
+}
+
+
+/* =========================================================
+   REDUCED MOTION
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .social-offering-card,
+  .social-offering-icon,
+  .social-offering-arrow,
+  .social-offerings-primary,
+  .social-offerings-secondary {
+    transition: none;
   }
 
 }
