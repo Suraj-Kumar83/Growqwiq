@@ -99,12 +99,18 @@ export default function Technology() {
 
             <div className="technology-system-core">
 
-              <div className="technology-core-orbit technology-core-orbit-one" />
+              {/* Outer orbit */}
+              <div className="technology-core-orbit technology-core-orbit-one">
+                <span className="technology-orbit-glow technology-orbit-glow-one" />
+              </div>
 
-              <div className="technology-core-orbit technology-core-orbit-two" />
+              {/* Inner orbit */}
+              <div className="technology-core-orbit technology-core-orbit-two">
+                <span className="technology-orbit-glow technology-orbit-glow-two" />
+              </div>
 
+              {/* Center */}
               <div className="technology-core-circle">
-
                 <Image
                   src="/circular-logo.png"
                   alt="Growqwiq"
@@ -112,13 +118,9 @@ export default function Technology() {
                   height={90}
                   className="technology-core-logo"
                 />
-
-
-
               </div>
 
             </div>
-
 
             {/* Floating Nodes */}
 
@@ -186,11 +188,6 @@ export default function Technology() {
 
                 </div>
 
-                <ArrowUpRight
-                  className="technology-group-arrow"
-                  size={20}
-                />
-
               </div>
 
 
@@ -209,11 +206,6 @@ export default function Technology() {
                     <strong>
                       {technology}
                     </strong>
-
-                    <ArrowRight
-                      className="technology-item-arrow"
-                      size={17}
-                    />
 
                   </div>
                 ))}
@@ -253,11 +245,6 @@ export default function Technology() {
 
                 </div>
 
-                <ArrowUpRight
-                  className="technology-group-arrow"
-                  size={20}
-                />
-
               </div>
 
 
@@ -276,11 +263,6 @@ export default function Technology() {
                     <strong>
                       {technology}
                     </strong>
-
-                    <ArrowRight
-                      className="technology-item-arrow"
-                      size={17}
-                    />
 
                   </div>
                 ))}
@@ -320,11 +302,6 @@ export default function Technology() {
 
                 </div>
 
-                <ArrowUpRight
-                  className="technology-group-arrow"
-                  size={20}
-                />
-
               </div>
 
 
@@ -344,10 +321,6 @@ export default function Technology() {
                       {platform}
                     </strong>
 
-                    <ArrowRight
-                      className="technology-item-arrow"
-                      size={17}
-                    />
 
                   </div>
                 ))}
@@ -385,49 +358,14 @@ export default function Technology() {
 
               </div>
 
-              <ArrowUpRight
-                className="technology-solution-arrow"
-                size={21}
-              />
-
             </div>
 
           </div>
 
         </div>
-
-
         {/* ==================================================
             BOTTOM STATEMENT
         ================================================== */}
-
-        <div className="technology-bottom">
-
-          <div className="technology-bottom-left">
-
-            <span>
-              OUR APPROACH
-            </span>
-
-            <strong>
-              Choose the right technology for the right problem.
-            </strong>
-
-          </div>
-
-
-          <Link
-            href="/case-studies"
-            className="technology-bottom-link"
-          >
-            Explore Case Studies
-            <span className="technology-bottom-link-arrow">
-              <ArrowUpRight size={18} />
-            </span>
-          </Link>
-        
-
-        </div>
 
       </div>
     </section>

@@ -115,10 +115,10 @@ export default function UniqueSeriesCaseStudyOverview() {
                         </div>
 
                         <Link
-                            href="/case-studies/unique-series"
+                            href="/work/#social-media-work"
                             className="unique-case-view-button"
                         >
-                            View Full Case Study
+                            View Our Work
                             <ArrowUpRight size={18} />
                         </Link>
                     </div>

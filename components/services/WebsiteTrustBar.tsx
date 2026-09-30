@@ -10,7 +10,7 @@ import "./WebsiteTrustBar.css";
 const trustItems = [
   {
     icon: BriefcaseBusiness,
-    value: "20+",
+    value: "23+",
     title: "Projects",
     description: "Delivered",
   },

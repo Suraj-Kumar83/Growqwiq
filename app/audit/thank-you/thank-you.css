@@ -1,217 +1,296 @@
-/* =========================================
-   GROWQWIQ
-   AUDIT THANK YOU PAGE
-========================================= */
+/* =========================================================
+   GROWQWIQ — AUDIT THANK YOU
+   Premium / Editorial / Responsive
+========================================================= */
 
 .audit-thank-you-page {
+  width: 100%;
   min-height: 100vh;
-  background: #f7f8f7;
-  color: #17201e;
+  background: var(--color-off-white);
+  color: var(--color-text-primary);
 }
 
-/* =========================================
+
+/* =========================================================
    SECTION
-========================================= */
+========================================================= */
 
 .audit-thank-you-section {
+  position: relative;
   width: 100%;
-  min-height: calc(100vh - 80px);
-
-  display: flex;
-  align-items: center;
-
-  padding: 80px 24px 100px;
+  min-height: calc(100vh - var(--header-height));
+  padding: 72px 24px 56px;
+  overflow: hidden;
 }
 
+
+/* =========================================================
+   BACKGROUND
+========================================================= */
+
+.audit-thank-you-section::before {
+  content: "";
+  position: absolute;
+  top: -220px;
+  right: -10px;
+  width: 560px;
+  height: 560px;
+  border-radius: 50%;
+  background: rgba(0, 77, 64, 0.055);
+  filter: blur(10px);
+  pointer-events: none;
+}
+
+.audit-thank-you-section::after {
+  content: "";
+  position: absolute;
+  bottom: -260px;
+  left: -220px;
+  width: 540px;
+  height: 540px;
+  border-radius: 50%;
+  background: rgba(176, 122, 36, 0.045);
+  filter: blur(20px);
+  pointer-events: none;
+}
+
+.audit-thank-you-bg-word {
+  position: absolute;
+  top: 8%;
+  right: -3%;
+  z-index: 0;
+  color: rgba(0, 77, 64, 0.025);
+  font-size: clamp(150px, 22vw, 360px);
+  font-weight: 800;
+  line-height: 0.8;
+  letter-spacing: -0.09em;
+  user-select: none;
+  pointer-events: none;
+}
+
+
+/* =========================================================
+   CONTAINER
+========================================================= */
+
 .audit-thank-you-container {
+  position: relative;
+  z-index: 2;
   width: min(1120px, 100%);
   margin: 0 auto;
 }
 
-/* =========================================
-   TOP
-========================================= */
 
-.audit-thank-you-top {
+/* =========================================================
+   TOP META
+========================================================= */
+
+
+
+/* =========================================================
+   SUCCESS MARK
+========================================================= */
+
+.audit-success-wrap {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-
-  padding-bottom: 22px;
-  margin-bottom: 48px;
-
-  border-bottom: 1px solid #dde5e2;
+  justify-content: center;
+  width: 100%;
+  margin-top: 4px;
 }
-
-.audit-thank-you-eyebrow {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-
-  color: #004d40;
-
-  font-size: 14px;
-  font-weight: 800;
-  letter-spacing: 0.12em;
-  line-height: 1.4;
-}
-
-.audit-thank-you-eyebrow::before {
-  content: "";
-
-  width: 32px;
-  height: 1px;
-
-  background: #b07a24;
-}
-
-.audit-thank-you-number {
-  color: #7a8581;
-
-  font-size: 14px;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-}
-
-/* =========================================
-   SUCCESS MARK
-========================================= */
 
 .audit-success-mark {
   display: flex;
   align-items: center;
   justify-content: center;
+  width: 68px;
+  height: 68px;
+  color: var(--color-primary);
+  background: var(--color-white);
+  border: 1px solid rgba(0, 77, 64, 0.16);
+  border-radius: 50%;
+  box-shadow: 0 16px 45px rgba(0, 77, 64, 0.09);
+}
 
-  width: 72px;
-  height: 72px;
-
-  margin-bottom: 30px;
-
-  color: #ffffff;
-  background: #004d40;
-
+.audit-success-mark::before {
+  content: "";
+  position: absolute;
+  width: 86px;
+  height: 86px;
+  border: 1px solid rgba(176, 122, 36, 0.18);
   border-radius: 50%;
 }
 
 .audit-success-mark svg {
-  width: 34px;
-  height: 34px;
+  position: relative;
+  width: 27px;
+  height: 27px;
 }
 
-/* =========================================
-   CONTENT
-========================================= */
+
+/* =========================================================
+   MAIN CONTENT
+========================================================= */
 
 .audit-thank-you-content {
-  max-width: 850px;
+  width: min(760px, 100%);
+  margin: 34px auto 0;
+  text-align: center;
 }
 
 .audit-thank-you-kicker {
-  display: block;
-
-  margin-bottom: 18px;
-
-  color: #b07a24;
-
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: var(--color-bronze);
   font-size: 14px;
   font-weight: 800;
-  letter-spacing: 0.12em;
   line-height: 1.4;
+  letter-spacing: 0.12em;
+}
+
+.audit-thank-you-kicker::before {
+  content: "";
+  width: 26px;
+  height: 1px;
+  background: var(--color-bronze);
 }
 
 .audit-thank-you-content h1 {
-  margin: 0;
-
-  color: #17201e;
-
-  font-size: clamp(54px, 7vw, 94px);
-  font-weight: 700;
-  letter-spacing: -0.06em;
+  margin: 16px 0 20px;
+  color: var(--color-text-primary);
+  font-size: clamp(44px, 6vw, 78px);
+  font-weight: 800;
   line-height: 0.98;
+  letter-spacing: -0.055em;
+}
+
+.audit-thank-you-content h1 span {
+  color: var(--color-primary);
 }
 
 .audit-thank-you-intro {
-  max-width: 760px;
-
-  margin: 30px 0 0;
-
-  color: #66736f;
-
+  max-width: 670px;
+  margin: 0 auto;
+  color: var(--color-text-secondary);
   font-size: 17px;
-  font-weight: 400;
   line-height: 1.75;
 }
 
-/* =========================================
-   NEXT STEPS
-========================================= */
+
+/* =========================================================
+   NEXT SECTION
+========================================================= */
+
+.audit-next-section {
+  margin-top: 70px;
+  padding: 30px 0 0;
+  border-top: 1px solid var(--color-border);
+}
+
+.audit-next-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 30px;
+  margin-bottom: 28px;
+}
+
+.audit-next-header > span {
+  color: var(--color-primary);
+  font-size: 14px;
+  font-weight: 800;
+  line-height: 1.4;
+  letter-spacing: 0.1em;
+}
+
+.audit-next-header p {
+  max-width: 390px;
+  margin: 0;
+  color: var(--color-text-muted);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+
+/* =========================================================
+   NEXT STEPS GRID
+========================================================= */
 
 .audit-next-steps {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-
+  grid-template-columns:
+    repeat(3, minmax(0, 1fr));
   gap: 0;
-
-  margin-top: 70px;
-
-  border-top: 1px solid #dde5e2;
-  border-bottom: 1px solid #dde5e2;
+  border-top: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border);
 }
 
 .audit-next-step {
-  display: flex;
-  gap: 20px;
-
   min-width: 0;
-
-  padding: 30px 28px 30px 0;
+  padding: 25px 26px 28px;
+  border-right: 1px solid var(--color-border);
 }
 
-.audit-next-step + .audit-next-step {
-  padding-left: 28px;
+.audit-next-step:first-child {
+  padding-left: 0;
+}
 
-  border-left: 1px solid #dde5e2;
+.audit-next-step:last-child {
+  padding-right: 0;
+  border-right: 0;
+}
+
+.audit-next-step-top {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 25px;
 }
 
 .audit-next-step-number {
-  flex: 0 0 auto;
-
-  color: #b07a24;
-
+  flex-shrink: 0;
+  color: var(--color-bronze);
   font-size: 14px;
   font-weight: 800;
-  line-height: 1.5;
+  line-height: 1.4;
+  letter-spacing: 0.08em;
 }
 
-.audit-next-step h2 {
-  margin: 0 0 8px;
-
-  color: #17201e;
-
-  font-size: 18px;
-  font-weight: 700;
-  line-height: 1.3;
+.audit-next-step-line {
+  width: 100%;
+  height: 1px;
+  background: var(--color-border);
 }
 
-.audit-next-step p {
+.audit-next-step-content h2 {
+  margin: 0 0 9px;
+  color: var(--color-text-primary);
+  font-size: 21px;
+  font-weight: 800;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+}
+
+.audit-next-step-content p {
+  max-width: 290px;
   margin: 0;
-
-  color: #66736f;
-
+  color: var(--color-text-secondary);
   font-size: 14px;
   line-height: 1.65;
 }
 
-/* =========================================
+
+/* =========================================================
    ACTIONS
-========================================= */
+========================================================= */
 
 .audit-thank-you-actions {
   display: flex;
   align-items: center;
+  justify-content: center;
   gap: 14px;
-
-  margin-top: 42px;
+  margin-top: 38px;
 }
 
 .audit-thank-you-primary,
@@ -219,183 +298,224 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-
-  min-height: 52px;
-
-  padding: 0 24px;
-
-  border-radius: 7px;
-
+  min-height: 48px;
+  padding: 0 20px;
+  border-radius: var(--radius-sm);
   font-family: inherit;
   font-size: 14px;
   font-weight: 700;
-
+  line-height: 1.4;
   text-decoration: none;
-
   transition:
-    transform 0.25s ease,
-    background 0.25s ease,
-    border-color 0.25s ease;
+    background var(--transition-fast),
+    border-color var(--transition-fast),
+    color var(--transition-fast),
+    transform var(--transition-fast),
+    box-shadow var(--transition-fast);
 }
 
 .audit-thank-you-primary {
-  gap: 12px;
-
-  color: #ffffff;
-  background: #004d40;
-
-  border: 1px solid #004d40;
-}
-
-.audit-thank-you-primary span {
-  font-size: 20px;
-  line-height: 1;
+  gap: 10px;
+  color: var(--color-white);
+  background: var(--color-primary);
+  border: 1px solid var(--color-primary);
 }
 
 .audit-thank-you-primary:hover {
-  background: #003b32;
-  border-color: #003b32;
+  color: var(--color-white);
+  background: var(--color-primary-dark);
+  border-color: var(--color-primary-dark);
   transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(0, 77, 64, 0.14);
 }
 
 .audit-thank-you-secondary {
-  color: #004d40;
-  background: transparent;
-
-  border: 1px solid #c8d3cf;
+  color: var(--color-text-primary);
+  background: var(--color-white);
+  border: 1px solid var(--color-border-dark);
 }
 
 .audit-thank-you-secondary:hover {
-  border-color: #004d40;
-  background: #e8f2ef;
+  color: var(--color-primary);
+  background: var(--color-light-green);
+  border-color: rgba(0, 77, 64, 0.25);
   transform: translateY(-2px);
 }
 
-/* =========================================
-   BRAND
-========================================= */
+
+/* =========================================================
+   BRAND FOOTER
+========================================================= */
 
 .audit-thank-you-brand {
   display: flex;
   align-items: center;
-  gap: 14px;
-
-  margin-top: 70px;
-
-  color: #7a8581;
-
-  font-size: 14px;
-  font-weight: 700;
-  letter-spacing: 0.08em;
+  justify-content: center;
+  gap: 13px;
+  margin-top: 54px;
+  padding-top: 22px;
+  border-top: 1px solid var(--color-border);
 }
 
-.audit-thank-you-brand span:first-child {
-  color: #004d40;
+.audit-brand-name {
+  color: var(--color-primary);
+  font-size: 14px;
   font-weight: 800;
+  line-height: 1.4;
+  letter-spacing: 0.12em;
 }
 
 .audit-brand-divider {
-  width: 28px;
+  width: 22px;
   height: 1px;
-
-  background: #b07a24;
+  background: var(--color-bronze);
 }
 
-/* =========================================
+.audit-brand-tagline {
+  color: var(--color-text-muted);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.4;
+  letter-spacing: 0.08em;
+}
+
+
+/* =========================================================
    TABLET
-========================================= */
+========================================================= */
 
 @media (max-width: 900px) {
   .audit-thank-you-section {
-    padding: 70px 22px 90px;
+    padding: 60px 22px 48px;
+  }
+
+  .audit-success-wrap {
+    margin-top: 46px;
   }
 
   .audit-thank-you-content h1 {
-    font-size: clamp(52px, 9vw, 76px);
+    font-size: clamp(42px, 7vw, 64px);
+  }
+
+  .audit-thank-you-intro {
+    font-size: 16px;
+  }
+
+  .audit-next-section {
+    margin-top: 58px;
+  }
+
+  .audit-next-step {
+    padding: 23px 20px 26px;
+  }
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 700px) {
+  .audit-thank-you-section {
+    min-height: auto;
+    padding: 42px 18px 38px;
+  }
+
+  .audit-thank-you-bg-word {
+    top: 13%;
+    right: -14%;
+    font-size: 150px;
+  }
+
+  .audit-thank-you-top {
+    padding-bottom: 15px;
+  }
+
+  .audit-thank-you-eyebrow,
+  .audit-thank-you-number {
+    font-size: 14px;
+  }
+
+  .audit-success-wrap {
+    margin-top: 38px;
+  }
+
+  .audit-success-mark {
+    width: 60px;
+    height: 60px;
+  }
+
+  .audit-success-mark::before {
+    width: 76px;
+    height: 76px;
+  }
+
+  .audit-success-mark svg {
+    width: 24px;
+    height: 24px;
+  }
+
+  .audit-thank-you-content {
+    margin-top: 30px;
+  }
+
+  .audit-thank-you-content h1 {
+    margin-top: 14px;
+    font-size: clamp(40px, 12vw, 56px);
+    line-height: 1;
+  }
+
+  .audit-thank-you-intro {
+    font-size: 15px;
+    line-height: 1.7;
+  }
+
+  .audit-next-section {
+    margin-top: 48px;
+    padding-top: 24px;
+  }
+
+  .audit-next-header {
+    display: block;
+    margin-bottom: 22px;
+  }
+
+  .audit-next-header p {
+    margin-top: 8px;
   }
 
   .audit-next-steps {
     grid-template-columns: 1fr;
   }
 
-  .audit-next-step {
-    padding: 26px 0;
+  .audit-next-step,
+  .audit-next-step:first-child,
+  .audit-next-step:last-child {
+    padding: 22px 0;
+    border-right: 0;
+    border-bottom: 1px solid var(--color-border);
   }
 
-  .audit-next-step + .audit-next-step {
-    padding-left: 0;
-
-    border-left: 0;
-    border-top: 1px solid #dde5e2;
-  }
-}
-
-/* =========================================
-   MOBILE
-========================================= */
-
-@media (max-width: 650px) {
-  .audit-thank-you-section {
-    min-height: auto;
-
-    padding: 54px 16px 70px;
+  .audit-next-step:last-child {
+    border-bottom: 0;
   }
 
-  .audit-thank-you-top {
-    margin-bottom: 36px;
-    padding-bottom: 18px;
+  .audit-next-step-top {
+    margin-bottom: 17px;
   }
 
-  .audit-thank-you-eyebrow {
-    font-size: 14px;
+  .audit-next-step-content h2 {
+    font-size: 19px;
   }
 
-  .audit-success-mark {
-    width: 62px;
-    height: 62px;
-
-    margin-bottom: 26px;
-  }
-
-  .audit-success-mark svg {
-    width: 29px;
-    height: 29px;
-  }
-
-  .audit-thank-you-kicker {
-    margin-bottom: 15px;
-  }
-
-  .audit-thank-you-content h1 {
-    font-size: clamp(46px, 13vw, 62px);
-    letter-spacing: -0.05em;
-  }
-
-  .audit-thank-you-intro {
-    margin-top: 22px;
-
-    font-size: 15px;
-    line-height: 1.7;
-  }
-
-  .audit-next-steps {
-    margin-top: 50px;
-  }
-
-  .audit-next-step {
-    gap: 16px;
-    padding: 24px 0;
-  }
-
-  .audit-next-step h2 {
-    font-size: 17px;
+  .audit-next-step-content p {
+    max-width: 100%;
   }
 
   .audit-thank-you-actions {
     flex-direction: column;
-    align-items: stretch;
-
-    margin-top: 34px;
+    width: 100%;
+    margin-top: 30px;
   }
 
   .audit-thank-you-primary,
@@ -405,27 +525,52 @@
 
   .audit-thank-you-brand {
     flex-wrap: wrap;
-
-    margin-top: 48px;
-
-    line-height: 1.6;
+    gap: 10px;
+    margin-top: 38px;
+    text-align: center;
   }
 }
 
-/* =========================================
-   SMALL MOBILE
-========================================= */
 
-@media (max-width: 380px) {
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 420px) {
   .audit-thank-you-section {
-    padding: 48px 14px 60px;
+    padding-right: 15px;
+    padding-left: 15px;
+  }
+
+  .audit-thank-you-top {
+    gap: 12px;
   }
 
   .audit-thank-you-content h1 {
-    font-size: 42px;
+    font-size: 39px;
   }
 
-  .audit-thank-you-brand {
-    gap: 10px;
+  .audit-thank-you-intro {
+    font-size: 14px;
+  }
+
+  .audit-brand-tagline {
+    width: 100%;
+  }
+
+  .audit-brand-divider {
+    display: none;
+  }
+}
+
+
+/* =========================================================
+   REDUCED MOTION
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .audit-thank-you-primary,
+  .audit-thank-you-secondary {
+    transition: none;
   }
 }

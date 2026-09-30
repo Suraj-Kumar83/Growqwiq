@@ -87,7 +87,7 @@ export default function Hero() {
             <div className="hero-trust">
 
               <div className="hero-trust-item">
-                <strong>20+</strong>
+                <strong>23+</strong>
                 <div>
                   <span>PROJECTS</span>
                   <small>Delivered</small>

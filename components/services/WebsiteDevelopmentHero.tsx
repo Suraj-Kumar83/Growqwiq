@@ -169,7 +169,7 @@ export default function WebsiteDevelopmentHero() {
             {/* Experience badge */}
             <div className="website-development-work-badge">
 
-              <strong>20+</strong>
+              <strong>23+</strong>
 
               <span>
                 PROJECTS
@@ -231,7 +231,7 @@ export default function WebsiteDevelopmentHero() {
               </StartProjectButton>
 
               <Link
-                href="/case-studies"
+                href="/work"
                 className="website-development-hero-work-link"
               >
                 View Our Work

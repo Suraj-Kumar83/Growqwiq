@@ -334,10 +334,10 @@ export default function Header() {
 
 
             <Link
-              href="/case-studies"
+              href="/work"
               className="nav-link"
             >
-              Case Studies
+              Work
             </Link>
 
             <Link
@@ -527,11 +527,11 @@ export default function Header() {
 
 
           <Link
-            href="/case-studies"
+            href="/work"
             className="mobile-nav-link"
             onClick={() => setMobileMenuOpen(false)}
           >
-            Case Studies
+            Work
           </Link>
           <Link
             href="/about"

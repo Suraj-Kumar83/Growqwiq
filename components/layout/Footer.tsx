@@ -5,7 +5,7 @@ import "./Footer.css";
 const navigationLinks = [
   { name: "Home", href: "/" },
   { name: "Services", href: "/services/website-design-development" },
-  { name: "Work", href: "/case-studies" },
+  { name: "Work", href: "/work" },
   { name: "About", href: "/about" },
   { name: "Contact", href: "/contact" },
 ];

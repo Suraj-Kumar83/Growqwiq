@@ -1,0 +1,931 @@
+/* =========================================================
+   WORK HERO — GROWQWIQ
+========================================================= */
+
+.work-hero {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  min-height: 700px;
+  padding: 20px 0 24px;
+  background:
+    radial-gradient(
+      circle at 50% 40%,
+      rgba(232, 242, 239, 0.72) 0%,
+      rgba(247, 248, 247, 0.95) 38%,
+      #f7f8f7 72%
+    );
+  color: var(--text-primary);
+}
+
+/* =========================================================
+   BACKGROUND GRID
+========================================================= */
+
+.work-hero-grid {
+  position: absolute;
+  inset: 0;
+  z-index: -5;
+  pointer-events: none;
+  opacity: 0.42;
+
+  background-image:
+    linear-gradient(
+      rgba(0, 77, 64, 0.045) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      90deg,
+      rgba(0, 77, 64, 0.045) 1px,
+      transparent 1px
+    );
+
+  background-size: 42px 42px;
+
+  mask-image: linear-gradient(
+    to bottom,
+    transparent,
+    black 15%,
+    black 82%,
+    transparent
+  );
+}
+
+.work-hero-glow {
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+  filter: blur(80px);
+  z-index: -3;
+}
+
+.work-hero-glow-one {
+  width: 380px;
+  height: 380px;
+  top: 40px;
+  left: -180px;
+  background: rgba(0, 77, 64, 0.13);
+  animation: workGlowOne 8s ease-in-out infinite;
+}
+
+.work-hero-glow-two {
+  width: 320px;
+  height: 320px;
+  right: -140px;
+  bottom: 20px;
+  background: rgba(176, 122, 36, 0.12);
+  animation: workGlowTwo 9s ease-in-out infinite;
+}
+
+/* =========================================================
+   CONTAINER
+========================================================= */
+
+.work-hero-container {
+  position: relative;
+  z-index: 2;
+  width: min(
+    calc(100% - clamp(32px, 7vw, 100px)),
+    var(--container-width)
+  );
+  margin: 0 auto;
+}
+
+/* =========================================================
+   TOP
+========================================================= */
+
+.work-hero-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+
+  color: var(--text-secondary);
+
+  font-size: 14px;
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+}
+
+.work-hero-kicker-dot {
+  width: 8px;
+  height: 8px;
+  flex: 0 0 auto;
+
+  border-radius: 50%;
+
+  background: var(--bronze);
+
+  box-shadow:
+    0 0 0 5px rgba(176, 122, 36, 0.08),
+    0 0 16px rgba(176, 122, 36, 0.45);
+
+  animation: workPulse 2s ease-in-out infinite;
+}
+
+.work-hero-index {
+  color: var(--text-muted);
+
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+}
+
+/* =========================================================
+   MAIN CONTENT
+========================================================= */
+
+.work-hero-content {
+  position: relative;
+  z-index: 5;
+
+  max-width: 900px;
+
+  margin: 0 auto;
+  padding: 74px 0 52px;
+
+  text-align: center;
+}
+
+.work-hero-overline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  margin-bottom: 20px;
+
+  color: var(--bronze-dark);
+
+  font-size: 14px;
+  font-weight: 900;
+  letter-spacing: 0.16em;
+}
+
+.work-hero-overline::before,
+.work-hero-overline::after {
+  content: "";
+
+  width: 34px;
+  height: 1px;
+
+  background: var(--bronze);
+}
+
+/* =========================================================
+   TITLE
+========================================================= */
+
+.work-hero-title {
+  margin: 0;
+
+  color: var(--text-primary);
+
+  font-size: clamp(52px, 7vw, 92px);
+  font-weight: 800;
+  line-height: 0.96;
+  letter-spacing: -0.065em;
+}
+
+.work-hero-title span {
+  position: relative;
+  color: var(--primary);
+}
+
+.work-hero-title span::after {
+  content: "";
+
+  position: absolute;
+  left: 2%;
+  right: 2%;
+  bottom: -8px;
+
+  height: 2px;
+
+  background:
+    linear-gradient(
+      90deg,
+      transparent,
+      var(--bronze),
+      transparent
+    );
+
+  transform-origin: center;
+
+  animation: workUnderline 3s ease-in-out infinite;
+}
+
+/* =========================================================
+   DESCRIPTION
+========================================================= */
+
+.work-hero-description {
+  max-width: 650px;
+
+  margin: 28px auto 0;
+
+  color: var(--text-secondary);
+
+  font-size: 16px;
+  line-height: 1.75;
+}
+
+/* =========================================================
+   ACTIONS
+========================================================= */
+
+.work-hero-actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+
+  margin-top: 30px;
+}
+
+.work-hero-primary,
+.work-hero-secondary {
+  min-height: 48px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+
+  padding: 11px 18px;
+
+  border-radius: 8px;
+
+  font-size: 14px;
+  font-weight: 800;
+  line-height: 1;
+
+  text-decoration: none;
+
+  transition:
+    transform var(--transition-fast),
+    background var(--transition-fast),
+    border-color var(--transition-fast),
+    color var(--transition-fast),
+    box-shadow var(--transition-fast);
+}
+
+.work-hero-primary {
+  color: var(--white);
+  background: var(--primary);
+  border: 1px solid var(--primary);
+
+  box-shadow:
+    0 10px 28px rgba(0, 77, 64, 0.16);
+}
+
+.work-hero-secondary {
+  color: var(--text-primary);
+  background: rgba(255, 255, 255, 0.78);
+
+  border: 1px solid var(--border-dark);
+}
+
+.work-hero-primary span,
+.work-hero-secondary span {
+  font-size: 18px;
+  line-height: 1;
+}
+
+.work-hero-primary:hover,
+.work-hero-secondary:hover {
+  transform: translateY(-3px);
+}
+
+.work-hero-primary:hover {
+  background: var(--primary-dark);
+
+  box-shadow:
+    0 14px 35px rgba(0, 77, 64, 0.2);
+}
+
+.work-hero-secondary:hover {
+  border-color: var(--bronze);
+  background: var(--bronze-light);
+}
+
+/* =========================================================
+   LARGE EDITORIAL WORD
+========================================================= */
+
+.work-hero-word {
+  position: absolute;
+
+  left: 50%;
+  bottom: 158px;
+
+  z-index: -1;
+
+  display: flex;
+  flex-direction: column;
+
+  transform: translateX(-50%);
+
+  pointer-events: none;
+  user-select: none;
+
+  opacity: 0.055;
+
+  white-space: nowrap;
+
+  animation: workWordMove 8s ease-in-out infinite;
+}
+
+.work-hero-word span {
+  color: var(--primary);
+
+  font-size: clamp(130px, 22vw, 310px);
+  font-weight: 900;
+  line-height: 0.72;
+  letter-spacing: -0.08em;
+}
+
+.work-hero-word span:last-child {
+  margin-left: 80px;
+  color: var(--bronze);
+}
+
+/* =========================================================
+   DIVIDER
+========================================================= */
+
+.work-hero-divider {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 18px;
+
+  margin-top: 4px;
+}
+
+.work-hero-divider > span {
+  height: 1px;
+
+  background:
+    linear-gradient(
+      90deg,
+      transparent,
+      rgba(0, 77, 64, 0.2)
+    );
+}
+
+.work-hero-divider > span:last-child {
+  background:
+    linear-gradient(
+      90deg,
+      rgba(0, 77, 64, 0.2),
+      transparent
+    );
+}
+
+.work-hero-divider-label {
+  color: var(--text-muted);
+
+  font-size: 14px;
+  font-weight: 800;
+
+  letter-spacing: 0.16em;
+  white-space: nowrap;
+}
+
+/* =========================================================
+   STATS
+========================================================= */
+
+.work-hero-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+
+  margin-top: 26px;
+
+  border-top: 1px solid rgba(0, 77, 64, 0.14);
+  border-bottom: 1px solid rgba(0, 77, 64, 0.14);
+}
+
+.work-hero-stat {
+  position: relative;
+
+  min-height: 98px;
+
+  display: flex;
+  align-items: center;
+
+  padding: 18px 26px;
+}
+
+.work-hero-stat-index {
+  width: 34px;
+
+  align-self: flex-start;
+
+  padding-top: 3px;
+
+  color: var(--bronze);
+
+  font-size: 14px;
+  font-weight: 900;
+  letter-spacing: 0.05em;
+}
+
+.work-hero-stat-main {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+}
+
+.work-hero-stat-number {
+  display: inline-flex;
+  align-items: baseline;
+
+  color: var(--primary);
+
+  font-variant-numeric: tabular-nums;
+}
+
+.work-hero-stat-number strong {
+  min-width: 2ch;
+
+  font-size: clamp(32px, 4vw, 46px);
+  font-weight: 900;
+  line-height: 1;
+
+  letter-spacing: -0.06em;
+}
+
+.work-hero-stat-number span {
+  color: var(--bronze);
+
+  font-size: 20px;
+  font-weight: 900;
+}
+
+.work-hero-stat-label {
+  color: var(--text-muted);
+
+  font-size: 14px;
+  font-weight: 800;
+
+  letter-spacing: 0.08em;
+}
+
+.work-hero-stat-divider {
+  position: absolute;
+
+  right: 0;
+  top: 50%;
+
+  width: 1px;
+  height: 38px;
+
+  transform: translateY(-50%);
+
+  background: var(--border);
+}
+
+/* =========================================================
+   BOTTOM SERVICES
+========================================================= */
+
+.work-hero-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+
+  padding-top: 20px;
+
+  color: var(--text-muted);
+
+  font-size: 14px;
+  font-weight: 800;
+
+  letter-spacing: 0.08em;
+}
+
+.work-hero-bottom span {
+  position: relative;
+}
+
+.work-hero-bottom span:not(:last-child)::after {
+  content: "";
+
+  position: absolute;
+
+  right: -10px;
+  top: 50%;
+
+  width: 3px;
+  height: 3px;
+
+  border-radius: 50%;
+
+  background: var(--bronze);
+
+  transform: translateY(-50%);
+}
+
+/* =========================================================
+   ANIMATIONS
+========================================================= */
+
+@keyframes workPulse {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 0.7;
+  }
+
+  50% {
+    transform: scale(1.35);
+    opacity: 1;
+  }
+}
+
+@keyframes workUnderline {
+  0%,
+  100% {
+    opacity: 0.35;
+    transform: scaleX(0.65);
+  }
+
+  50% {
+    opacity: 1;
+    transform: scaleX(1);
+  }
+}
+
+@keyframes workWordMove {
+  0%,
+  100% {
+    transform: translateX(-50%) translateY(0);
+  }
+
+  50% {
+    transform: translateX(-50%) translateY(-12px);
+  }
+}
+
+@keyframes workGlowOne {
+  0%,
+  100% {
+    transform: translate(0, 0);
+  }
+
+  50% {
+    transform: translate(30px, -15px);
+  }
+}
+
+@keyframes workGlowTwo {
+  0%,
+  100% {
+    transform: translate(0, 0);
+  }
+
+  50% {
+    transform: translate(-25px, 18px);
+  }
+}
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 900px) {
+  .work-hero {
+    min-height: 650px;
+    padding-top: 26px;
+  }
+
+  .work-hero-content {
+    padding: 62px 0 44px;
+  }
+
+  .work-hero-title {
+    font-size: clamp(48px, 8vw, 72px);
+  }
+
+  .work-hero-word {
+    bottom: 170px;
+  }
+
+  .work-hero-stat {
+    padding-inline: 18px;
+  }
+
+  .work-hero-stat-main {
+    gap: 8px;
+  }
+
+  .work-hero-bottom {
+    flex-wrap: wrap;
+    justify-content: center;
+    row-gap: 10px;
+  }
+}
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 650px) {
+  .work-hero {
+    min-height: auto;
+    padding: 22px 0 26px;
+  }
+
+  .work-hero-container {
+    width: min(
+      calc(100% - 28px),
+      var(--container-width)
+    );
+  }
+
+
+  .work-hero-kicker {
+    font-size: 14px;
+    letter-spacing: 0.07em;
+  }
+
+  .work-hero-index {
+    display: none;
+  }
+
+  .work-hero-content {
+    padding: 52px 0 42px;
+  }
+
+  .work-hero-overline {
+    margin-bottom: 17px;
+    font-size: 14px;
+  }
+
+  .work-hero-title {
+    font-size: clamp(40px, 11vw, 58px);
+    line-height: 0.98;
+  }
+
+  .work-hero-title span::after {
+    bottom: -5px;
+  }
+
+  .work-hero-description {
+    max-width: 500px;
+
+    margin-top: 21px;
+
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+  .work-hero-actions {
+    margin-top: 23px;
+  }
+
+  .work-hero-primary,
+  .work-hero-secondary {
+    min-height: 46px;
+    padding: 10px 15px;
+  }
+
+  .work-hero-word {
+    bottom: 175px;
+  }
+
+  .work-hero-word span {
+    font-size: 29vw;
+  }
+
+  .work-hero-divider {
+    gap: 12px;
+  }
+
+  .work-hero-divider-label {
+    font-size: 14px;
+    letter-spacing: 0.08em;
+  }
+
+  .work-hero-stats {
+    margin-top: 22px;
+  }
+
+  .work-hero-stat {
+    min-height: 88px;
+
+    display: flex;
+    align-items: flex-start;
+
+    padding: 14px 8px;
+  }
+
+  .work-hero-stat-index {
+    width: 24px;
+    font-size: 14px;
+  }
+
+  .work-hero-stat-main {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+  }
+
+  .work-hero-stat-number strong {
+    font-size: 30px;
+  }
+
+  .work-hero-stat-number span {
+    font-size: 17px;
+  }
+
+  .work-hero-stat-label {
+    font-size: 14px;
+    line-height: 1.2;
+  }
+
+  .work-hero-stat-divider {
+    height: 32px;
+  }
+
+  .work-hero-bottom {
+    justify-content: center;
+    gap: 12px 18px;
+
+    padding-top: 17px;
+
+    text-align: center;
+  }
+
+  .work-hero-bottom span {
+    font-size: 14px;
+  }
+
+  .work-hero-glow-one {
+    width: 260px;
+    height: 260px;
+  }
+
+  .work-hero-glow-two {
+    width: 240px;
+    height: 240px;
+  }
+}
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 420px) {
+  .work-hero-container {
+    width: min(
+      calc(100% - 20px),
+      var(--container-width)
+    );
+  }
+
+  .work-hero-kicker {
+    font-size: 14px;
+  }
+
+  .work-hero-content {
+    padding-top: 44px;
+    padding-bottom: 34px;
+  }
+
+  .work-hero-overline::before,
+  .work-hero-overline::after {
+    width: 22px;
+  }
+
+  .work-hero-title {
+    font-size: 38px;
+    letter-spacing: -0.055em;
+  }
+
+  .work-hero-description {
+    font-size: 14px;
+  }
+
+  .work-hero-actions {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .work-hero-primary,
+  .work-hero-secondary {
+    width: 100%;
+  }
+
+  .work-hero-word {
+    bottom: 180px;
+  }
+
+  .work-hero-word span {
+    font-size: 31vw;
+  }
+
+  .work-hero-divider-label {
+    font-size: 14px;
+  }
+
+  .work-hero-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .work-hero-stat {
+    min-height: 70px;
+    align-items: center;
+    padding: 12px 10px;
+  }
+
+  .work-hero-stat-main {
+    flex-direction: row;
+    align-items: baseline;
+    gap: 9px;
+  }
+
+  .work-hero-stat-index {
+    align-self: center;
+    padding-top: 0;
+  }
+
+  .work-hero-stat-number strong {
+    font-size: 28px;
+  }
+
+  .work-hero-stat-label {
+    font-size: 14px;
+  }
+
+  .work-hero-stat-divider {
+    top: auto;
+    right: auto;
+    left: 0;
+    bottom: 0;
+
+    width: 100%;
+    height: 1px;
+
+    transform: none;
+  }
+
+  .work-hero-stat:last-child .work-hero-stat-divider {
+    display: none;
+  }
+
+  .work-hero-bottom {
+    gap: 10px 16px;
+  }
+}
+
+/* =========================================================
+   VERY SMALL
+========================================================= */
+
+@media (max-width: 350px) {
+  .work-hero-title {
+    font-size: 34px;
+  }
+
+  .work-hero-content {
+    padding-top: 38px;
+  }
+
+  .work-hero-word {
+    bottom: 185px;
+  }
+
+  .work-hero-divider {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .work-hero-divider > span {
+    display: none;
+  }
+
+  .work-hero-divider-label {
+    text-align: center;
+  }
+}
+
+/* =========================================================
+   REDUCED MOTION
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .work-hero *,
+  .work-hero *::before,
+  .work-hero *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+  }
+}

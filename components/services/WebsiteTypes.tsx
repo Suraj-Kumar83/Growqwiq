@@ -207,8 +207,6 @@ export default function WebsiteTypes() {
                         <span>
                           {String(index + 1).padStart(2, "0")}
                         </span>
-
-                        <ArrowUpRight />
                       </div>
                     </div>
 
@@ -238,11 +236,11 @@ export default function WebsiteTypes() {
         <div className="website-types-footer">
 
           <div>
-            <span>20+ PROJECTS</span>
+            <span>23+ PROJECTS</span>
             <span>DESIGN · DEVELOPMENT · DELIVERY</span>
           </div>
 
-          <Link href="/case-studies">
+          <Link href="/work">
             Explore All Work
             <ArrowUpRight />
           </Link>

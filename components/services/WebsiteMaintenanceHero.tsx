@@ -87,10 +87,10 @@ export default function WebsiteMaintenanceHero() {
               </Link>
 
 
-             <StartProjectButton className="website-maintenance-hero-secondary">
-  Request Maintenance Proposal
+              <StartProjectButton className="website-maintenance-hero-secondary">
+                Request Maintenance Proposal
 
-</StartProjectButton>
+              </StartProjectButton>
 
             </div>
 
@@ -180,7 +180,6 @@ export default function WebsiteMaintenanceHero() {
               <div className="website-maintenance-stat-card">
 
                 <strong>10+</strong>
-
                 <span>
                   COMPANIES
                   <br />
