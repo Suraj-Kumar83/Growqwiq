@@ -1,8 +1,5 @@
-import Link from "next/link";
 import Image from "next/image";
 import {
-  ArrowRight,
-  ArrowUpRight,
   Cloud,
   Code2,
   Database,
@@ -42,7 +39,10 @@ const solutions = [
 
 export default function Technology() {
   return (
-    <section className="technology-section">
+    <section
+      className="technology-section"
+      aria-labelledby="technology-title"
+    >
       <div className="container">
 
         {/* ==================================================
@@ -52,13 +52,16 @@ export default function Technology() {
         <div className="technology-header">
 
           <div className="technology-label">
-            <span className="technology-label-line" />
-            TECHNOLOGY & PLATFORMS
+            <span
+              className="technology-label-line"
+              aria-hidden="true"
+            />
+            TECHNOLOGY &amp; PLATFORMS
           </div>
 
           <div className="technology-heading-wrap">
 
-            <h2>
+            <h2 id="technology-title">
               Technology that
               <br />
               fits the job.
@@ -85,7 +88,10 @@ export default function Technology() {
               LEFT VISUAL
           ================================================= */}
 
-          <div className="technology-visual">
+          <div
+            className="technology-visual"
+            aria-hidden="true"
+          >
 
             <div className="technology-visual-grid" />
 
@@ -95,7 +101,9 @@ export default function Technology() {
             </div>
 
 
-            {/* Central System */}
+            {/* =================================================
+                CENTRAL SYSTEM
+            ================================================= */}
 
             <div className="technology-system-core">
 
@@ -113,7 +121,7 @@ export default function Technology() {
               <div className="technology-core-circle">
                 <Image
                   src="/circular-logo.png"
-                  alt="Growqwiq"
+                  alt=""
                   width={90}
                   height={90}
                   className="technology-core-logo"
@@ -122,7 +130,10 @@ export default function Technology() {
 
             </div>
 
-            {/* Floating Nodes */}
+
+            {/* =================================================
+                FLOATING NODES
+            ================================================= */}
 
             <div className="technology-node technology-node-one">
               <Code2 size={19} />
@@ -144,7 +155,6 @@ export default function Technology() {
               <span>WEB</span>
             </div>
 
-
             <div className="technology-visual-bottom">
               <span>BUILD / CONNECT / SCALE</span>
             </div>
@@ -162,17 +172,23 @@ export default function Technology() {
                 DEVELOPMENT
             ================================================= */}
 
-            <div className="technology-group">
+            <article className="technology-group">
 
               <div className="technology-group-header">
 
                 <div className="technology-group-title">
 
-                  <span className="technology-group-number">
+                  <span
+                    className="technology-group-number"
+                    aria-hidden="true"
+                  >
                     01
                   </span>
 
-                  <div className="technology-group-icon">
+                  <div
+                    className="technology-group-icon"
+                    aria-hidden="true"
+                  >
                     <Code2 size={19} />
                   </div>
 
@@ -191,55 +207,63 @@ export default function Technology() {
               </div>
 
 
-              <div className="technology-items">
-
+              <div
+                className="technology-items"
+                aria-label="Development technologies"
+              >
                 {developmentTechnologies.map((technology, index) => (
                   <div
                     className="technology-item"
                     key={technology}
                   >
-
-                    <span className="technology-item-number">
+                    <span
+                      className="technology-item-number"
+                      aria-hidden="true"
+                    >
                       {String(index + 1).padStart(2, "0")}
                     </span>
 
                     <strong>
                       {technology}
                     </strong>
-
                   </div>
                 ))}
-
               </div>
 
-            </div>
+            </article>
 
 
             {/* =================================================
                 BACKEND & INFRASTRUCTURE
             ================================================= */}
 
-            <div className="technology-group">
+            <article className="technology-group">
 
               <div className="technology-group-header">
 
                 <div className="technology-group-title">
 
-                  <span className="technology-group-number">
+                  <span
+                    className="technology-group-number"
+                    aria-hidden="true"
+                  >
                     02
                   </span>
 
-                  <div className="technology-group-icon">
+                  <div
+                    className="technology-group-icon"
+                    aria-hidden="true"
+                  >
                     <Server size={19} />
                   </div>
 
                   <div>
                     <span className="technology-group-label">
-                      BACKEND & INFRASTRUCTURE
+                      BACKEND &amp; INFRASTRUCTURE
                     </span>
 
                     <h3>
-                      Data, backend & cloud
+                      Data, backend &amp; cloud
                     </h3>
                   </div>
 
@@ -248,45 +272,53 @@ export default function Technology() {
               </div>
 
 
-              <div className="technology-items">
-
+              <div
+                className="technology-items"
+                aria-label="Backend and infrastructure technologies"
+              >
                 {infrastructureTechnologies.map((technology, index) => (
                   <div
                     className="technology-item"
                     key={technology}
                   >
-
-                    <span className="technology-item-number">
+                    <span
+                      className="technology-item-number"
+                      aria-hidden="true"
+                    >
                       {String(index + 1).padStart(2, "0")}
                     </span>
 
                     <strong>
                       {technology}
                     </strong>
-
                   </div>
                 ))}
-
               </div>
 
-            </div>
+            </article>
 
 
             {/* =================================================
                 PLATFORMS
             ================================================= */}
 
-            <div className="technology-group">
+            <article className="technology-group">
 
               <div className="technology-group-header">
 
                 <div className="technology-group-title">
 
-                  <span className="technology-group-number">
+                  <span
+                    className="technology-group-number"
+                    aria-hidden="true"
+                  >
                     03
                   </span>
 
-                  <div className="technology-group-icon">
+                  <div
+                    className="technology-group-icon"
+                    aria-hidden="true"
+                  >
                     <Layers3 size={19} />
                   </div>
 
@@ -305,38 +337,42 @@ export default function Technology() {
               </div>
 
 
-              <div className="technology-items">
-
+              <div
+                className="technology-items"
+                aria-label="Development platforms"
+              >
                 {platforms.map((platform, index) => (
                   <div
                     className="technology-item"
                     key={platform}
                   >
-
-                    <span className="technology-item-number">
+                    <span
+                      className="technology-item-number"
+                      aria-hidden="true"
+                    >
                       {String(index + 1).padStart(2, "0")}
                     </span>
 
                     <strong>
                       {platform}
                     </strong>
-
-
                   </div>
                 ))}
-
               </div>
 
-            </div>
+            </article>
 
 
             {/* =================================================
                 SEO SOLUTION
             ================================================= */}
 
-            <div className="technology-solution">
+            <article className="technology-solution">
 
-              <div className="technology-solution-icon">
+              <div
+                className="technology-solution-icon"
+                aria-hidden="true"
+              >
                 <Globe2 size={20} />
               </div>
 
@@ -347,7 +383,7 @@ export default function Technology() {
                 </span>
 
                 <strong>
-                  SEO-Optimized Websites
+                  {solutions[0]}
                 </strong>
 
                 <p>
@@ -358,14 +394,11 @@ export default function Technology() {
 
               </div>
 
-            </div>
+            </article>
 
           </div>
 
         </div>
-        {/* ==================================================
-            BOTTOM STATEMENT
-        ================================================== */}
 
       </div>
     </section>

@@ -408,3 +408,12 @@
 .audit-form-loading p {
   margin: 0;
 }
+.audit-container > .breadcrumbs {
+  margin-bottom: 32px;
+}
+
+@media (max-width: 640px) {
+  .audit-container > .breadcrumbs {
+    margin-bottom: 24px;
+  }
+}

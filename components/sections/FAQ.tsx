@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { Plus, ArrowUpRight } from "lucide-react";
 import Link from "next/link";
+
 import "./FAQ.css";
 
 const faqs = [
@@ -60,11 +61,16 @@ export default function FAQ() {
   const [activeIndex, setActiveIndex] = useState<number | null>(0);
 
   const toggleFAQ = (index: number) => {
-    setActiveIndex(activeIndex === index ? null : index);
+    setActiveIndex((current) =>
+      current === index ? null : index
+    );
   };
 
   return (
-    <section className="faq-section">
+    <section
+      className="faq-section"
+      aria-labelledby="faq-title"
+    >
       <div className="faq-container">
 
         {/* =================================================
@@ -76,11 +82,11 @@ export default function FAQ() {
           <div className="faq-title-area">
 
             <div className="faq-label">
-              <span></span>
+              <span aria-hidden="true" />
               FAQ
             </div>
 
-            <h2>
+            <h2 id="faq-title">
               Questions,
               <br />
               answered.
@@ -89,13 +95,10 @@ export default function FAQ() {
           </div>
 
           <div className="faq-intro">
-
             <p>
               A few things you may want to know before
               starting a project with Growqwiq.
             </p>
-
-
           </div>
 
         </div>
@@ -107,10 +110,19 @@ export default function FAQ() {
 
         <div className="faq-layout">
 
-          {/* LEFT SIDE */}
-          <div className="faq-side">
+          {/* =================================================
+              LEFT SIDE
+          ================================================= */}
 
-            <div className="faq-side-number">
+          <aside
+            className="faq-side"
+            aria-label="Contact Growqwiq"
+          >
+
+            <div
+              className="faq-side-number"
+              aria-hidden="true"
+            >
               08
             </div>
 
@@ -120,7 +132,7 @@ export default function FAQ() {
 
             <p>
               Still have something you want to discuss?
-              Let's talk about your project.
+              Let&apos;s talk about your project.
             </p>
 
             <Link
@@ -132,25 +144,33 @@ export default function FAQ() {
               <ArrowUpRight
                 size={18}
                 strokeWidth={1.8}
+                aria-hidden="true"
               />
             </Link>
 
-          </div>
+          </aside>
 
 
-          {/* RIGHT SIDE */}
-          <div className="faq-list">
+          {/* =================================================
+              RIGHT SIDE
+          ================================================= */}
+
+          <div
+            className="faq-list"
+            role="list"
+          >
 
             {faqs.map((faq, index) => {
-
               const isActive = activeIndex === index;
+              const answerId = `faq-answer-${index + 1}`;
 
               return (
-                <div
+                <article
                   className={`faq-item ${
                     isActive ? "is-active" : ""
                   }`}
                   key={faq.number}
+                  role="listitem"
                 >
 
                   <button
@@ -158,9 +178,13 @@ export default function FAQ() {
                     className="faq-question"
                     onClick={() => toggleFAQ(index)}
                     aria-expanded={isActive}
+                    aria-controls={answerId}
                   >
 
-                    <span className="faq-number">
+                    <span
+                      className="faq-number"
+                      aria-hidden="true"
+                    >
                       {faq.number}
                     </span>
 
@@ -168,7 +192,10 @@ export default function FAQ() {
                       {faq.question}
                     </span>
 
-                    <span className="faq-icon">
+                    <span
+                      className="faq-icon"
+                      aria-hidden="true"
+                    >
                       <Plus
                         size={21}
                         strokeWidth={1.7}
@@ -179,26 +206,23 @@ export default function FAQ() {
 
 
                   <div
+                    id={answerId}
                     className="faq-answer-wrapper"
+                    aria-hidden={!isActive}
                   >
                     <div className="faq-answer">
                       <p>{faq.answer}</p>
                     </div>
                   </div>
 
-                </div>
+                </article>
               );
-
             })}
 
           </div>
 
         </div>
 
-
-        {/* =================================================
-            BOTTOM FRAMEWORK
-        ================================================= */}
       </div>
     </section>
   );

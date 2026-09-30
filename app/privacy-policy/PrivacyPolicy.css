@@ -1,0 +1,418 @@
+.privacy-policy-page {
+  background: var(--white);
+  color: var(--text-primary);
+}
+
+/* --------------------------------
+   BREADCRUMBS
+-------------------------------- */
+
+.privacy-policy-breadcrumbs {
+  padding-top: 24px;
+  margin-bottom: 32px;
+}
+
+/* --------------------------------
+   HERO
+-------------------------------- */
+
+.privacy-policy-hero {
+  padding: 72px 0 76px;
+  background:
+    linear-gradient(
+      135deg,
+      var(--off-white) 0%,
+      var(--white) 70%
+    );
+  border-bottom: 1px solid var(--border);
+}
+
+.privacy-policy-hero-inner {
+  max-width: 850px;
+}
+
+.privacy-policy-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  margin-bottom: 20px;
+  color: var(--primary);
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  line-height: 1.4;
+}
+
+.privacy-policy-eyebrow::before {
+  content: "";
+  width: 28px;
+  height: 1px;
+  margin-right: 12px;
+  background: var(--bronze);
+}
+
+.privacy-policy-hero h1 {
+  margin: 0;
+  color: var(--text-primary);
+  font-size: clamp(42px, 6vw, 72px);
+  font-weight: 700;
+  letter-spacing: -0.045em;
+  line-height: 1.02;
+}
+
+.privacy-policy-hero p {
+  max-width: 720px;
+  margin: 26px 0 0;
+  color: var(--text-secondary);
+  font-size: 18px;
+  line-height: 1.75;
+}
+
+.privacy-policy-updated {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 28px;
+  padding: 10px 14px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--white);
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.privacy-policy-updated span {
+  color: var(--text-muted);
+}
+
+.privacy-policy-updated strong {
+  color: var(--text-primary);
+  font-weight: 700;
+}
+
+/* --------------------------------
+   CONTENT
+-------------------------------- */
+
+.privacy-policy-content {
+  padding: 88px 0 110px;
+}
+
+.privacy-policy-layout {
+  display: grid;
+  grid-template-columns: 240px minmax(0, 780px);
+  gap: 90px;
+  align-items: start;
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+/* --------------------------------
+   SIDEBAR
+-------------------------------- */
+
+.privacy-policy-sidebar {
+  position: sticky;
+  top: 110px;
+}
+
+.privacy-policy-sidebar > span {
+  display: block;
+  margin-bottom: 18px;
+  color: var(--text-muted);
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  line-height: 1.4;
+}
+
+.privacy-policy-sidebar nav {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.privacy-policy-sidebar a {
+  display: block;
+  padding: 9px 10px;
+  border-left: 1px solid transparent;
+  color: var(--text-secondary);
+  font-size: 14px;
+  line-height: 1.5;
+  text-decoration: none;
+  transition:
+    color var(--transition-fast),
+    border-color var(--transition-fast),
+    background var(--transition-fast);
+}
+
+.privacy-policy-sidebar a:hover {
+  border-left-color: var(--bronze);
+  background: var(--bronze-light);
+  color: var(--primary);
+}
+
+.privacy-policy-sidebar a:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+
+/* --------------------------------
+   ARTICLE
+-------------------------------- */
+
+.privacy-policy-article {
+  min-width: 0;
+}
+
+.privacy-policy-article section {
+  padding: 0 0 54px;
+  margin-bottom: 54px;
+  border-bottom: 1px solid var(--border);
+  scroll-margin-top: 110px;
+}
+
+.privacy-policy-article section:last-of-type {
+  margin-bottom: 0;
+}
+
+.privacy-policy-number {
+  display: block;
+  margin-bottom: 12px;
+  color: var(--bronze);
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  line-height: 1.4;
+}
+
+.privacy-policy-article h2 {
+  margin: 0 0 20px;
+  color: var(--text-primary);
+  font-size: clamp(26px, 3vw, 36px);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  line-height: 1.15;
+}
+
+.privacy-policy-article p {
+  margin: 0 0 18px;
+  color: var(--text-secondary);
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.privacy-policy-article p:last-child {
+  margin-bottom: 0;
+}
+
+.privacy-policy-article ul {
+  margin: 18px 0 22px;
+  padding-left: 22px;
+}
+
+.privacy-policy-article li {
+  margin-bottom: 10px;
+  padding-left: 4px;
+  color: var(--text-secondary);
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.privacy-policy-article li::marker {
+  color: var(--bronze);
+}
+
+/* --------------------------------
+   CONTACT
+-------------------------------- */
+
+.privacy-policy-contact {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  margin-top: 28px;
+  padding: 22px 24px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--off-white);
+}
+
+.privacy-policy-contact span {
+  color: var(--text-muted);
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  line-height: 1.4;
+}
+
+.privacy-policy-contact a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 10px 18px;
+  border-radius: var(--radius-sm);
+  background: var(--primary);
+  color: var(--white);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.4;
+  text-decoration: none;
+  transition:
+    background var(--transition-fast),
+    transform var(--transition-fast);
+}
+
+.privacy-policy-contact a:hover {
+  background: var(--primary-dark);
+  transform: translateY(-1px);
+}
+
+.privacy-policy-contact a:focus-visible {
+  outline: 2px solid var(--bronze);
+  outline-offset: 3px;
+}
+
+/* --------------------------------
+   FOOTER NOTE
+-------------------------------- */
+
+.privacy-policy-footer-note {
+  margin-top: 48px;
+  padding: 22px 24px;
+  border-left: 3px solid var(--bronze);
+  background: var(--bronze-light);
+}
+
+.privacy-policy-footer-note p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* --------------------------------
+   TABLET
+-------------------------------- */
+
+@media (max-width: 900px) {
+  .privacy-policy-layout {
+    grid-template-columns: 190px minmax(0, 1fr);
+    gap: 50px;
+  }
+
+  .privacy-policy-hero {
+    padding: 60px 0 64px;
+  }
+
+  .privacy-policy-content {
+    padding: 72px 0 88px;
+  }
+}
+
+/* --------------------------------
+   MOBILE
+-------------------------------- */
+
+@media (max-width: 700px) {
+  .privacy-policy-breadcrumbs {
+    padding-top: 18px;
+    margin-bottom: 24px;
+  }
+
+  .privacy-policy-hero {
+    padding: 48px 0 52px;
+  }
+
+  .privacy-policy-hero h1 {
+    font-size: clamp(38px, 11vw, 52px);
+  }
+
+  .privacy-policy-hero p {
+    margin-top: 20px;
+    font-size: 16px;
+    line-height: 1.7;
+  }
+
+  .privacy-policy-updated {
+    margin-top: 22px;
+  }
+
+  .privacy-policy-content {
+    padding: 56px 0 72px;
+  }
+
+  .privacy-policy-layout {
+    display: block;
+    max-width: none;
+  }
+
+  .privacy-policy-sidebar {
+    position: static;
+    margin-bottom: 48px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .privacy-policy-sidebar nav {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2px 12px;
+  }
+
+  .privacy-policy-article section {
+    padding-bottom: 42px;
+    margin-bottom: 42px;
+    scroll-margin-top: 80px;
+  }
+
+  .privacy-policy-article h2 {
+    font-size: 28px;
+  }
+
+  .privacy-policy-article p,
+  .privacy-policy-article li {
+    font-size: 15px;
+  }
+
+  .privacy-policy-contact {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 16px;
+    padding: 20px;
+  }
+}
+
+/* --------------------------------
+   SMALL MOBILE
+-------------------------------- */
+
+@media (max-width: 480px) {
+  .privacy-policy-sidebar nav {
+    grid-template-columns: 1fr;
+  }
+
+  .privacy-policy-contact a {
+    width: 100%;
+  }
+
+  .privacy-policy-footer-note {
+    padding: 18px 20px;
+  }
+}
+
+/* --------------------------------
+   REDUCED MOTION
+-------------------------------- */
+
+@media (prefers-reduced-motion: reduce) {
+  .privacy-policy-sidebar a,
+  .privacy-policy-contact a {
+    transition: none;
+  }
+
+  .privacy-policy-contact a:hover {
+    transform: none;
+  }
+}

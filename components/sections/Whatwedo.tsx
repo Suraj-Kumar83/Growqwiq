@@ -5,45 +5,73 @@ import {
   ArrowUpRight,
   Code2,
   Search,
-  Share2,
-  Wrench,
 } from "lucide-react";
 
 import "./Whatwedo.css";
 
 const websiteServices = [
-  "Website Design",
-  "Website Development",
-  "Website Maintenance",
-  "E-commerce",
-  "Shopify",
+  {
+    label: "Website Design",
+    href: "/services/website-design-development",
+  },
+  {
+    label: "Website Development",
+    href: "/services/website-design-development",
+  },
+  {
+    label: "Website Maintenance",
+    href: "/services/website-maintenance",
+  },
+  {
+    label: "E-commerce",
+    href: "/services/website-design-development",
+  },
+  {
+    label: "Shopify",
+    href: "/services/website-design-development",
+  },
 ];
 
 const marketingServices = [
-  "SEO",
-  "SEO-Optimized Websites",
-  "Social Media Management",
-  "Content Planning",
+  {
+    label: "SEO",
+    href: "/services/seo",
+  },
+  {
+    label: "SEO-Optimized Websites",
+    href: "/services/seo",
+  },
+  {
+    label: "Social Media Management",
+    href: "/services/social-media-management",
+  },
+  {
+    label: "Content Planning",
+    href: "/services/social-media-management",
+  },
 ];
 
 export default function WhatWeDo() {
   return (
-    <section className="what-we-do-section">
+    <section
+      className="what-we-do-section"
+      aria-labelledby="what-we-do-title"
+    >
       <div className="container">
 
-        {/* =====================================================
-            SECTION HEADER
-        ===================================================== */}
-
+        {/* Section Header */}
         <div className="what-we-do-header">
 
           <div className="what-we-do-label">
-            <span className="what-we-do-label-line" />
+            <span
+              className="what-we-do-label-line"
+              aria-hidden="true"
+            />
             WHAT WE DO
           </div>
 
           <div className="what-we-do-header-content">
-            <h2>
+            <h2 id="what-we-do-title">
               Digital solutions
               <br />
               built around your business.
@@ -58,24 +86,19 @@ export default function WhatWeDo() {
 
         </div>
 
-
-        {/* =====================================================
-            SERVICE CARDS
-        ===================================================== */}
-
+        {/* Service Cards */}
         <div className="what-we-do-grid">
 
-          {/* =================================================
-              BUILD CARD
-          ================================================= */}
-
+          {/* BUILD */}
           <article className="what-we-do-card what-we-do-card-build">
 
-            <div className="what-we-do-card-grid" />
+            <div
+              className="what-we-do-card-grid"
+              aria-hidden="true"
+            />
 
             {/* Top */}
             <div className="what-we-do-card-top">
-
               <span className="what-we-do-number">
                 01
               </span>
@@ -83,21 +106,18 @@ export default function WhatWeDo() {
               <span className="what-we-do-card-label">
                 BUILD
               </span>
-
-           
-
             </div>
 
-
             {/* Icon */}
-            <div className="what-we-do-icon">
+            <div
+              className="what-we-do-icon"
+              aria-hidden="true"
+            >
               <Code2 size={25} />
             </div>
 
-
             {/* Content */}
             <div className="what-we-do-card-content">
-
               <span className="what-we-do-mini-label">
                 WEBSITE SOLUTIONS
               </span>
@@ -112,46 +132,45 @@ export default function WhatWeDo() {
                 We design, develop and maintain professional websites built
                 around your brand, audience and business requirements.
               </p>
-
             </div>
-
 
             {/* Services */}
             <div className="what-we-do-services">
-
               {websiteServices.map((service, index) => (
-                <div
+                <Link
+                  href={service.href}
                   className="what-we-do-service"
-                  key={service}
+                  key={service.label}
+                  aria-label={`Explore ${service.label}`}
                 >
                   <span>
-                    0{index + 1}
+                    {String(index + 1).padStart(2, "0")}
                   </span>
 
                   <strong>
-                    {service}
+                    {service.label}
                   </strong>
 
-                  <ArrowUpRight size={13} />
-                </div>
+                  <ArrowUpRight
+                    size={15}
+                    aria-hidden="true"
+                  />
+                </Link>
               ))}
-
             </div>
 
           </article>
 
-
-          {/* =================================================
-              REACH CARD
-          ================================================= */}
-
+          {/* REACH */}
           <article className="what-we-do-card what-we-do-card-reach">
 
-            <div className="what-we-do-card-grid" />
+            <div
+              className="what-we-do-card-grid"
+              aria-hidden="true"
+            />
 
             {/* Top */}
             <div className="what-we-do-card-top">
-
               <span className="what-we-do-number">
                 02
               </span>
@@ -159,20 +178,18 @@ export default function WhatWeDo() {
               <span className="what-we-do-card-label">
                 REACH
               </span>
-
-
             </div>
 
-
             {/* Icon */}
-            <div className="what-we-do-icon">
+            <div
+              className="what-we-do-icon"
+              aria-hidden="true"
+            >
               <Search size={25} />
             </div>
 
-
             {/* Content */}
             <div className="what-we-do-card-content">
-
               <span className="what-we-do-mini-label">
                 DIGITAL MARKETING
               </span>
@@ -188,49 +205,41 @@ export default function WhatWeDo() {
                 maintain a consistent, professional presence across social
                 media.
               </p>
-
             </div>
-
 
             {/* Services */}
             <div className="what-we-do-services">
-
               {marketingServices.map((service, index) => (
-                <div
+                <Link
+                  href={service.href}
                   className="what-we-do-service"
-                  key={service}
+                  key={service.label}
+                  aria-label={`Explore ${service.label}`}
                 >
                   <span>
-                    0{index + 1}
+                    {String(index + 1).padStart(2, "0")}
                   </span>
 
                   <strong>
-                    {service}
+                    {service.label}
                   </strong>
 
-                  <ArrowUpRight size={13} />
-                </div>
+                  <ArrowUpRight
+                    size={15}
+                    aria-hidden="true"
+                  />
+                </Link>
               ))}
-
             </div>
-
-
 
           </article>
 
         </div>
 
-
-        {/* =====================================================
-            BOTTOM BRAND STATEMENT
-        ===================================================== */}
-
+        {/* Bottom Brand Statement */}
         <div className="what-we-do-bottom">
 
           <div className="what-we-do-bottom-left">
-
-          
-
             <div>
               <span>
                 ONE DIGITAL PARTNER
@@ -240,17 +249,20 @@ export default function WhatWeDo() {
                 Build it. Maintain it. Grow it.
               </strong>
             </div>
-
           </div>
 
-
-          <div className="what-we-do-framework">
-
+          <div
+            className="what-we-do-framework"
+            aria-label="Growqwiq framework"
+          >
             <span className="framework-build">
               BUILD
             </span>
 
-            <span className="framework-divider">
+            <span
+              className="framework-divider"
+              aria-hidden="true"
+            >
               /
             </span>
 
@@ -258,14 +270,16 @@ export default function WhatWeDo() {
               REACH
             </span>
 
-            <span className="framework-divider">
+            <span
+              className="framework-divider"
+              aria-hidden="true"
+            >
               /
             </span>
 
             <span className="framework-grow">
               GROW
             </span>
-
           </div>
 
         </div>

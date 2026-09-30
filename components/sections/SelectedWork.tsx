@@ -14,7 +14,6 @@ const projects = [
     image: "/works/verda.png",
     status: "ONGOING",
   },
-
   {
     number: "02",
     category: "EDUCATION · INSTITUTIONAL",
@@ -25,7 +24,6 @@ const projects = [
     image: "/works/tpic-purse.png",
     status: "3 PLATFORMS",
   },
-
   {
     number: "03",
     category: "WORDPRESS · E-COMMERCE",
@@ -40,17 +38,23 @@ const projects = [
 
 export default function SelectedWork() {
   return (
-    <section className="selected-work-section" id="selected-work">
+    <section
+      className="selected-work-section"
+      id="selected-work"
+      aria-labelledby="selected-work-title"
+    >
       <div className="container">
 
         {/* ==================================================
-        TOP LABEL
-    ================================================== */}
+            TOP LABEL
+        ================================================== */}
 
         <div className="selected-work-top">
-
           <div className="selected-work-label">
-            <span className="selected-work-label-line" />
+            <span
+              className="selected-work-label-line"
+              aria-hidden="true"
+            />
             SELECTED WORK
           </div>
 
@@ -59,19 +63,22 @@ export default function SelectedWork() {
             className="selected-work-header-link"
           >
             <span>View More Work</span>
-            <ArrowUpRight size={18} strokeWidth={1.8} />
-          </Link>
 
+            <ArrowUpRight
+              size={18}
+              strokeWidth={1.8}
+              aria-hidden="true"
+            />
+          </Link>
         </div>
 
 
         {/* ==================================================
-        FULL WIDTH STATEMENT
-    ================================================== */}
+            FULL WIDTH STATEMENT
+        ================================================== */}
 
         <div className="selected-work-heading-wrap">
-
-          <h2>
+          <h2 id="selected-work-title">
             Digital experiences built with purpose.
           </h2>
 
@@ -79,13 +86,12 @@ export default function SelectedWork() {
             A selection of digital experiences designed and developed
             around real business needs.
           </p>
-
         </div>
 
 
         {/* ==================================================
-        PROJECT CARDS
-    ================================================== */}
+            PROJECT CARDS
+        ================================================== */}
 
         <div className="selected-work-grid">
 
@@ -95,27 +101,36 @@ export default function SelectedWork() {
               key={project.number}
             >
 
-              {/* IMAGE */}
+              {/* ==================================================
+                  IMAGE
+              ================================================== */}
 
               <div className="selected-work-card-image">
 
                 <img
                   src={project.image}
-                  alt={project.title}
+                  alt={`${project.title} project`}
+                  loading="lazy"
+                  decoding="async"
                 />
 
                 <span className="selected-work-card-status">
                   {project.status}
                 </span>
 
-                <span className="selected-work-card-number">
+                <span
+                  className="selected-work-card-number"
+                  aria-hidden="true"
+                >
                   {project.number}
                 </span>
 
               </div>
 
 
-              {/* CONTENT */}
+              {/* ==================================================
+                  CONTENT
+              ================================================== */}
 
               <div className="selected-work-card-content">
 
@@ -132,16 +147,19 @@ export default function SelectedWork() {
                 </p>
 
 
-                {/* SERVICES */}
+                {/* ==================================================
+                    SERVICES
+                ================================================== */}
 
-                <div className="selected-work-card-services">
-
+                <div
+                  className="selected-work-card-services"
+                  aria-label={`${project.title} services`}
+                >
                   {project.services.map((service) => (
                     <span key={service}>
                       {service}
                     </span>
                   ))}
-
                 </div>
 
               </div>

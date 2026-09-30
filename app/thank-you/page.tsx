@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import {
   ArrowRight,
@@ -7,17 +8,22 @@ import {
 
 import "./thank-you.css";
 
-export const metadata = {
-  title: "Thank You",
+export const metadata: Metadata = {
+  title: "Thank You | Growqwiq",
+
   description:
     "Your project enquiry has been received by Growqwiq.",
+
+  robots: {
+    index: false,
+    follow: true,
+  },
 };
 
 export default function ThankYouPage() {
   return (
     <main className="thank-you-page">
       <section className="thank-you-section">
-
         <div className="thank-you-container">
 
           {/* Eyebrow */}
@@ -49,7 +55,6 @@ export default function ThankYouPage() {
 
           {/* Next Steps */}
           <div className="thank-you-card">
-
             <div className="thank-you-card-header">
               <span>WHAT HAPPENS NEXT?</span>
               <span>01 / 03</span>
@@ -59,55 +64,44 @@ export default function ThankYouPage() {
 
               {/* Step 01 */}
               <div className="thank-you-step">
-
                 <div className="thank-you-step-number">
                   01
                 </div>
 
                 <div>
-                  <h3>
-                    We Review
-                  </h3>
+                  <h2>We Review</h2>
 
                   <p>
                     We&apos;ll go through your project requirements,
                     goals and the information you shared with us.
                   </p>
                 </div>
-
               </div>
 
               {/* Step 02 */}
               <div className="thank-you-step">
-
                 <div className="thank-you-step-number">
                   02
                 </div>
 
                 <div>
-                  <h3>
-                    We Connect
-                  </h3>
+                  <h2>We Connect</h2>
 
                   <p>
                     Our team will get in touch to understand your
                     project in more detail and discuss the next steps.
                   </p>
                 </div>
-
               </div>
 
               {/* Step 03 */}
               <div className="thank-you-step">
-
                 <div className="thank-you-step-number">
                   03
                 </div>
 
                 <div>
-                  <h3>
-                    We Build Forward
-                  </h3>
+                  <h2>We Build Forward</h2>
 
                   <p>
                     Once we understand what you need, we&apos;ll
@@ -115,7 +109,6 @@ export default function ThankYouPage() {
                     forward.
                   </p>
                 </div>
-
               </div>
 
             </div>
@@ -123,25 +116,21 @@ export default function ThankYouPage() {
 
           {/* Contact Note */}
           <div className="thank-you-contact">
-
             <Mail size={18} />
 
             <p>
               Need to share something else?
               You can always reach out to us directly.
             </p>
-
           </div>
 
           {/* Buttons */}
           <div className="thank-you-actions">
-
             <Link
               href="/"
               className="thank-you-primary"
             >
               Back to Home
-
               <ArrowRight size={17} />
             </Link>
 
@@ -151,20 +140,12 @@ export default function ThankYouPage() {
             >
               Explore Our Services
             </Link>
-
           </div>
 
           {/* Brand */}
           <div className="thank-you-brand">
-
-            <span>
-              GROWQWIQ
-            </span>
-
-            <span>
-              BUILD. REACH. GROW.
-            </span>
-
+            <span>GROWQWIQ</span>
+            <span>BUILD. REACH. GROW.</span>
           </div>
 
         </div>
@@ -183,7 +164,6 @@ export default function ThankYouPage() {
         >
           +
         </div>
-
       </section>
     </main>
   );

@@ -67,50 +67,56 @@ const clients = [
     name: "Client 16",
     logo: "/clients/logo16.svg",
   },
-   {
+  {
     name: "Client 17",
     logo: "/clients/logo17.png",
   },
-   {
+  {
     name: "Client 18",
     logo: "/clients/logo18.png",
   },
 ];
 
-export default function ClientMarquee() {
-  // Split 16 clients into two rows
-  const rowOne = clients.slice(0, 8);
-  const rowTwo = clients.slice(8, 18);
+// Split 18 clients into two balanced rows.
+const rowOne = clients.slice(0, 9);
+const rowTwo = clients.slice(9, 18);
 
+export default function ClientMarquee() {
   return (
-    <section className="client-marquee-section">
+    <section
+      className="client-marquee-section"
+      aria-labelledby="client-marquee-title"
+    >
       <div className="client-marquee-container">
 
-        {/* SECTION HEADER */}
+        {/* Section Header */}
         <div className="client-marquee-header">
           <span className="client-marquee-label">
             OUR CLIENTS
           </span>
 
-          <h2>
+          <h2 id="client-marquee-title">
             Businesses we&apos;ve
             <br />
             worked with.
           </h2>
 
           <p>
-            A selection of businesses and brands we&apos;ve
-            helped build their digital presence.
+            A selection of businesses and brands we&apos;ve helped
+            build their digital presence.
           </p>
         </div>
 
       </div>
 
-      {/* ROW 01 — LEFT TO RIGHT */}
-      <div className="marquee-wrapper">
+      {/* Row 01 — Left to Right */}
+      <div
+        className="marquee-wrapper"
+        aria-label="Client logos"
+      >
         <div className="marquee-track marquee-left-to-right">
 
-          {/* ORIGINAL */}
+          {/* Original */}
           {rowOne.map((client, index) => (
             <div
               className="client-marquee-card"
@@ -118,12 +124,14 @@ export default function ClientMarquee() {
             >
               <img
                 src={client.logo}
-                alt={client.name}
+                alt={`${client.name} logo`}
+                loading="lazy"
+                decoding="async"
               />
             </div>
           ))}
 
-          {/* DUPLICATE */}
+          {/* Duplicate for seamless animation */}
           {rowOne.map((client, index) => (
             <div
               className="client-marquee-card"
@@ -133,6 +141,8 @@ export default function ClientMarquee() {
               <img
                 src={client.logo}
                 alt=""
+                loading="lazy"
+                decoding="async"
               />
             </div>
           ))}
@@ -140,10 +150,12 @@ export default function ClientMarquee() {
         </div>
       </div>
 
-
-      {/* CENTER LINE */}
-      <div className="client-marquee-divider">
-        <span></span>
+      {/* Center Divider */}
+      <div
+        className="client-marquee-divider"
+        aria-hidden="true"
+      >
+        <span />
 
         <p>
           REAL BUSINESSES
@@ -153,15 +165,17 @@ export default function ClientMarquee() {
           LASTING RELATIONSHIPS
         </p>
 
-        <span></span>
+        <span />
       </div>
 
-
-      {/* ROW 02 — RIGHT TO LEFT */}
-      <div className="marquee-wrapper">
+      {/* Row 02 — Right to Left */}
+      <div
+        className="marquee-wrapper"
+        aria-label="Client logos"
+      >
         <div className="marquee-track marquee-right-to-left">
 
-          {/* ORIGINAL */}
+          {/* Original */}
           {rowTwo.map((client, index) => (
             <div
               className="client-marquee-card"
@@ -169,12 +183,14 @@ export default function ClientMarquee() {
             >
               <img
                 src={client.logo}
-                alt={client.name}
+                alt={`${client.name} logo`}
+                loading="lazy"
+                decoding="async"
               />
             </div>
           ))}
 
-          {/* DUPLICATE */}
+          {/* Duplicate for seamless animation */}
           {rowTwo.map((client, index) => (
             <div
               className="client-marquee-card"
@@ -184,13 +200,14 @@ export default function ClientMarquee() {
               <img
                 src={client.logo}
                 alt=""
+                loading="lazy"
+                decoding="async"
               />
             </div>
           ))}
 
         </div>
       </div>
-
 
     </section>
   );

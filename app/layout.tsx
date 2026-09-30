@@ -3,10 +3,9 @@ import { Manrope } from "next/font/google";
 
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
+import StructuredData from "@/components/seo/StructuredData";
 
-import {
-  ProjectInquiryProvider,
-} from "@/components/contact/ProjectInquiryProvider";
+import { ProjectInquiryProvider } from "@/components/contact/ProjectInquiryProvider";
 
 import "./globals.css";
 
@@ -21,17 +20,12 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://growqwiq.com"),
 
   title: {
-    default:
-      "Growqwiq | Web Development & Digital Growth Agency",
-    template: "%s | Growqwiq",
+    default: "Growqwiq | Web Development & Digital Growth Agency",
+    template: "%s",
   },
 
   description:
-    "Growqwiq is a web development and digital growth agency helping businesses build high-performance websites, e-commerce experiences and digital growth systems.",
-
-  alternates: {
-    canonical: "/",
-  },
+    "Growqwiq builds high-performance websites, e-commerce experiences and digital growth solutions for businesses, institutions and growing brands.",
 
   robots: {
     index: true,
@@ -52,19 +46,17 @@ export const metadata: Metadata = {
     url: "https://growqwiq.com",
     siteName: "Growqwiq",
 
-    title:
-      "Growqwiq | Web Development & Digital Growth Agency",
+    title: "Growqwiq | Web Development & Digital Growth Agency",
 
     description:
-      "Build better digital experiences, reach the right audience and grow your business with Growqwiq.",
+      "Growqwiq builds high-performance websites, e-commerce experiences and digital growth solutions for businesses, institutions and growing brands.",
 
     images: [
       {
         url: "/og-image.jpg",
         width: 1200,
         height: 630,
-        alt:
-          "Growqwiq — Web Development & Digital Growth Agency",
+        alt: "Growqwiq — Web Development & Digital Growth Agency",
       },
     ],
   },
@@ -72,11 +64,10 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
 
-    title:
-      "Growqwiq | Web Development & Digital Growth Agency",
+    title: "Growqwiq | Web Development & Digital Growth Agency",
 
     description:
-      "Web development, e-commerce, SEO and digital growth solutions for businesses across India.",
+      "Web development, e-commerce, SEO and digital growth solutions from Growqwiq.",
 
     images: ["/og-image.jpg"],
   },
@@ -92,24 +83,17 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html
-      lang="en-IN"
-      className={manrope.variable}
-    >
+    <html lang="en-IN" className={manrope.variable}>
       <body className="min-h-screen bg-white font-sans antialiased">
+        <StructuredData />
 
         <ProjectInquiryProvider>
-
           <Header />
 
-          <main className="flex-1">
-            {children}
-          </main>
+          {children}
 
           <Footer />
-
         </ProjectInquiryProvider>
-
       </body>
     </html>
   );

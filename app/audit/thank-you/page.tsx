@@ -1,31 +1,42 @@
+import type { Metadata } from "next";
 import Link from "next/link";
+
 import "./thank-you.css";
 
-export const metadata = {
-  title: "Audit Request Received | Growqwiq",
+export const metadata: Metadata = {
+  title: "Audit Request Received",
   description:
-    "Your free audit request has been successfully received by Growqwiq.",
+    "Your free digital audit request has been successfully received by Growqwiq.",
+  robots: {
+    index: false,
+    follow: true,
+  },
 };
 
 export default function AuditThankYouPage() {
   return (
     <main className="audit-thank-you-page">
-      <section className="audit-thank-you-section">
-        <div className="audit-thank-you-bg-word" aria-hidden="true">
+      <section
+        className="audit-thank-you-section"
+        aria-labelledby="audit-thank-you-title"
+      >
+        <div
+          className="audit-thank-you-bg-word"
+          aria-hidden="true"
+        >
           GROW
         </div>
 
         <div className="audit-thank-you-container">
-
-          {/* =====================================================
-              SUCCESS ICON
-          ====================================================== */}
+          {/* SUCCESS ICON */}
           <div className="audit-success-wrap">
-            <div className="audit-success-mark">
+            <div
+              className="audit-success-mark"
+              aria-hidden="true"
+            >
               <svg
                 viewBox="0 0 24 24"
                 fill="none"
-                aria-hidden="true"
               >
                 <path
                   d="M5 12.5L9.5 17L19 7"
@@ -38,15 +49,13 @@ export default function AuditThankYouPage() {
             </div>
           </div>
 
-          {/* =====================================================
-              MAIN CONTENT
-          ====================================================== */}
+          {/* MAIN CONTENT */}
           <div className="audit-thank-you-content">
             <span className="audit-thank-you-kicker">
               REQUEST RECEIVED
             </span>
 
-            <h1>
+            <h1 id="audit-thank-you-title">
               Your audit is
               <br />
               <span>in motion.</span>
@@ -61,12 +70,11 @@ export default function AuditThankYouPage() {
             </p>
           </div>
 
-          {/* =====================================================
-              WHAT HAPPENS NEXT
-          ====================================================== */}
+          {/* WHAT HAPPENS NEXT */}
           <div className="audit-next-section">
             <div className="audit-next-header">
               <span>WHAT HAPPENS NEXT</span>
+
               <p>
                 A simple process designed to turn your audit into
                 useful next steps.
@@ -74,13 +82,19 @@ export default function AuditThankYouPage() {
             </div>
 
             <div className="audit-next-steps">
-              <div className="audit-next-step">
+              <article className="audit-next-step">
                 <div className="audit-next-step-top">
-                  <span className="audit-next-step-number">
+                  <span
+                    className="audit-next-step-number"
+                    aria-hidden="true"
+                  >
                     01
                   </span>
 
-                  <span className="audit-next-step-line" />
+                  <span
+                    className="audit-next-step-line"
+                    aria-hidden="true"
+                  />
                 </div>
 
                 <div className="audit-next-step-content">
@@ -91,15 +105,21 @@ export default function AuditThankYouPage() {
                     experience you shared with us.
                   </p>
                 </div>
-              </div>
+              </article>
 
-              <div className="audit-next-step">
+              <article className="audit-next-step">
                 <div className="audit-next-step-top">
-                  <span className="audit-next-step-number">
+                  <span
+                    className="audit-next-step-number"
+                    aria-hidden="true"
+                  >
                     02
                   </span>
 
-                  <span className="audit-next-step-line" />
+                  <span
+                    className="audit-next-step-line"
+                    aria-hidden="true"
+                  />
                 </div>
 
                 <div className="audit-next-step-content">
@@ -110,15 +130,21 @@ export default function AuditThankYouPage() {
                     the areas that matter most.
                   </p>
                 </div>
-              </div>
+              </article>
 
-              <div className="audit-next-step">
+              <article className="audit-next-step">
                 <div className="audit-next-step-top">
-                  <span className="audit-next-step-number">
+                  <span
+                    className="audit-next-step-number"
+                    aria-hidden="true"
+                  >
                     03
                   </span>
 
-                  <span className="audit-next-step-line" />
+                  <span
+                    className="audit-next-step-line"
+                    aria-hidden="true"
+                  />
                 </div>
 
                 <div className="audit-next-step-content">
@@ -129,19 +155,17 @@ export default function AuditThankYouPage() {
                     understand what could come next.
                   </p>
                 </div>
-              </div>
+              </article>
             </div>
           </div>
 
-          {/* =====================================================
-              ACTIONS
-          ====================================================== */}
+          {/* ACTIONS */}
           <div className="audit-thank-you-actions">
             <Link
               href="/"
               className="audit-thank-you-primary"
             >
-              Back to Home
+              <span>Back to Home</span>
               <span aria-hidden="true">↗</span>
             </Link>
 
