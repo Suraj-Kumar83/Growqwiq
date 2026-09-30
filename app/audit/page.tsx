@@ -1,3 +1,4 @@
+import { Suspense } from "react";
 import AuditForm from "@/components/audit/AuditForm";
 import "./audit.css";
 
@@ -42,10 +43,20 @@ export default function AuditPage() {
               <span>01 / 01</span>
             </div>
 
-            <AuditForm />
+            <Suspense fallback={<AuditFormLoading />}>
+              <AuditForm />
+            </Suspense>
           </div>
         </div>
       </section>
     </main>
+  );
+}
+
+function AuditFormLoading() {
+  return (
+    <div className="audit-form-loading">
+      <p>Loading audit form...</p>
+    </div>
   );
 }

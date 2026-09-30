@@ -393,3 +393,18 @@
     font-size: 14px;
   }
 }
+
+.audit-form-loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 240px;
+  padding: 24px;
+  color: var(--color-text-secondary);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.audit-form-loading p {
+  margin: 0;
+}
