@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
+import Script from "next/script";
 import { Manrope } from "next/font/google";
 
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import StructuredData from "@/components/seo/StructuredData";
-
 import { ProjectInquiryProvider } from "@/components/contact/ProjectInquiryProvider";
 
 import "./globals.css";
@@ -30,7 +30,6 @@ export const metadata: Metadata = {
   robots: {
     index: true,
     follow: true,
-
     googleBot: {
       index: true,
       follow: true,
@@ -45,12 +44,9 @@ export const metadata: Metadata = {
     locale: "en_IN",
     url: "https://growqwiq.com",
     siteName: "Growqwiq",
-
     title: "Growqwiq | Web Development & Digital Growth Agency",
-
     description:
       "Growqwiq builds high-performance websites, e-commerce experiences and digital growth solutions for businesses, institutions and growing brands.",
-
     images: [
       {
         url: "/og-image.jpg",
@@ -63,12 +59,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-
     title: "Growqwiq | Web Development & Digital Growth Agency",
-
     description:
       "Web development, e-commerce, SEO and digital growth solutions from Growqwiq.",
-
     images: ["/og-image.jpg"],
   },
 
@@ -85,6 +78,26 @@ export default function RootLayout({
   return (
     <html lang="en-IN" className={manrope.variable}>
       <body className="min-h-screen bg-white font-sans antialiased">
+
+        {/* Google Analytics */}
+        <Script
+          src="https://www.googletagmanager.com/gtag/js?id=G-25BRFSE965"
+          strategy="afterInteractive"
+        />
+
+        <Script
+          id="google-analytics"
+          strategy="afterInteractive"
+        >
+          {`
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){window.dataLayer.push(arguments);}
+            gtag('js', new Date());
+
+            gtag('config', 'G-25BRFSE965');
+          `}
+        </Script>
+
         <StructuredData />
 
         <ProjectInquiryProvider>
