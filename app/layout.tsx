@@ -8,6 +8,7 @@ import StructuredData from "@/components/seo/StructuredData";
 import { ProjectInquiryProvider } from "@/components/contact/ProjectInquiryProvider";
 
 import "./globals.css";
+import WhatsAppFloat from "@/components/layout/WhatsAppFloat";
 
 const manrope = Manrope({
   variable: "--font-manrope",
@@ -106,6 +107,7 @@ export default function RootLayout({
           {children}
 
           <Footer />
+          <WhatsAppFloat/>
         </ProjectInquiryProvider>
       </body>
     </html>
