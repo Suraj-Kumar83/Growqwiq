@@ -316,13 +316,7 @@ export default function Header() {
                       BUILD. REACH. GROW.
                     </span>
 
-                    <Link
-                      href="/services"
-                      onClick={() => setServicesOpen(false)}
-                    >
-                      View All Services
-                      <ArrowRight />
-                    </Link>
+                 
 
                   </div>
 

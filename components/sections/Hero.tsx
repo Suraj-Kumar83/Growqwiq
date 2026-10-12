@@ -106,7 +106,7 @@ export default function Hero() {
                 href="/audit"
                 className="btn btn-secondary hero-secondary-btn"
               >
-                Get Free Website Audit
+                Get Free Website & Social Audit 
               </Link>
             </div>
 

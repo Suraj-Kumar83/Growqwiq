@@ -2,19 +2,41 @@ import Image from "next/image";
 import Link from "next/link";
 import {
     ArrowUpRight,
-    BarChart3,
-    CalendarDays,
+    TrendingUp,
     Users,
+    CalendarDays,
 } from "lucide-react";
 
 import "./UniqueSeriesCaseStudyOverview.css";
+
+const platforms = [
+    {
+        name: "Instagram",
+        logo: "/logo/Instagram.png",
+        growth: "+280.43%",
+    },
+    {
+        name: "Facebook",
+        logo: "/logo/Facebook.png",
+        growth: "+300.00%",
+        approximate: true,
+    },
+    {
+        name: "LinkedIn",
+        logo: "/logo/LinkedIN.png",
+        growth: "1.5K%",
+    },
+    {
+        name: "YouTube",
+        logo: "/logo/YT.png",
+        growth: "+132.02%",
+    },
+];
 
 export default function UniqueSeriesCaseStudyOverview() {
     return (
         <section className="unique-case-overview">
             <div className="container">
-
-                {/* Section Header */}
                 <div className="unique-case-overview-header">
                     <div>
                         <span className="unique-case-overview-eyebrow">
@@ -22,23 +44,20 @@ export default function UniqueSeriesCaseStudyOverview() {
                         </span>
 
                         <h2>
-                            Building a Stronger Social Presence.
+                            Growing Unique Series Across Social Platforms.
                         </h2>
                     </div>
 
                     <p>
-                        See how we helped Unique Series build a more structured
-                        social media presence through consistent content,
-                        platform management and performance-focused optimization.
+                        See how we helped Unique Series strengthen its social
+                        media presence through consistent content, creative
+                        production, platform management and optimization.
                     </p>
                 </div>
 
-                {/* Case Study Card */}
                 <div className="unique-case-overview-card">
-
-                    {/* Left */}
+                    {/* Left Content */}
                     <div className="unique-case-overview-content">
-
                         <div className="unique-case-client">
                             <div className="unique-case-client-logo">
                                 <Image
@@ -53,7 +72,6 @@ export default function UniqueSeriesCaseStudyOverview() {
                                 <span className="unique-case-client-label">
                                     CLIENT
                                 </span>
-
                                 <h3>Unique Series</h3>
                             </div>
                         </div>
@@ -76,15 +94,14 @@ export default function UniqueSeriesCaseStudyOverview() {
                         </div>
 
                         <p className="unique-case-description">
-                            We started with the complete social media setup,
-                            followed by content planning, creative production,
+                            We established a structured social media presence
+                            through content planning, creative production,
                             consistent publishing and platform-specific
                             optimization across Instagram, Facebook, LinkedIn
                             and YouTube.
                         </p>
 
                         <div className="unique-case-stats">
-
                             <div className="unique-case-stat">
                                 <Users size={20} />
 
@@ -95,11 +112,11 @@ export default function UniqueSeriesCaseStudyOverview() {
                             </div>
 
                             <div className="unique-case-stat">
-                                <BarChart3 size={20} />
+                                <TrendingUp size={20} />
 
                                 <div>
-                                    <strong>108.8K</strong>
-                                    <span>YouTube Views</span>
+                                    <strong>Social Growth</strong>
+                                    <span>Performance-Focused Strategy</span>
                                 </div>
                             </div>
 
@@ -107,11 +124,10 @@ export default function UniqueSeriesCaseStudyOverview() {
                                 <CalendarDays size={20} />
 
                                 <div>
-                                    <strong>1 Month+</strong>
-                                    <span>Initial Reporting Period</span>
+                                    <strong>2 Months</strong>
+                                    <span>Campaign Progress</span>
                                 </div>
                             </div>
-
                         </div>
 
                         <Link
@@ -123,81 +139,73 @@ export default function UniqueSeriesCaseStudyOverview() {
                         </Link>
                     </div>
 
-                    {/* Right Visual */}
+                    {/* Percentage Growth Panel */}
                     <div className="unique-case-overview-visual">
+                        <div className="unique-case-report-heading">
+                            <div>
+                                <span className="unique-case-report-label">
+                                    SOCIAL MEDIA PERFORMANCE
+                                </span>
 
-                        <div className="unique-case-report-label">
-                            SOCIAL MEDIA PERFORMANCE
+                                <h3>Growth in Two Months</h3>
+                            </div>
+
+                            <TrendingUp size={22} />
                         </div>
 
                         <div className="unique-case-platform-grid">
+                            {platforms.map((platform) => (
+                                <div
+                                    className="unique-case-platform"
+                                    key={platform.name}
+                                >
+                                    <div className="unique-case-platform-top">
+                                        <Image
+                                            src={platform.logo}
+                                            alt={`${platform.name} logo`}
+                                            width={32}
+                                            height={32}
+                                        />
 
-                            <div className="unique-case-platform">
-                                <Image
-                                    src="/logo/Instagram.png"
-                                    alt="Instagram"
-                                    width={32}
-                                    height={32}
-                                />
+                                        <span className="unique-case-platform-name">
+                                            {platform.name}
+                                        </span>
+                                    </div>
 
-                                <div>
-                                    <strong>1,569</strong>
-                                    <span>Views · Last 30 Days</span>
+                                    <div className="unique-case-platform-growth">
+                                        {platform.growth !== "N/A" && (
+                                            <TrendingUp
+                                                size={17}
+                                                aria-hidden="true"
+                                            />
+                                        )}
+
+                                        <strong>{platform.growth}</strong>
+                                    </div>
+
+                                    <span className="unique-case-growth-caption">
+                                        {platform.name === "LinkedIn"
+                                            ? "Growth in Impressions"
+                                            : platform.approximate
+                                              ? "Approximate growth"
+                                              : "Growth in views"}
+                                    </span>
                                 </div>
-                            </div>
-
-                            <div className="unique-case-platform">
-                                <Image
-                                    src="/logo/Facebook.png"
-                                    alt="Facebook"
-                                    width={32}
-                                    height={32}
-                                />
-
-                                <div>
-                                    <strong>2.5K</strong>
-                                    <span>Views ·  Aug –  Sep</span>
-                                </div>
-                            </div>
-
-                            <div className="unique-case-platform">
-                                <Image
-                                    src="/logo/LinkedIN.png"
-                                    alt="LinkedIn"
-                                    width={32}
-                                    height={32}
-                                />
-
-                                <div>
-                                    <strong>730</strong>
-                                    <span>Impressions</span>
-                                </div>
-                            </div>
-
-                            <div className="unique-case-platform">
-                                <Image
-                                    src="/logo/YT.png"
-                                    alt="YouTube"
-                                    width={32}
-                                    height={32}
-                                />
-
-                                <div>
-                                    <strong>108.8K</strong>
-                                    <span>Views · August</span>
-                                </div>
-                            </div>
-
+                            ))}
                         </div>
+
+                        <p className="unique-case-data-note">
+                            Growth is based on the available platform analytics.
+                            Facebook growth is approximate. LinkedIn growth
+                            requires comparable reporting periods.
+                        </p>
 
                         <div className="unique-case-visual-footer">
                             <span>UNIQUE SERIES</span>
                             <span>EDUCATION</span>
                         </div>
-
                     </div>
                 </div>
-
             </div>
         </section>
     );
