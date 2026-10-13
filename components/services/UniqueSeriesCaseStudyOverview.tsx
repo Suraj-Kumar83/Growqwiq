@@ -44,12 +44,12 @@ export default function UniqueSeriesCaseStudyOverview() {
                         </span>
 
                         <h2>
-                            Growing Unique Series Across Social Platforms.
+                            Growing An Educational Platforms Across Social Platforms.
                         </h2>
                     </div>
 
                     <p>
-                        See how we helped Unique Series strengthen its social
+                        See how we helped Educational Institutions strengthen their social
                         media presence through consistent content, creative
                         production, platform management and optimization.
                     </p>
@@ -61,8 +61,8 @@ export default function UniqueSeriesCaseStudyOverview() {
                         <div className="unique-case-client">
                             <div className="unique-case-client-logo">
                                 <Image
-                                    src="/clients/logo17.png"
-                                    alt="Unique Series logo"
+                                    src="/clients/logo17a.png"
+                                    alt="Educational Institution logo"
                                     width={58}
                                     height={58}
                                 />
@@ -72,7 +72,7 @@ export default function UniqueSeriesCaseStudyOverview() {
                                 <span className="unique-case-client-label">
                                     CLIENT
                                 </span>
-                                <h3>Unique Series</h3>
+                                <h3>Educational Institution</h3>
                             </div>
                         </div>
 
@@ -201,7 +201,7 @@ export default function UniqueSeriesCaseStudyOverview() {
                         </p>
 
                         <div className="unique-case-visual-footer">
-                            <span>UNIQUE SERIES</span>
+                            <span>EDUCATIONAL INSTITUTIONS</span>
                             <span>EDUCATION</span>
                         </div>
                     </div>
