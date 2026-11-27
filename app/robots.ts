@@ -8,16 +8,30 @@ export default function robots(): MetadataRoute.Robots {
         allow: "/",
         disallow: ["/api/"],
       },
-      // GEO (Generative Engine Optimization): Explicitly authorize AI search crawlers
+      // GEO: Explicitly authorize AI search crawlers
       {
-        userAgent: [
-          "GPTBot",
-          "PerplexityBot",
-          "Google-Extended",
-          "ClaudeBot",
-          "Applebot-Extended",
-        ],
-        allow: ["/", "/blog", "/services/", "/work", "/about"],
+        userAgent: "GPTBot",
+        allow: "/",
+        disallow: ["/api/"],
+      },
+      {
+        userAgent: "PerplexityBot",
+        allow: "/",
+        disallow: ["/api/"],
+      },
+      {
+        userAgent: "Google-Extended",
+        allow: "/",
+        disallow: ["/api/"],
+      },
+      {
+        userAgent: "ClaudeBot",
+        allow: "/",
+        disallow: ["/api/"],
+      },
+      {
+        userAgent: "Applebot-Extended",
+        allow: "/",
         disallow: ["/api/"],
       },
     ],
