@@ -6,6 +6,7 @@ const navigationLinks = [
   { name: "Home", href: "/" },
   { name: "Services", href: "/services/website-design-development" },
   { name: "Work", href: "/work" },
+  { name: "Blog", href: "/blog" },
   { name: "About", href: "/about" },
   { name: "Contact", href: "/contact" },
 ];

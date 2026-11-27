@@ -335,6 +335,13 @@ export default function Header() {
             </Link>
 
             <Link
+              href="/blog"
+              className="nav-link"
+            >
+              Blog
+            </Link>
+
+            <Link
               href="/about"
               className="nav-link"
             >
@@ -526,6 +533,13 @@ export default function Header() {
             onClick={() => setMobileMenuOpen(false)}
           >
             Work
+          </Link>
+          <Link
+            href="/blog"
+            className="mobile-nav-link"
+            onClick={() => setMobileMenuOpen(false)}
+          >
+            Blog
           </Link>
           <Link
             href="/about"

@@ -1,9 +1,26 @@
 import type { MetadataRoute } from "next";
+import { getAllPosts } from "@/lib/blog-data";
 
 const baseUrl = "https://growqwiq.com";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-    return [
+    const posts = getAllPosts();
+
+    const blogEntries: MetadataRoute.Sitemap = [
+        {
+            url: `${baseUrl}/blog`,
+            changeFrequency: "weekly",
+            priority: 0.9,
+        },
+        ...posts.map((post) => ({
+            url: `${baseUrl}/blog/${post.slug}`,
+            lastModified: new Date(post.updatedAt || post.publishedAt),
+            changeFrequency: "monthly" as const,
+            priority: 0.8,
+        })),
+    ];
+
+    const staticEntries: MetadataRoute.Sitemap = [
         {
             url: `${baseUrl}/`,
             changeFrequency: "monthly",
@@ -69,4 +86,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
             priority: 0.4,
         },
     ];
+
+    return [...staticEntries, ...blogEntries];
 }
